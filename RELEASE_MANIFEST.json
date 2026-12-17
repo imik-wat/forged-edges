@@ -1111,7 +1111,7 @@
    "why": "read by the paper"
   },
   "README.md": {
-   "sha256": "339e7873baeebdf51e0c0263105cba00af93a793ff3e3c5c5431bef607a27e05",
+   "sha256": "a2645abc3319b81adcd5dcb884c2c6624a4e454af4e8477dcbb3ae3bc67ebdd1",
    "bytes": 8070,
    "why": "release file"
   },
@@ -1126,7 +1126,7 @@
    "why": "release file"
   },
   "CITATION.cff": {
-   "sha256": "49be53ea4af0005841eebcac3267ccb76113a58d09a05ec2dbaf077fc50ce284",
+   "sha256": "6346da088bcf245dbaddae41b10bd8a82462f516e7e3548aaa531f643271e8e7",
    "bytes": 1518,
    "why": "release file"
   },

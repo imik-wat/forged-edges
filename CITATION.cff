@@ -7,7 +7,7 @@ version: "1.0.0"
 repository-code: "https://github.com/imik-wat/forged-edges"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24819318"
+    value: "10.5281/zenodo.25319213"
     description: "data record: pseudonymised candidate pairs"
 authors:
   - family-names: "Kaczyński"

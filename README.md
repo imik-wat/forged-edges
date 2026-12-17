@@ -25,7 +25,7 @@ Information Forensics and Security).
 - `papers/forged-edges/config/tokens_eth.json`: the token registry of Ethereum, with its source.
 - `RELEASE_MANIFEST.json`: SHA-256 and size of every file.
 
-The data record (DOI: 10.5281/zenodo.24819318) holds `pairs_<chain>.csv.gz` and `pairs_<chain>.json` for
+The data record (DOI: 10.5281/zenodo.25319213) holds `pairs_<chain>.csv.gz` and `pairs_<chain>.json` for
 Arbitrum One, Optimism and Base: one row per candidate pair of the self-authorization heuristic,
 with its class and the flags the result files count. The JSON file of each chain defines the
 columns and gives the SHA-256 of its table. Two companion lists per chain hold added columns and the
