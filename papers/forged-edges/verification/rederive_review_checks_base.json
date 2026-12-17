@@ -1,0 +1,127 @@
+{
+ "chain": "base",
+ "limit": 10,
+ "frame": {
+  "candidate_pairs": 1360216,
+  "nodes": 1243182,
+  "records": 1709115,
+  "records_on_registry_positive_pairs": 0,
+  "has_e8_columns": false,
+  "path": "/Volumes/Crucial X9/forged_edges_runs/frames/base.pkl",
+  "sha256": "518149ec96b1785d35eec1f4a3ce434de99e31431649bcc145f11812893c2023",
+  "sidecar_sha256": "518149ec96b1785d35eec1f4a3ce434de99e31431649bcc145f11812893c2023",
+  "sidecar_matches": true
+ },
+ "arms": {
+  "raw": {
+   "pairs": 1360216,
+   "output": {
+    "pairs_kept": 34910,
+    "addresses": 41752,
+    "entities": 8293
+   }
+  },
+  "no_forged": {
+   "pairs": 1357577,
+   "output": {
+    "pairs_kept": 32617,
+    "addresses": 37911,
+    "entities": 6739
+   }
+  },
+  "owner_caused": {
+   "pairs": 316845,
+   "output": {
+    "pairs_kept": 30937,
+    "addresses": 35965,
+    "entities": 6351
+   }
+  }
+ },
+ "section5": {
+  "skipped": "no E8 columns on this chain"
+ },
+ "section6": {
+  "forged_records": 3368,
+  "no_body": 0,
+  "type_0x4": 0,
+  "entry_point": 0,
+  "type_0x4_and_entry_point": 0,
+  "type_missing": 0,
+  "sender_checked": 3368,
+  "entry_point_by_version": {
+   "v0.6": 0,
+   "v0.7": 0,
+   "v0.8": 0
+  },
+  "distinct_tx": {
+   "forged_records": 3368,
+   "no_body": 0,
+   "type_0x4": 0,
+   "entry_point": 0
+  },
+  "duplicate_body_lines": 0,
+  "designator_lookup": {
+   "done": false,
+   "reason": "network lookup outside this recount",
+   "accounts_of_forged_pairs": 4208,
+   "forged_pairs": 2639
+  }
+ },
+ "section7": {
+  "arms": {
+   "raw": {
+    "idempotent": true,
+    "pairs_lost": 0,
+    "entities_changed": 0
+   },
+   "no_forged": {
+    "idempotent": true,
+    "pairs_lost": 0,
+    "entities_changed": 0
+   },
+   "owner_caused": {
+    "idempotent": true,
+    "pairs_lost": 0,
+    "entities_changed": 0
+   }
+  },
+  "variants": {},
+  "reading": "idempotent"
+ },
+ "section8": {
+  "label_files": {
+   "sha256": {
+    "accounts.csv": "859a2b7bf88dde6ae02ca20425d9a5c814542c83da69eca893bab74464764e91",
+    "arbiscan_combinedAccountLabels.json": "71ab40a87204499fb9c3dee90db7c1060c2117712ba841cda0b9cceb04470014"
+   },
+   "addresses_eth_labels": 104208,
+   "addresses_total": 104210
+  },
+  "arms": {
+   "raw": {
+    "pairs_both_labelled": 0,
+    "same_label": 0,
+    "different_labels": 0,
+    "entities_with_two_or_more_labels": 3
+   },
+   "no_forged": {
+    "pairs_both_labelled": 0,
+    "same_label": 0,
+    "different_labels": 0,
+    "entities_with_two_or_more_labels": 3
+   },
+   "owner_caused": {
+    "pairs_both_labelled": 0,
+    "same_label": 0,
+    "different_labels": 0,
+    "entities_with_two_or_more_labels": 1
+   }
+  },
+  "variants": {},
+  "reading": "uninformative"
+ },
+ "status": "ok",
+ "code_sha256": "34410dec730918bae180016e2e8ef58c0950ef059a83d1dfffa700bafc7b287f",
+ "seconds": 6.5
+}

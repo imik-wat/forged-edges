@@ -1,0 +1,7 @@
+{
+ "chain": "base",
+ "against": "matched_controls_base_w0-49743280.json",
+ "compared": 78,
+ "equal": 78,
+ "differences": []
+}

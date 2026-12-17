@@ -1,0 +1,10 @@
+{
+  "source": "GitHub issues of hop-protocol/hop-airdrop with the label 'Valid Report', any state",
+  "query": "https://api.github.com/repos/hop-protocol/hop-airdrop/issues?labels=Valid+Report&state=all&per_page=100&page=%3Cn%3E",
+  "fetched_utc": "2026-12-04T16:21:15Z",
+  "issues": 122,
+  "snapshot": "snapshot.json",
+  "snapshot_sha256": "72f5ab9075a72ae0819ad6c58da2d4f7e3f7c9913ba18f7691e3c975f5cff953",
+  "licence": "none stated by the repository; the snapshot is not redistributed",
+  "parsing": "section 'Related Addresses' only; reports sharing an address are joined"
+}

@@ -1,0 +1,482 @@
+{
+ "chain": "arbitrum-one",
+ "design": "docs/EXPERIMENT_REVIEW_CHECKS.md",
+ "window": {
+  "blocks": [
+   0,
+   491701806
+  ]
+ },
+ "degree_limit": 10,
+ "checks_against_the_record": {
+  "attribution_comparisons": "reproduced",
+  "e8_loss": "reproduced"
+ },
+ "arm_outputs": {
+  "raw": {
+   "pairs_between_active_eoas": 475619,
+   "owners_over_limit": 36,
+   "spenders_over_limit": 490,
+   "pairs_dropped_by_limit": 464926,
+   "pairs_kept": 10693,
+   "addresses": 15147,
+   "entities": 4619,
+   "entities_of_two": 3417,
+   "entities_of_three_to_ten": 1120,
+   "entities_over_ten": 82,
+   "largest_entity": 409
+  },
+  "no_forged": {
+   "pairs_between_active_eoas": 470739,
+   "owners_over_limit": 36,
+   "spenders_over_limit": 480,
+   "pairs_dropped_by_limit": 460382,
+   "pairs_kept": 10357,
+   "addresses": 14729,
+   "entities": 4530,
+   "entities_of_two": 3391,
+   "entities_of_three_to_ten": 1060,
+   "entities_over_ten": 79,
+   "largest_entity": 409
+  },
+  "owner_caused": {
+   "pairs_between_active_eoas": 461385,
+   "owners_over_limit": 36,
+   "spenders_over_limit": 437,
+   "pairs_dropped_by_limit": 451232,
+   "pairs_kept": 10153,
+   "addresses": 14406,
+   "entities": 4406,
+   "entities_of_two": 3297,
+   "entities_of_three_to_ten": 1027,
+   "entities_over_ten": 82,
+   "largest_entity": 409
+  },
+  "no_forged_primary": {
+   "pairs_between_active_eoas": 470739,
+   "owners_over_limit": 36,
+   "spenders_over_limit": 480,
+   "pairs_dropped_by_limit": 460382,
+   "pairs_kept": 10357,
+   "addresses": 14729,
+   "entities": 4530,
+   "entities_of_two": 3391,
+   "entities_of_three_to_ten": 1060,
+   "entities_over_ten": 79,
+   "largest_entity": 409
+  },
+  "E": {
+   "pairs_between_active_eoas": 465476,
+   "owners_over_limit": 36,
+   "spenders_over_limit": 472,
+   "pairs_dropped_by_limit": 455176,
+   "pairs_kept": 10300,
+   "addresses": 14652,
+   "entities": 4509,
+   "entities_of_two": 3382,
+   "entities_of_three_to_ten": 1049,
+   "entities_over_ten": 78,
+   "largest_entity": 409
+  },
+  "E_minus": {
+   "pairs_between_active_eoas": 465470,
+   "owners_over_limit": 36,
+   "spenders_over_limit": 472,
+   "pairs_dropped_by_limit": 455171,
+   "pairs_kept": 10299,
+   "addresses": 14652,
+   "entities": 4509,
+   "entities_of_two": 3382,
+   "entities_of_three_to_ten": 1049,
+   "entities_over_ten": 78,
+   "largest_entity": 409
+  }
+ },
+ "agreement": {
+  "raw_vs_no_forged": {
+   "addresses": 15163,
+   "address_pairs_together_first": 297634.0,
+   "address_pairs_together_second": 296344.0,
+   "address_pairs_together_both": 296297.0,
+   "adjusted_rand_index": 0.9976639118348357,
+   "pairwise_precision": 0.9955079056828186,
+   "pairwise_recall": 0.999841400534514
+  },
+  "raw_vs_owner_caused": {
+   "addresses": 15308,
+   "address_pairs_together_first": 297634.0,
+   "address_pairs_together_second": 296095.0,
+   "address_pairs_together_both": 295089.0,
+   "adjusted_rand_index": 0.9940039639753961,
+   "pairwise_precision": 0.9914492295907054,
+   "pairwise_recall": 0.9966024417838869
+  },
+  "no_forged_primary_vs_E_minus": {
+   "addresses": 14751,
+   "address_pairs_together_first": 296344.0,
+   "address_pairs_together_second": 296286.0,
+   "address_pairs_together_both": 296075.0,
+   "adjusted_rand_index": 0.9991878389896904,
+   "pairwise_precision": 0.9990922711443457,
+   "pairwise_recall": 0.9992878502527963
+  }
+ },
+ "variants": {
+  "E_minus_pairs": 465470,
+  "E_minus_kept": 10299,
+  "counts": {
+   "only_sent_on_other_tokens": 18566,
+   "only_sent_on_other_tokens_kept_in_output": 2645,
+   "only_sig": 4079,
+   "only_sig_kept_in_output": 256,
+   "only_sig_split": {
+    "registry_nonzero": 0,
+    "registry_zero_only": 1666,
+    "other_token_only": 2413,
+    "mixed": 0
+   }
+  },
+  "V_sent_registry": {
+   "pairs": 446904,
+   "pairs_dropped": 18566,
+   "dropped_pairs_kept_in_E_minus_output": 2645,
+   "output": {
+    "pairs_between_active_eoas": 446904,
+    "owners_over_limit": 29,
+    "spenders_over_limit": 388,
+    "pairs_dropped_by_limit": 438835,
+    "pairs_kept": 8069,
+    "addresses": 11087,
+    "entities": 3110,
+    "entities_of_two": 2314,
+    "entities_of_three_to_ten": 733,
+    "entities_over_ten": 63,
+    "largest_entity": 409
+   },
+   "against_E_minus": {
+    "pairs_only_in_first": 2645,
+    "pairs_only_in_second": 415,
+    "pairs_in_both": 7654,
+    "pairs_differing_share": 0.28560761620309877,
+    "addresses_only_in_first": 4009,
+    "addresses_only_in_second": 444,
+    "addresses_in_both": 10643,
+    "addresses_differing_share": 0.2949788023317435,
+    "entities_first": 4509,
+    "entities_second": 3110,
+    "entities_identical": 2631,
+    "entities_differing_share": 0.4725340817963111,
+    "common_addresses_changing_entity": 541,
+    "common_addresses_changing_entity_share": 0.050831532462651506,
+    "first_entities_joining_several_second_entities": 31,
+    "second_entities_joining_several_first_entities": 1,
+    "reading": "moves"
+   },
+   "against_no_forged_primary": {
+    "pairs_only_in_first": 2710,
+    "pairs_only_in_second": 422,
+    "pairs_in_both": 7647,
+    "pairs_differing_share": 0.2905649874756471,
+    "addresses_only_in_first": 4094,
+    "addresses_only_in_second": 452,
+    "addresses_in_both": 10635,
+    "addresses_differing_share": 0.2994532639483565,
+    "entities_first": 4530,
+    "entities_second": 3110,
+    "entities_identical": 2626,
+    "entities_differing_share": 0.4762664539289988,
+    "common_addresses_changing_entity": 541,
+    "common_addresses_changing_entity_share": 0.05086976962858486,
+    "first_entities_joining_several_second_entities": 31,
+    "second_entities_joining_several_first_entities": 1,
+    "reading": "moves"
+   }
+  },
+  "V_sig_registry": {
+   "pairs": 461391,
+   "pairs_dropped": 4079,
+   "dropped_pairs_kept_in_E_minus_output": 256,
+   "output": {
+    "pairs_between_active_eoas": 461391,
+    "owners_over_limit": 36,
+    "spenders_over_limit": 437,
+    "pairs_dropped_by_limit": 451227,
+    "pairs_kept": 10164,
+    "addresses": 14425,
+    "entities": 4414,
+    "entities_of_two": 3303,
+    "entities_of_three_to_ten": 1029,
+    "entities_over_ten": 82,
+    "largest_entity": 409
+   },
+   "against_E_minus": {
+    "pairs_only_in_first": 256,
+    "pairs_only_in_second": 121,
+    "pairs_in_both": 10043,
+    "pairs_differing_share": 0.03618042226487524,
+    "addresses_only_in_first": 364,
+    "addresses_only_in_second": 137,
+    "addresses_in_both": 14288,
+    "addresses_differing_share": 0.03387652985326932,
+    "entities_first": 4509,
+    "entities_second": 4414,
+    "entities_identical": 4303,
+    "entities_differing_share": 0.06861471861471861,
+    "common_addresses_changing_entity": 30,
+    "common_addresses_changing_entity_share": 0.0020996640537514,
+    "first_entities_joining_several_second_entities": 2,
+    "second_entities_joining_several_first_entities": 1,
+    "reading": "moves"
+   },
+   "against_no_forged_primary": {
+    "pairs_only_in_first": 334,
+    "pairs_only_in_second": 141,
+    "pairs_in_both": 10023,
+    "pairs_differing_share": 0.04524671365974471,
+    "addresses_only_in_first": 463,
+    "addresses_only_in_second": 159,
+    "addresses_in_both": 14266,
+    "addresses_differing_share": 0.04177861364857603,
+    "entities_first": 4530,
+    "entities_second": 4414,
+    "entities_identical": 4291,
+    "entities_differing_share": 0.07779926928863098,
+    "common_addresses_changing_entity": 42,
+    "common_addresses_changing_entity_share": 0.002944062806673209,
+    "first_entities_joining_several_second_entities": 4,
+    "second_entities_joining_several_first_entities": 1,
+    "reading": "moves"
+   }
+  },
+  "V_no_code": {
+   "pairs": 465458,
+   "pairs_dropped": 12,
+   "dropped_pairs_kept_in_E_minus_output": 12,
+   "output": {
+    "pairs_between_active_eoas": 465458,
+    "owners_over_limit": 36,
+    "spenders_over_limit": 472,
+    "pairs_dropped_by_limit": 455171,
+    "pairs_kept": 10287,
+    "addresses": 14633,
+    "entities": 4501,
+    "entities_of_two": 3376,
+    "entities_of_three_to_ten": 1047,
+    "entities_over_ten": 78,
+    "largest_entity": 409
+   },
+   "against_E_minus": {
+    "pairs_only_in_first": 12,
+    "pairs_only_in_second": 0,
+    "pairs_in_both": 10287,
+    "pairs_differing_share": 0.0011651616661811825,
+    "addresses_only_in_first": 19,
+    "addresses_only_in_second": 0,
+    "addresses_in_both": 14633,
+    "addresses_differing_share": 0.0012967512967512968,
+    "entities_first": 4509,
+    "entities_second": 4501,
+    "entities_identical": 4498,
+    "entities_differing_share": 0.0031028368794326243,
+    "common_addresses_changing_entity": 0,
+    "common_addresses_changing_entity_share": 0.0,
+    "first_entities_joining_several_second_entities": 0,
+    "second_entities_joining_several_first_entities": 0,
+    "reading": "small"
+   },
+   "against_no_forged_primary": {
+    "pairs_only_in_first": 90,
+    "pairs_only_in_second": 20,
+    "pairs_in_both": 10267,
+    "pairs_differing_share": 0.010600366194468537,
+    "addresses_only_in_first": 118,
+    "addresses_only_in_second": 22,
+    "addresses_in_both": 14611,
+    "addresses_differing_share": 0.00949088197410345,
+    "entities_first": 4530,
+    "entities_second": 4501,
+    "entities_identical": 4485,
+    "entities_differing_share": 0.013418389793224813,
+    "common_addresses_changing_entity": 12,
+    "common_addresses_changing_entity_share": 0.0008212990212853329,
+    "first_entities_joining_several_second_entities": 2,
+    "second_entities_joining_several_first_entities": 0,
+    "reading": "moves"
+   }
+  }
+ },
+ "account_abstraction": {
+  "transactions": {
+   "forged_records": 6863,
+   "no_body": 0,
+   "type_4": 0,
+   "to_entry_point": 0
+  },
+  "designators": {
+   "accounts": 4970,
+   "answered": 4970,
+   "unanswered": 0,
+   "holding_designator": 459,
+   "endpoints": [
+    "https://arbitrum-one.public.blastapi.io",
+    "https://arbitrum-one-rpc.publicnode.com",
+    "https://arb1.arbitrum.io/rpc"
+   ],
+   "lookup_utc": "2026-12-05T10:04:03Z",
+   "owners": 4831,
+   "spenders": 140,
+   "owners_holding": 457,
+   "spenders_holding": 2
+  }
+ },
+ "degree_limit_applied_again": {
+  "raw": "idempotent",
+  "no_forged": "idempotent",
+  "owner_caused": "idempotent",
+  "no_forged_primary": "idempotent",
+  "E": "idempotent",
+  "E_minus": "idempotent"
+ },
+ "labels": {
+  "candidate_addresses_labelled": 184,
+  "by_arm": {
+   "raw": {
+    "pairs_with_both_ends_in_clusters": 1,
+    "same_cluster": 0,
+    "different_clusters": 1,
+    "share_same_cluster": 0.0,
+    "share_same_cluster_wilson95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "output_addresses_in_clusters": 69,
+    "entities_with_addresses_of_two_or_more_clusters": 3
+   },
+   "no_forged": {
+    "pairs_with_both_ends_in_clusters": 1,
+    "same_cluster": 0,
+    "different_clusters": 1,
+    "share_same_cluster": 0.0,
+    "share_same_cluster_wilson95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "output_addresses_in_clusters": 58,
+    "entities_with_addresses_of_two_or_more_clusters": 2
+   },
+   "owner_caused": {
+    "pairs_with_both_ends_in_clusters": 1,
+    "same_cluster": 0,
+    "different_clusters": 1,
+    "share_same_cluster": 0.0,
+    "share_same_cluster_wilson95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "output_addresses_in_clusters": 49,
+    "entities_with_addresses_of_two_or_more_clusters": 1
+   },
+   "no_forged_primary": {
+    "pairs_with_both_ends_in_clusters": 1,
+    "same_cluster": 0,
+    "different_clusters": 1,
+    "share_same_cluster": 0.0,
+    "share_same_cluster_wilson95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "output_addresses_in_clusters": 58,
+    "entities_with_addresses_of_two_or_more_clusters": 2
+   },
+   "E": {
+    "pairs_with_both_ends_in_clusters": 1,
+    "same_cluster": 0,
+    "different_clusters": 1,
+    "share_same_cluster": 0.0,
+    "share_same_cluster_wilson95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "output_addresses_in_clusters": 50,
+    "entities_with_addresses_of_two_or_more_clusters": 1
+   },
+   "E_minus": {
+    "pairs_with_both_ends_in_clusters": 1,
+    "same_cluster": 0,
+    "different_clusters": 1,
+    "share_same_cluster": 0.0,
+    "share_same_cluster_wilson95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "output_addresses_in_clusters": 50,
+    "entities_with_addresses_of_two_or_more_clusters": 1
+   }
+  },
+  "reading": "uninformative",
+  "threshold_pairs": 30,
+  "source": {
+   "addresses": 104210,
+   "labels": 735,
+   "eth_labels_sha256": "859a2b7bf88dde6ae02ca20425d9a5c814542c83da69eca893bab74464764e91",
+   "arbiscan_sha256": "71ab40a87204499fb9c3dee90db7c1060c2117712ba841cda0b9cceb04470014"
+  }
+ },
+ "readings": {
+  "labels": "uninformative",
+  "degree_limit": "idempotent"
+ },
+ "run_status": "of record",
+ "validation": {
+  "ok": true,
+  "checks_against_the_record": "passed"
+ },
+ "manifest": {
+  "design_sha256": "2c61353dc49a5538ae43dafc0040396c4ffe5ac95b6db66fd1ab01c676d855c1",
+  "code_sha256": {
+   "review_checks.py": "060d7eeff7538b204a7d06d2544e92e33cf002b28a3cddf0eb71652d07034bf8",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879",
+   "account_status.py": "d9915051a74cf77577ef441f6f280fee52b4101842996f1b32a09a8c93aa16c0"
+  },
+  "frame_sha256": "089bbe1eafa86e671331128eade8841f4b21ffbf4fe9b650ec5374b8f56a9107",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_arbitrum-one_w0-491701806.json",
+    "sha256": "56c336541e009f0fa95b0bab9cf2c1d77af9cb9278324f4d84929e907dd0357d"
+   },
+   "defence_baselines": {
+    "file": "defence_baselines_arbitrum-one_w0-491701806.json",
+    "sha256": "e3860e662988a64ae72481402e420104dc3c751b15b0f6fee5d15f18c67d23f5"
+   },
+   "evidence_kinds": {
+    "file": "evidence_kinds_arbitrum-one_w0-491701806.json",
+    "sha256": "f7e8081cc8b9c216d422907852ae7b98cbb6e9d7e64de1e59bd23b375fa9bb14"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_arbitrum-one_w0-491701806.json",
+    "sha256": "0ad4bca63455b9b9bd1e86584ecaee80ebc0824a9e935a46f3b8dde7221e2811"
+   },
+   "self_authorization": {
+    "file": "self_authorization_arbitrum-one_w0-491701806.json",
+    "sha256": "2053168b3916fb79081793642bbb80e7c2f0c70fb697f84122b28ccec58bad18"
+   },
+   "special_accounts": {
+    "file": "special_accounts_arbitrum-one_w0-491701806.json",
+    "sha256": "2f9cb4988d2f496555905cf9215a97d3d5f9f7b4ee22f1ff6ab198297d43f0d4"
+   },
+   "undecided_pairs": {
+    "file": "undecided_pairs_arbitrum-one_w0-491701806.json",
+    "sha256": "313591bedf21f4c3103ec693e81a1c383ae363cd57d0f4042df20d2332cfbfb6"
+   }
+  },
+  "inputs": {
+   "approval_attribution_arbitrum-one_w0-491701806.json": "56c336541e009f0fa95b0bab9cf2c1d77af9cb9278324f4d84929e907dd0357d",
+   "undecided_pairs_arbitrum-one_w0-491701806.json": "313591bedf21f4c3103ec693e81a1c383ae363cd57d0f4042df20d2332cfbfb6"
+  },
+  "transactions_cache_sha256": "ae33c661007cd69903d6e336253d1782dbd1ff4e974f077595083ec665983876",
+  "generated_utc": "2026-12-05T10:03:59Z"
+ },
+ "seconds": 3.6
+}

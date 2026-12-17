@@ -1,0 +1,10 @@
+Data licence
+
+The data files of this release (the pair lists of the data record, and the files under
+papers/forged-edges/results/ and papers/forged-edges/verification/*.json) are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Kamil Kaczyński, Michał Glet and Ricardo Neftali Pontaza Rodas
+
+The code is licensed under the MIT licence (LICENSE).

@@ -1,0 +1,202 @@
+% Working note on the formal model of the paper.
+\documentclass[journal,10pt]{IEEEtran}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
+\newcommand{\outd}{\mathrm{out}}
+\newcommand{\ind}{\mathrm{in}}
+\begin{document}
+\title{Exact counts of injected records for the self-authorization heuristic}
+\author{Working note}
+\maketitle
+
+\section{Setting}
+\begin{definition}[Heuristic]
+Let $V$ be a finite set of accounts and $P\subseteq V\times V$ a set of candidate pairs
+(owner, spender) with no pair $(u,u)$. Fix a limit $L\geq 1$ (in the paper $L=10$). For
+$x\in V$ let $\outd_P(x)=|\{v:(x,v)\in P\}|$ and $\ind_P(x)=|\{u:(u,x)\in P\}|$. The kept pairs are
+\[K(P)=\{(u,v)\in P:\ \outd_P(u)\le L \text{ and } \ind_P(v)\le L\}.\]
+The output $H(P)$ is the set of connected components (entities) of the undirected graph whose
+edges are the pairs of $K(P)$; an account is \emph{in the output} if it is an end of a kept pair.
+\end{definition}
+The limits are applied once, to degrees counted on $P$, as in the run of record.
+
+\begin{definition}[Injection]
+Let $Q$ be an infinite set of placeholder accounts disjoint from $V$. An \emph{injection} is a
+finite set $R$ of pairs over $V\cup Q$ with no pair $(u,u)$; the injected graph is $P\cup R$, and the
+number of records is $|R\setminus P|$. Placeholders are assumed to pass every filter that produces
+$P$ (active externally owned accounts, not exchanges).
+Channel S (a zero-value \texttt{transferFrom} on a standard token, whose Approval names the
+caller as spender): $R\subseteq (V\cup Q)\times Q$.
+Channel T (a token contract of the injector's own): any $R$.
+\end{definition}
+
+The filters that produce $P$ also drop every pair whose spender is a labelled exchange. Let
+$X\subseteq V$ be the labelled exchanges among the accounts (they can occur as owners); we assume,
+as the filter guarantees, that no pair of $P$ has its spender in $X$. A pair of
+$R$ with its spender in $X$ is dropped by the same filter and does not enter $P\cup R$; we take
+$R$ without such pairs.
+A node $x$ has \emph{room out} if $\outd_P(x)\le L-1$ and \emph{room in} if
+$x\notin X$ and $\ind_P(x)\le L-1$. For a set $C\subseteq V$ write $\rho^{o}(C)$ (resp.\ $\rho^{i}(C)$) for
+``some node of $C$ has room out (resp.\ in)''.
+
+\begin{lemma}[Monotonicity]\label{lem:mono}
+If $P\subseteq P'$ then $\outd_{P'}\ge\outd_P$ and $\ind_{P'}\ge\ind_P$ pointwise, so
+$K(P')\cap P\subseteq K(P)$: a pair that is not kept never becomes kept by adding pairs.
+\end{lemma}
+\begin{proof}Degrees count pairs, and $P'$ has every pair of $P$. Membership of $(u,v)$ in $K$
+needs two upper bounds on those degrees.\end{proof}
+
+\begin{lemma}[A kept pair depends on two numbers]\label{lem:local}
+For $(u,v)\in P$ and any $R$: $(u,v)\in K(P\cup R)$ iff $\outd_{P\cup R}(u)\le L$ and
+$\ind_{P\cup R}(v)\le L$.\end{lemma}
+\begin{proof}Definition 1 applied to $P\cup R$.\end{proof}
+
+\section{Removal}
+\begin{theorem}[Removal]\label{thm:remove}
+Let $(o,s)\in K(P)$. The least number of records of an injection $R$ with
+$(o,s)\notin K(P\cup R)$ is
+\begin{itemize}
+\item[(a)] in channel S: $L+1-\outd_P(o)$;
+\item[(b)] in channel T: $L+1-\max(\outd_P(o),\ind_P(s))$.
+\end{itemize}
+Both are at least $1$, and the injection $\{(o,q_1),\dots,(o,q_k)\}$ with distinct $q_j\in Q$
+attains (a), and attains (b) when $\outd_P(o)\ge\ind_P(s)$; otherwise
+$\{(q_1,s),\dots,(q_k,s)\}$ attains (b).
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:local}, $(o,s)$ leaves the output iff $\outd_{P\cup R}(o)\ge L+1$ or
+$\ind_{P\cup R}(s)\ge L+1$. A record raises $\outd(o)$ by one exactly when it is a new pair with
+owner $o$, and $\ind(s)$ by one exactly when it is a new pair with spender $s$; the only pair that
+does both is $(o,s)$, which is in $P$ and adds nothing. So $R$ needs at least
+$L+1-\outd_P(o)$ new pairs with owner $o$, or at least $L+1-\ind_P(s)$ new pairs with spender $s$.
+In channel S every spender of $R$ is in $Q$, so $s\in V$ gets none and only the first way is open.
+The injections named attain the bounds, since placeholders are distinct and new. Both numbers
+are at least $1$ because $(o,s)\in K(P)$ gives $\outd_P(o)\le L$ and $\ind_P(s)\le L$.
+\end{proof}
+
+\begin{proposition}[What the removal costs others]\label{prop:collateral}
+With the injection of Theorem~\ref{thm:remove} on $o$, the kept pairs that leave the output are
+exactly the kept pairs with owner $o$; with the injection on $s$, exactly the kept pairs with
+spender $s$. No other kept pair leaves.\end{proposition}
+\begin{proof}Only $\outd(o)$ (resp.\ $\ind(s)$) changes among the degrees of accounts of $V$, and
+it now exceeds $L$; apply Lemma~\ref{lem:local} to every kept pair. The new pairs are not kept,
+since their owner $o$ (resp.\ spender $s$) is over the limit.\end{proof}
+
+\section{Joining}
+Let $C_1,C_2\subseteq V$ be disjoint, each either an entity of $H(P)$ or a single account that is
+not in the output, and not both single accounts. Fix $x_0\in C_1$, $y_0\in C_2$. The change is:
+$x_0$ and $y_0$ are in one entity of $H(P\cup R)$. Attach is $C_1=\{a\}$ with $a$ outside the
+output and $C_2$ an entity; merge is two distinct entities.
+
+\begin{lemma}[A join uses a new kept pair at each side]\label{lem:cross}
+If $x_0$ and $y_0$ are in one entity of $H(P\cup R)$, then $K(P\cup R)$ contains a pair of
+$R\setminus P$ with an end in $C_1$, and one with an end in $C_2$.\end{lemma}
+\begin{proof}Take a simple path from $x_0$ to $y_0$ in $K(P\cup R)$. By Lemma~\ref{lem:mono} its pairs
+from $P$ are in $K(P)$, and pairs of $K(P)$ do not leave an entity of $H(P)$ (a single account
+outside the output has none). So the path leaves $C_1$, and enters $C_2$, through a new
+pair.\end{proof}
+
+\begin{lemma}[No room, no new kept pair]\label{lem:room}
+A new kept pair $(u,v)\in K(P\cup R)\setminus P$ with $u\in V$ needs room out at $u$; with
+$v\in V$ it needs room in at $v$.\end{lemma}
+\begin{proof}The new pair raises $\outd(u)$ (resp.\ $\ind(v)$) by one, and Lemma~\ref{lem:local}
+applies to $P\cup R$ as the new candidate set; a spender in $X$ is excluded by the
+filter.\end{proof}
+
+\begin{theorem}[Join, $L\geq 2$]\label{thm:join}
+Let $L\geq 2$. The least number of records for the change is:
+\begin{itemize}
+\item[(a)] channel S: $2$ if $\rho^{o}(C_1)$ and $\rho^{o}(C_2)$; otherwise no injection of
+any size produces it;
+\item[(b)] channel T: $1$ if $\rho^{o}(C_1)\wedge\rho^{i}(C_2)$ or
+$\rho^{i}(C_1)\wedge\rho^{o}(C_2)$; else $2$ if $\rho^{o}(C_1)\wedge\rho^{o}(C_2)$ or
+$\rho^{i}(C_1)\wedge\rho^{i}(C_2)$; otherwise no injection produces it.
+\end{itemize}
+Attaining injections, with $u\in C_1$, $v\in C_2$ having the room named and $q\in Q$:
+$\{(u,v)\}$ or $\{(v,u)\}$ for the count 1; $\{(u,q),(v,q)\}$ (room out) or $\{(q,u),(q,v)\}$
+(room in) for the count 2. None of them removes a pair of $K(P)$.
+\end{theorem}
+\begin{proof}
+\emph{Attaining.} Each named node gets one new pair in a direction in which it has room, so its
+degree stays at most $L$; a placeholder gets degree at most $2\le L$, which needs $L\geq 2$. By Lemma~\ref{lem:local}
+every pair of $K(P)$ stays kept, so $C_1$ and $C_2$ stay connected (an entity) or stay a single
+account, and the new pairs are kept, which joins them. A direct pair $(u,v)$ is new: were it in
+$P$, the room of both ends would make it kept, and $C_1,C_2$ would be one entity or $a$ would be
+in the output.
+
+\emph{Lower bounds.} Zero records give no change, since $C_1$ and $C_2$ are in different
+entities or one is outside the output. In channel S one record $(w,q)$ with $q\in Q$ has $q$ as
+an end that no other pair touches, so no path between two accounts of $V$ uses it, and by
+Lemma~\ref{lem:mono} no other path appears: S needs at least $2$. In channel T, one record that
+joins must be, by Lemma~\ref{lem:cross}, a kept pair with one end in $C_1$ and the other in $C_2$,
+which by Lemma~\ref{lem:room} needs room out at its owner and room in at its spender: that is the
+condition for the count 1.
+
+\emph{Not achievable.} By Lemmas~\ref{lem:cross} and \ref{lem:room} any joining injection has a
+new kept pair at a node of $C_1$ that has room in the direction of that pair, and likewise at
+$C_2$. In channel S every new pair has its spender in $Q$, so those nodes are owners and need
+room out: without $\rho^{o}(C_1)$ and $\rho^{o}(C_2)$ nothing joins. In channel T, if the
+conditions of the counts 1 and 2 all fail, then one side has no node with room in either
+direction (check the four cases), and nothing joins.
+\end{proof}
+
+\begin{theorem}[Join, $L=1$]\label{thm:join1}
+Let $L=1$. (a) In channel S no injection of any size produces the change. (b) In channel T the
+least number of records is $1$ if $\rho^{o}(C_1)\wedge\rho^{i}(C_2)$ or
+$\rho^{i}(C_1)\wedge\rho^{o}(C_2)$, attained by the direct pair of Theorem~\ref{thm:join};
+otherwise no injection produces it.
+\end{theorem}
+\begin{proof}
+At $L=1$ an account that owns a kept pair has out-degree $1$ in $P\cup R$, and one that is the
+spender of a kept pair has in-degree $1$; so in $K(P\cup R)$ every account has at most one kept
+pair out and at most one kept pair in. Suppose the change holds and take a simple path from $x_0$ to
+$y_0$ in $K(P\cup R)$. It meets $C_2$; let $z_m$ be its first node in $C_2$ and $z_0$ its last
+node in $C_1$ before $z_m$, which exists because the path starts in $C_1$. The part
+$z_0,z_1,\dots,z_m$ has its inner nodes in neither set. Two consecutive nodes $a,b$ of it may
+carry both kept pairs $(a,b)$ and $(b,a)$; these use the one kept pair out and the one kept pair
+in of both $a$ and $b$, so neither can meet another pair of the segment and $m=1$; then $z_0$ owns a
+new kept pair and is the spender of one (both are new, see below), and the conclusion below holds
+in both directions. Otherwise each step carries one kept pair; at an inner node the two pairs of
+the segment are one pair in and one pair out, since two out or two in would exceed the bound just
+stated; so the segment is directed, from $z_0$ to $z_m$ or the other way. Its first and last pairs are new, because pairs of $K(P)$ do
+not leave an entity (proof of Lemma~\ref{lem:cross}). If it runs from $z_0$ to $z_m$, then
+$z_0\in C_1$ owns a new kept pair and $z_m\in C_2$ is the spender of one, so by
+Lemma~\ref{lem:room} $\rho^{o}(C_1)\wedge\rho^{i}(C_2)$; the other direction gives
+$\rho^{i}(C_1)\wedge\rho^{o}(C_2)$. In channel S an account of $V$ is never the spender of a new
+pair, so neither direction is possible, which proves (a). For (b), when neither condition holds
+nothing joins; when one holds, one record suffices (the direct pair of Theorem~\ref{thm:join}: its
+two ends reach degree at most $1=L$ in the direction of the pair, and no pair of $K(P)$ is removed,
+by the argument given there, which does not use $L\geq 2$), and zero records do not suffice.
+\end{proof}
+
+\begin{remark}[What the statements do not cover]
+(i) Removal of a pair with more records than the minimum, or of several pairs at once.
+(ii) A limit applied repeatedly until no degree exceeds $L$ (the paper does not say which).
+(iii) Records that also change the class of an existing pair; injected pairs are new.
+(iv) Whether a real account can play the role of a placeholder; the counts assume fresh
+accounts, and an account that already has pairs has less room.
+(v) The arm restricted to owner-caused pairs admits no injected pair by its definition; that it
+is unchanged is item 3 of the formal core, not stated here.
+(vi) The removal injection on $s$ and the direct pairs of Theorem~\ref{thm:join} name a spender in
+$V$; for $s$ that is safe ($s$ is already a spender, so $s\notin X$), for a join the room-in
+condition carries $x\notin X$. Every account of $V$ is assumed to pass the account-kind filter as
+owner and as spender (both filters require an active externally owned account).
+\end{remark}
+
+\begin{remark}[The limit $L$]
+For a pair kept under two limits $L'<L$, Theorem~\ref{thm:remove} gives a smaller count under
+$L'$. Entities depend on the limit, so a join is compared across limits through its two accounts
+$x_0,y_0$, and only when, under both limits, they lie in two sets $C_1,C_2$ of the setting of this
+section (in particular they are separated). For $L\geq 2$ a possible join costs 1 or 2 records
+(Theorem~\ref{thm:join}). Under the smaller limit a join that cost 2 can become impossible, and
+one that cost 1 can cost 2 (a side loses room in or room out, or the account that had room leaves
+the entity); at $L=1$ every join in channel S is impossible (Theorem~\ref{thm:join1}). So, for
+such comparisons, a smaller limit makes removal cheaper, can make a join dearer by one record or
+rule it out, and never makes a possible join cost more than 2. E9 varies $L$ on the data.
+\end{remark}
+\end{document}

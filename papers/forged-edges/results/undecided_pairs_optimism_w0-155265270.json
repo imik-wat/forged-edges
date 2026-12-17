@@ -1,0 +1,523 @@
+{
+  "chain": "optimism",
+  "question": "can the undecided pairs of the attribution be decided by evidence that does not depend on a token's code, and what does the restricted heuristic lose",
+  "design": {
+    "file": "docs/EXPERIMENT_UNDECIDED.md",
+    "sha256_expected": "435c5ed02223f1f73b42f496da1516dc416efa02153aa621c306f33366ef5589"
+  },
+  "degree_limit": 10,
+  "limits": [
+    5,
+    10,
+    20,
+    50
+  ],
+  "window": {
+    "blocks": [
+      0,
+      155265270
+    ],
+    "chunks_used": 156,
+    "chunks_completed_on_disk": 156,
+    "corpus_complete": true,
+    "limited_to_chunks": null
+  },
+  "labels": {
+    "exchanges": 328,
+    "source": "dune",
+    "addresses": 4957,
+    "pinned": {
+      "source": "https://github.com/duneanalytics/spellbook",
+      "commit": "e5f9ff909fb2ca8d0e33f3f0b7035d4d567e7901",
+      "fetched_utc": "2026-11-16T15:18:40Z",
+      "sha256": {
+        "cex_evms_addresses.sql": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+        "cex_deposit_addresses.sql": "23aa83119d3e97c2f3ba6c347b680a9b3fc6e6c177d5826ab808491960e96509"
+      }
+    }
+  },
+  "candidates": {
+    "pairs": 138725,
+    "addresses": 138207,
+    "with_a_positive_registry_record": 58985,
+    "without": 79740
+  },
+  "records": {
+    "rows": 118645,
+    "receipt_does_not_contain_the_record": 0,
+    "by_class": {
+      "registry_positive": 0,
+      "owner_sent": 48466,
+      "allowance_spent": 0,
+      "stranger_zero_transfer": 60866,
+      "emitter_controlled": 9272,
+      "unexplained": 41,
+      "no_receipt": 0
+    }
+  },
+  "receipts": {
+    "transactions": 118533,
+    "from_cache": 118533,
+    "fetched": 0,
+    "by_endpoint": {},
+    "missing": 0
+  },
+  "transactions": {
+    "transactions": 68780,
+    "from_cache": 0,
+    "fetched": 68780,
+    "rejected_for_another_sender": {},
+    "requests": 5736,
+    "requests_answering_nothing": 74,
+    "by_endpoint": {
+      "https://optimism.gateway.tenderly.co": 36463,
+      "https://mainnet.optimism.io": 23093,
+      "https://optimism.drpc.org": 1444,
+      "https://10.rpc.thirdweb.com": 7780
+    },
+    "missing": 0,
+    "audit": {
+      "sampled": 200,
+      "checked": 200,
+      "not_checked": 0,
+      "contradicted": 0
+    },
+    "endpoints": [
+      "https://mainnet.optimism.io",
+      "https://10.rpc.thirdweb.com",
+      "https://optimism.gateway.tenderly.co",
+      "https://optimism.drpc.org"
+    ]
+  },
+  "state_calls": {
+    "points": 1029,
+    "from_cache": 0,
+    "fetched": 1029,
+    "by_endpoint": {
+      "https://optimism.gateway.tenderly.co": 309,
+      "https://optimism.drpc.org": 82,
+      "https://mainnet.optimism.io": 638
+    },
+    "missing": 0
+  },
+  "pairs": {
+    "old": {
+      "owner_caused": 106278,
+      "incomplete": 0,
+      "forged": 30797,
+      "unresolved": 1650
+    },
+    "primary": {
+      "owner_caused": 106824,
+      "incomplete": 0,
+      "forged": 30797,
+      "unresolved": 1104
+    },
+    "r1_only": {
+      "owner_caused": 106629,
+      "incomplete": 0,
+      "forged": 30797,
+      "unresolved": 1299
+    },
+    "listed": {
+      "owner_caused": 106833,
+      "incomplete": 0,
+      "forged": 31674,
+      "unresolved": 218
+    }
+  },
+  "raw_arm": {
+    "pairs_between_active_eoas": 138725,
+    "owners_over_limit": 13,
+    "spenders_over_limit": 165,
+    "pairs_dropped_by_limit": 135993,
+    "pairs_kept": 2732,
+    "addresses": 3941,
+    "entities": 1254,
+    "entities_of_two": 812,
+    "entities_of_three_to_ten": 419,
+    "entities_over_ten": 23,
+    "largest_entity": 37
+  },
+  "F1": {
+    "forged_pairs": 30797,
+    "records_asked": 57462,
+    "contradicted_pairs": 0,
+    "contradicted_in_the_raw_output": 0,
+    "reading": "holds"
+  },
+  "resolution": {
+    "unresolved_pairs": 1650,
+    "in_the_raw_output": 181,
+    "by_r1": 351,
+    "by_r3": 195,
+    "by_either": 546,
+    "by_r1_in_the_raw_output": 88,
+    "by_r3_in_the_raw_output": 75,
+    "by_either_in_the_raw_output": 163,
+    "permit_candidates": 546,
+    "permits_verified_by_form": {
+      "eip2612": 543
+    },
+    "records_with_a_verified_permit": 543,
+    "records_sent_to_the_owner": 317
+  },
+  "sensitivity_r2": {
+    "listed_tokens": 68,
+    "list": {
+      "name": "Uniswap Labs Default",
+      "version": "22.34.0",
+      "timestamp": "2026-11-19T18:01:01.413Z",
+      "sha256": "77b736eeb32c3436bc6d0483fba568c9b898362aa4920f57d048fe0f79c395be",
+      "tokens_on_this_chain": 68
+    },
+    "pairs_to_owner_caused": 555,
+    "pairs_to_forged": 877,
+    "pairs": {
+      "owner_caused": 106833,
+      "incomplete": 0,
+      "forged": 31674,
+      "unresolved": 218
+    }
+  },
+  "loss_at_the_limit_of_ten": {
+    "old": {
+      "arms": {
+        "no_forged": {
+          "pairs_between_active_eoas": 107928,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 163,
+          "pairs_dropped_by_limit": 105214,
+          "pairs_kept": 2714,
+          "addresses": 3912,
+          "entities": 1243,
+          "entities_of_two": 805,
+          "entities_of_three_to_ten": 415,
+          "entities_over_ten": 23,
+          "largest_entity": 37
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106278,
+          "owners_over_limit": 10,
+          "spenders_over_limit": 148,
+          "pairs_dropped_by_limit": 103685,
+          "pairs_kept": 2593,
+          "addresses": 3769,
+          "entities": 1201,
+          "entities_of_two": 780,
+          "entities_of_three_to_ten": 399,
+          "entities_over_ten": 22,
+          "largest_entity": 37
+        }
+      },
+      "comparison": {
+        "pairs_only_in_first": 181,
+        "pairs_only_in_second": 60,
+        "pairs_in_both": 2533,
+        "pairs_differing_share": 0.08687815428983417,
+        "addresses_only_in_first": 202,
+        "addresses_only_in_second": 59,
+        "addresses_in_both": 3710,
+        "addresses_differing_share": 0.06572651725006295,
+        "entities_first": 1243,
+        "entities_second": 1201,
+        "entities_identical": 1160,
+        "entities_differing_share": 0.09657320872274143,
+        "common_addresses_changing_entity": 36,
+        "common_addresses_changing_entity_share": 0.009703504043126684,
+        "first_entities_joining_several_second_entities": 2,
+        "second_entities_joining_several_first_entities": 0,
+        "reading": "moves"
+      },
+      "reading": "moves"
+    },
+    "primary": {
+      "arms": {
+        "no_forged": {
+          "pairs_between_active_eoas": 107928,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 163,
+          "pairs_dropped_by_limit": 105214,
+          "pairs_kept": 2714,
+          "addresses": 3912,
+          "entities": 1243,
+          "entities_of_two": 805,
+          "entities_of_three_to_ten": 415,
+          "entities_over_ten": 23,
+          "largest_entity": 37
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106824,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 160,
+          "pairs_dropped_by_limit": 104123,
+          "pairs_kept": 2701,
+          "addresses": 3899,
+          "entities": 1240,
+          "entities_of_two": 803,
+          "entities_of_three_to_ten": 415,
+          "entities_over_ten": 22,
+          "largest_entity": 37
+        }
+      },
+      "comparison": {
+        "pairs_only_in_first": 18,
+        "pairs_only_in_second": 5,
+        "pairs_in_both": 2696,
+        "pairs_differing_share": 0.008458992276572269,
+        "addresses_only_in_first": 19,
+        "addresses_only_in_second": 6,
+        "addresses_in_both": 3893,
+        "addresses_differing_share": 0.006380806533945891,
+        "entities_first": 1243,
+        "entities_second": 1240,
+        "entities_identical": 1235,
+        "entities_differing_share": 0.010416666666666666,
+        "common_addresses_changing_entity": 0,
+        "common_addresses_changing_entity_share": 0.0,
+        "first_entities_joining_several_second_entities": 0,
+        "second_entities_joining_several_first_entities": 0,
+        "reading": "moves"
+      },
+      "reading": "moves"
+    },
+    "r1_only": {
+      "arms": {
+        "no_forged": {
+          "pairs_between_active_eoas": 107928,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 163,
+          "pairs_dropped_by_limit": 105214,
+          "pairs_kept": 2714,
+          "addresses": 3912,
+          "entities": 1243,
+          "entities_of_two": 805,
+          "entities_of_three_to_ten": 415,
+          "entities_over_ten": 23,
+          "largest_entity": 37
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106629,
+          "owners_over_limit": 10,
+          "spenders_over_limit": 160,
+          "pairs_dropped_by_limit": 104001,
+          "pairs_kept": 2628,
+          "addresses": 3821,
+          "entities": 1222,
+          "entities_of_two": 793,
+          "entities_of_three_to_ten": 409,
+          "entities_over_ten": 20,
+          "largest_entity": 37
+        }
+      },
+      "comparison": {
+        "pairs_only_in_first": 93,
+        "pairs_only_in_second": 7,
+        "pairs_in_both": 2621,
+        "pairs_differing_share": 0.036751194413818446,
+        "addresses_only_in_first": 94,
+        "addresses_only_in_second": 3,
+        "addresses_in_both": 3818,
+        "addresses_differing_share": 0.024776500638569603,
+        "entities_first": 1243,
+        "entities_second": 1222,
+        "entities_identical": 1216,
+        "entities_differing_share": 0.02642113690952762,
+        "common_addresses_changing_entity": 0,
+        "common_addresses_changing_entity_share": 0.0,
+        "first_entities_joining_several_second_entities": 0,
+        "second_entities_joining_several_first_entities": 0,
+        "reading": "moves"
+      },
+      "reading": "moves"
+    },
+    "listed": {
+      "arms": {
+        "no_forged": {
+          "pairs_between_active_eoas": 107051,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 163,
+          "pairs_dropped_by_limit": 104337,
+          "pairs_kept": 2714,
+          "addresses": 3912,
+          "entities": 1243,
+          "entities_of_two": 805,
+          "entities_of_three_to_ten": 415,
+          "entities_over_ten": 23,
+          "largest_entity": 37
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106833,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 160,
+          "pairs_dropped_by_limit": 104123,
+          "pairs_kept": 2710,
+          "addresses": 3906,
+          "entities": 1240,
+          "entities_of_two": 803,
+          "entities_of_three_to_ten": 414,
+          "entities_over_ten": 23,
+          "largest_entity": 37
+        }
+      },
+      "comparison": {
+        "pairs_only_in_first": 9,
+        "pairs_only_in_second": 5,
+        "pairs_in_both": 2705,
+        "pairs_differing_share": 0.0051489518205222505,
+        "addresses_only_in_first": 12,
+        "addresses_only_in_second": 6,
+        "addresses_in_both": 3900,
+        "addresses_differing_share": 0.004594180704441042,
+        "entities_first": 1243,
+        "entities_second": 1240,
+        "entities_identical": 1237,
+        "entities_differing_share": 0.0072231139646869984,
+        "common_addresses_changing_entity": 0,
+        "common_addresses_changing_entity_share": 0.0,
+        "first_entities_joining_several_second_entities": 0,
+        "second_entities_joining_several_first_entities": 0,
+        "reading": "small"
+      },
+      "reading": "small"
+    }
+  },
+  "loss_at_each_limit": {
+    "5": {
+      "old": {
+        "reading": "moves"
+      },
+      "primary": {
+        "reading": "moves"
+      },
+      "r1_only": {
+        "reading": "moves"
+      },
+      "listed": {
+        "reading": "small"
+      }
+    },
+    "10": {
+      "old": {
+        "reading": "moves"
+      },
+      "primary": {
+        "reading": "moves"
+      },
+      "r1_only": {
+        "reading": "moves"
+      },
+      "listed": {
+        "reading": "small"
+      }
+    },
+    "20": {
+      "old": {
+        "reading": "moves"
+      },
+      "primary": {
+        "reading": "moves"
+      },
+      "r1_only": {
+        "reading": "moves"
+      },
+      "listed": {
+        "reading": "moves"
+      }
+    },
+    "50": {
+      "old": {
+        "reading": "moves"
+      },
+      "primary": {
+        "reading": "moves"
+      },
+      "r1_only": {
+        "reading": "moves"
+      },
+      "listed": {
+        "reading": "moves"
+      }
+    }
+  },
+  "readings": {
+    "F1": "holds",
+    "L0": "moves",
+    "L1": "moves",
+    "L1_text": "loses a material part",
+    "S": "small",
+    "S_label": "trusts the code of 68 listed tokens"
+  },
+  "undecided_in_the_raw_output_after_r1_r3": {
+    "pairs": 18,
+    "records": 61,
+    "by_kind": {
+      "emitter_controlled": 51,
+      "unexplained": 10
+    },
+    "by_token_class": {
+      "other": 49,
+      "registry": 10,
+      "decorated_impersonator": 2
+    },
+    "of_positive_value": 42,
+    "sent_by_the_named_spender": 27,
+    "distinct_tokens": 11
+  },
+  "traces": {
+    "records": 552,
+    "before_the_first_traced_block": 17,
+    "caller_named_spender": 331,
+    "caller_other": 32,
+    "caller_transaction_sender": 2,
+    "caller_owner": 170,
+    "owner_code_ran": 174,
+    "owner_code_ran_not_seen_by_r3": 22,
+    "caller_owner_not_seen_by_r3": 18,
+    "lookups": {
+      "transactions": 529,
+      "before_the_first_traced_block": 17,
+      "first_traced_block": 105235063,
+      "from_cache": 0,
+      "fetched": 512,
+      "missing": 0
+    }
+  },
+  "seconds": 8463.2,
+  "run_status": "of record",
+  "validation": {
+    "ok": true,
+    "checks": {
+      "design_unchanged": true,
+      "every_transaction_body_answered": true,
+      "no_body_with_another_sender": true,
+      "transaction_audit_checked_something": true,
+      "every_state_call_answered": true,
+      "no_receipt_missing": true,
+      "classes_add_up": true,
+      "owner_caused_grows_and_forged_shrinks": true,
+      "old_classes_equal_the_attribution": true
+    },
+    "attribution": "compared with the attribution artefact of the same window"
+  },
+  "manifest": {
+    "scripts_sha256": {
+      "self_authorization.py": "2a217fd80fc1378079d122f09bc8d05841d4f3538551bf562e762b5b6737c380",
+      "account_status.py": "8aaaf0ab55c1d9312de0fff1f892df09a2a3a165756137ac655f9306a02a80a5",
+      "fetch_approvals.py": "595e4a74e1197e656e0e3957b1a222981e44841c1ed2b84a0ff72ade46ac2ec2",
+      "fetch_approvals_rpc.py": "eab4e6f7093c6fd1f9670f8404e40fb9875a3bf3786dcf7f4b0fbe8fc316ff71",
+      "edge_provenance.py": "56399126c80ebdededa967612e04eab29a3fbb8e95a826bb835188a6aa848109",
+      "deposit_reuse.py": "b0f464a88c050342de87942e5266b77b00435d3deb83ccfb5a742d86edb789c0",
+      "approval_attribution.py": "078a15575a7ef5d35126f1b6967535efc8115e1fca277ec7fc74fa420bb2d184",
+      "undecided_pairs.py": "51a9caa4e972ee2465158627b8f6739491fd7983da721c559cd9f4cae731e97a",
+      "defence_baselines.py": "367d4c0c6aced330ac17d8c82ff9b25368598b0cba07784473cb2ddeb2f55ee7"
+    },
+    "git_head": "3db67d2f91b4899931e7844e59935a2bf43bf990",
+    "git_note": "the scripts are untracked at the time of the run",
+    "chain_dir": "/Volumes/Crucial X9/Rollups_paper/data/raw/hypersync_approvals/optimism",
+    "generated_utc": "2026-11-23T17:21:27Z",
+    "python": "3.11.13",
+    "numpy": "2.1.3",
+    "design_sha256": "435c5ed02223f1f73b42f496da1516dc416efa02153aa621c306f33366ef5589"
+  }
+}

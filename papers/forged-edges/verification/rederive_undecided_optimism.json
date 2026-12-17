@@ -1,0 +1,366 @@
+{
+ "what": "independent re-derivation of the run of record of undecided_pairs.py; see header",
+ "artefact": "2026-11-23T17:21:27Z",
+ "agreement": {
+  "compared": 57,
+  "equal": 57,
+  "differing": [],
+  "table": [
+   {
+    "count": "pairs.old.owner_caused",
+    "rederived": 106278,
+    "artefact": 106278,
+    "equal": true
+   },
+   {
+    "count": "pairs.old.incomplete",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "pairs.old.forged",
+    "rederived": 30797,
+    "artefact": 30797,
+    "equal": true
+   },
+   {
+    "count": "pairs.old.unresolved",
+    "rederived": 1650,
+    "artefact": 1650,
+    "equal": true
+   },
+   {
+    "count": "old.no_forged.kept",
+    "rederived": 2714,
+    "artefact": 2714,
+    "equal": true
+   },
+   {
+    "count": "old.no_forged.entities",
+    "rederived": 1243,
+    "artefact": 1243,
+    "equal": true
+   },
+   {
+    "count": "old.no_forged.addresses",
+    "rederived": 3912,
+    "artefact": 3912,
+    "equal": true
+   },
+   {
+    "count": "old.owner_caused.kept",
+    "rederived": 2593,
+    "artefact": 2593,
+    "equal": true
+   },
+   {
+    "count": "old.owner_caused.entities",
+    "rederived": 1201,
+    "artefact": 1201,
+    "equal": true
+   },
+   {
+    "count": "old.owner_caused.addresses",
+    "rederived": 3769,
+    "artefact": 3769,
+    "equal": true
+   },
+   {
+    "count": "old.pairs_differing_share",
+    "rederived": 0.08687815429,
+    "artefact": 0.08687815429,
+    "equal": true
+   },
+   {
+    "count": "old.addresses_differing_share",
+    "rederived": 0.06572651725,
+    "artefact": 0.06572651725,
+    "equal": true
+   },
+   {
+    "count": "old.entities_differing_share",
+    "rederived": 0.096573208723,
+    "artefact": 0.096573208723,
+    "equal": true
+   },
+   {
+    "count": "pairs.primary.owner_caused",
+    "rederived": 106824,
+    "artefact": 106824,
+    "equal": true
+   },
+   {
+    "count": "pairs.primary.incomplete",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "pairs.primary.forged",
+    "rederived": 30797,
+    "artefact": 30797,
+    "equal": true
+   },
+   {
+    "count": "pairs.primary.unresolved",
+    "rederived": 1104,
+    "artefact": 1104,
+    "equal": true
+   },
+   {
+    "count": "primary.no_forged.kept",
+    "rederived": 2714,
+    "artefact": 2714,
+    "equal": true
+   },
+   {
+    "count": "primary.no_forged.entities",
+    "rederived": 1243,
+    "artefact": 1243,
+    "equal": true
+   },
+   {
+    "count": "primary.no_forged.addresses",
+    "rederived": 3912,
+    "artefact": 3912,
+    "equal": true
+   },
+   {
+    "count": "primary.owner_caused.kept",
+    "rederived": 2701,
+    "artefact": 2701,
+    "equal": true
+   },
+   {
+    "count": "primary.owner_caused.entities",
+    "rederived": 1240,
+    "artefact": 1240,
+    "equal": true
+   },
+   {
+    "count": "primary.owner_caused.addresses",
+    "rederived": 3899,
+    "artefact": 3899,
+    "equal": true
+   },
+   {
+    "count": "primary.pairs_differing_share",
+    "rederived": 0.008458992277,
+    "artefact": 0.008458992277,
+    "equal": true
+   },
+   {
+    "count": "primary.addresses_differing_share",
+    "rederived": 0.006380806534,
+    "artefact": 0.006380806534,
+    "equal": true
+   },
+   {
+    "count": "primary.entities_differing_share",
+    "rederived": 0.010416666667,
+    "artefact": 0.010416666667,
+    "equal": true
+   },
+   {
+    "count": "pairs.r1_only.owner_caused",
+    "rederived": 106629,
+    "artefact": 106629,
+    "equal": true
+   },
+   {
+    "count": "pairs.r1_only.incomplete",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "pairs.r1_only.forged",
+    "rederived": 30797,
+    "artefact": 30797,
+    "equal": true
+   },
+   {
+    "count": "pairs.r1_only.unresolved",
+    "rederived": 1299,
+    "artefact": 1299,
+    "equal": true
+   },
+   {
+    "count": "r1_only.no_forged.kept",
+    "rederived": 2714,
+    "artefact": 2714,
+    "equal": true
+   },
+   {
+    "count": "r1_only.no_forged.entities",
+    "rederived": 1243,
+    "artefact": 1243,
+    "equal": true
+   },
+   {
+    "count": "r1_only.no_forged.addresses",
+    "rederived": 3912,
+    "artefact": 3912,
+    "equal": true
+   },
+   {
+    "count": "r1_only.owner_caused.kept",
+    "rederived": 2628,
+    "artefact": 2628,
+    "equal": true
+   },
+   {
+    "count": "r1_only.owner_caused.entities",
+    "rederived": 1222,
+    "artefact": 1222,
+    "equal": true
+   },
+   {
+    "count": "r1_only.owner_caused.addresses",
+    "rederived": 3821,
+    "artefact": 3821,
+    "equal": true
+   },
+   {
+    "count": "r1_only.pairs_differing_share",
+    "rederived": 0.036751194414,
+    "artefact": 0.036751194414,
+    "equal": true
+   },
+   {
+    "count": "r1_only.addresses_differing_share",
+    "rederived": 0.024776500639,
+    "artefact": 0.024776500639,
+    "equal": true
+   },
+   {
+    "count": "r1_only.entities_differing_share",
+    "rederived": 0.02642113691,
+    "artefact": 0.02642113691,
+    "equal": true
+   },
+   {
+    "count": "pairs.listed.owner_caused",
+    "rederived": 106833,
+    "artefact": 106833,
+    "equal": true
+   },
+   {
+    "count": "pairs.listed.incomplete",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "pairs.listed.forged",
+    "rederived": 31674,
+    "artefact": 31674,
+    "equal": true
+   },
+   {
+    "count": "pairs.listed.unresolved",
+    "rederived": 218,
+    "artefact": 218,
+    "equal": true
+   },
+   {
+    "count": "listed.no_forged.kept",
+    "rederived": 2714,
+    "artefact": 2714,
+    "equal": true
+   },
+   {
+    "count": "listed.no_forged.entities",
+    "rederived": 1243,
+    "artefact": 1243,
+    "equal": true
+   },
+   {
+    "count": "listed.no_forged.addresses",
+    "rederived": 3912,
+    "artefact": 3912,
+    "equal": true
+   },
+   {
+    "count": "listed.owner_caused.kept",
+    "rederived": 2710,
+    "artefact": 2710,
+    "equal": true
+   },
+   {
+    "count": "listed.owner_caused.entities",
+    "rederived": 1240,
+    "artefact": 1240,
+    "equal": true
+   },
+   {
+    "count": "listed.owner_caused.addresses",
+    "rederived": 3906,
+    "artefact": 3906,
+    "equal": true
+   },
+   {
+    "count": "listed.pairs_differing_share",
+    "rederived": 0.005148951821,
+    "artefact": 0.005148951821,
+    "equal": true
+   },
+   {
+    "count": "listed.addresses_differing_share",
+    "rederived": 0.004594180704,
+    "artefact": 0.004594180704,
+    "equal": true
+   },
+   {
+    "count": "listed.entities_differing_share",
+    "rederived": 0.007223113965,
+    "artefact": 0.007223113965,
+    "equal": true
+   },
+   {
+    "count": "resolution.by_r1",
+    "rederived": 351,
+    "artefact": 351,
+    "equal": true
+   },
+   {
+    "count": "resolution.by_r3",
+    "rederived": 195,
+    "artefact": 195,
+    "equal": true
+   },
+   {
+    "count": "resolution.by_either",
+    "rederived": 546,
+    "artefact": 546,
+    "equal": true
+   },
+   {
+    "count": "resolution.by_either_in_the_raw_output",
+    "rederived": 163,
+    "artefact": 163,
+    "equal": true
+   },
+   {
+    "count": "F1.contradicted_pairs",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   }
+  ]
+ },
+ "raw_check": {
+  "pairs": 163,
+  "records": 449,
+  "transactions": 449,
+  "served": 449,
+  "not_served": 0,
+  "by_endpoint": {
+   "https://mainnet.optimism.io": 352,
+   "https://optimism.drpc.org": 97
+  },
+  "identical_to_the_cache": 449
+ },
+ "generated_utc": "2026-11-23T17:47:16Z"
+}

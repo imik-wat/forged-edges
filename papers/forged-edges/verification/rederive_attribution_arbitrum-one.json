@@ -1,0 +1,472 @@
+{
+ "what": "independent re-derivation of the run of record; see the script header",
+ "artefacts": {
+  "self_authorization": "2026-11-18T14:03:09Z",
+  "approval_attribution": "2026-11-18T14:41:50Z"
+ },
+ "inputs": {
+  "registry_tokens": 8,
+  "active_eoas_in_cache": 545834,
+  "exchange_addresses": 4957,
+  "chunks": 492,
+  "cached_receipts": 243277
+ },
+ "counts": {
+  "rows": 688224664,
+  "erc20_form": 677557049,
+  "rows_with_a_topic_not_32_bytes": 0,
+  "pairs_between_active_eoas": 566380,
+  "exchange_spender_removed": 90761,
+  "candidate_pairs": 475619,
+  "candidate_addresses": 468109,
+  "with_a_positive_registry_record": 426497,
+  "without": 49122,
+  "records": 248422,
+  "transactions": 242646,
+  "records_by_kind": {
+   "owner_sent": 115670,
+   "emitter_controlled": 119537,
+   "stranger_zero_transfer": 6899,
+   "unexplained": 6309,
+   "allowance_spent": 7
+  },
+  "pairs_by_class": {
+   "owner_caused": 34888,
+   "unresolved": 9354,
+   "forged": 4880
+  },
+  "raw": {
+   "candidates": 475619,
+   "kept": 10693,
+   "entities": 4619,
+   "addresses": 15147,
+   "spenders_over_limit": 490,
+   "owners_over_limit": 36
+  },
+  "no_forged": {
+   "candidates": 470739,
+   "kept": 10357,
+   "entities": 4530,
+   "addresses": 14729,
+   "spenders_over_limit": 480,
+   "owners_over_limit": 36
+  },
+  "owner_caused": {
+   "candidates": 461385,
+   "kept": 10153,
+   "entities": 4406,
+   "addresses": 14406,
+   "spenders_over_limit": 437,
+   "owners_over_limit": 36
+  },
+  "raw_vs_no_forged": {
+   "pairs_only_in_first": 349,
+   "pairs_only_in_second": 13,
+   "pairs_differing_share": 0.03381281524378853,
+   "addresses_differing_share": 0.029677504451625668,
+   "entities_identical": 4511,
+   "entities_differing_share": 0.02738249245364381
+  },
+  "raw_vs_owner_caused": {
+   "pairs_only_in_first": 682,
+   "pairs_only_in_second": 142,
+   "pairs_differing_share": 0.0760498384863867,
+   "addresses_differing_share": 0.06944081525999478,
+   "entities_identical": 4268,
+   "entities_differing_share": 0.10279587975614883
+  },
+  "forged_pairs": 4880,
+  "forged_pairs_kept_in_raw": 349,
+  "forged_distinct_spenders": 140,
+  "forged_distinct_owners": 4831,
+  "most_owners_named_by_one_forged_spender": 1902
+ },
+ "description_of_the_forged_pairs_in_the_output": {
+  "pairs": 349,
+  "distinct_spenders": 124,
+  "distinct_owners": 330,
+  "spenders_by_number_of_forged_owners_kept": {
+   "1": 60,
+   "2": 14,
+   "3": 11,
+   "4": 8,
+   "5": 13,
+   "6": 7,
+   "7": 4,
+   "8": 3,
+   "9": 3,
+   "10": 1
+  },
+  "spenders_whose_every_candidate_pair_is_forged": 115,
+  "raw_entities_containing_a_forged_pair": 109,
+  "of_which_made_of_forged_pairs_only": 93,
+  "addresses_in_entities_made_of_forged_pairs_only": 401,
+  "largest_entity_made_of_forged_pairs_only": 16,
+  "entities_made_of_forged_pairs_only_with_two_or_more_owners": 55
+ },
+ "agreement": {
+  "compared": 56,
+  "equal": 56,
+  "differing": [],
+  "table": [
+   {
+    "count": "rows",
+    "rederived": 688224664,
+    "artefact": 688224664,
+    "equal": true
+   },
+   {
+    "count": "erc20_form",
+    "rederived": 677557049,
+    "artefact": 677557049,
+    "equal": true
+   },
+   {
+    "count": "pairs_between_active_eoas",
+    "rederived": 566380,
+    "artefact": 566380,
+    "equal": true
+   },
+   {
+    "count": "exchange_spender_removed",
+    "rederived": 90761,
+    "artefact": 90761,
+    "equal": true
+   },
+   {
+    "count": "candidate_pairs",
+    "rederived": 475619,
+    "artefact": 475619,
+    "equal": true
+   },
+   {
+    "count": "candidate_addresses",
+    "rederived": 468109,
+    "artefact": 468109,
+    "equal": true
+   },
+   {
+    "count": "with_a_positive_registry_record",
+    "rederived": 426497,
+    "artefact": 426497,
+    "equal": true
+   },
+   {
+    "count": "without",
+    "rederived": 49122,
+    "artefact": 49122,
+    "equal": true
+   },
+   {
+    "count": "records",
+    "rederived": 248422,
+    "artefact": 248422,
+    "equal": true
+   },
+   {
+    "count": "transactions",
+    "rederived": 242646,
+    "artefact": 242646,
+    "equal": true
+   },
+   {
+    "count": "forged_pairs",
+    "rederived": 4880,
+    "artefact": 4880,
+    "equal": true
+   },
+   {
+    "count": "forged_pairs_kept_in_raw",
+    "rederived": 349,
+    "artefact": 349,
+    "equal": true
+   },
+   {
+    "count": "forged_distinct_spenders",
+    "rederived": 140,
+    "artefact": 140,
+    "equal": true
+   },
+   {
+    "count": "forged_distinct_owners",
+    "rederived": 4831,
+    "artefact": 4831,
+    "equal": true
+   },
+   {
+    "count": "most_owners_named_by_one_forged_spender",
+    "rederived": 1902,
+    "artefact": 1902,
+    "equal": true
+   },
+   {
+    "count": "records.registry_positive",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "records.owner_sent",
+    "rederived": 115670,
+    "artefact": 115670,
+    "equal": true
+   },
+   {
+    "count": "records.allowance_spent",
+    "rederived": 7,
+    "artefact": 7,
+    "equal": true
+   },
+   {
+    "count": "records.stranger_zero_transfer",
+    "rederived": 6899,
+    "artefact": 6899,
+    "equal": true
+   },
+   {
+    "count": "records.emitter_controlled",
+    "rederived": 119537,
+    "artefact": 119537,
+    "equal": true
+   },
+   {
+    "count": "records.unexplained",
+    "rederived": 6309,
+    "artefact": 6309,
+    "equal": true
+   },
+   {
+    "count": "records.no_receipt",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "pairs.owner_caused",
+    "rederived": 34888,
+    "artefact": 34888,
+    "equal": true
+   },
+   {
+    "count": "pairs.incomplete",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "pairs.forged",
+    "rederived": 4880,
+    "artefact": 4880,
+    "equal": true
+   },
+   {
+    "count": "pairs.unresolved",
+    "rederived": 9354,
+    "artefact": 9354,
+    "equal": true
+   },
+   {
+    "count": "raw.candidates",
+    "rederived": 475619,
+    "artefact": 475619,
+    "equal": true
+   },
+   {
+    "count": "raw.kept",
+    "rederived": 10693,
+    "artefact": 10693,
+    "equal": true
+   },
+   {
+    "count": "raw.addresses",
+    "rederived": 15147,
+    "artefact": 15147,
+    "equal": true
+   },
+   {
+    "count": "raw.entities",
+    "rederived": 4619,
+    "artefact": 4619,
+    "equal": true
+   },
+   {
+    "count": "raw.spenders_over_limit",
+    "rederived": 490,
+    "artefact": 490,
+    "equal": true
+   },
+   {
+    "count": "raw.owners_over_limit",
+    "rederived": 36,
+    "artefact": 36,
+    "equal": true
+   },
+   {
+    "count": "no_forged.candidates",
+    "rederived": 470739,
+    "artefact": 470739,
+    "equal": true
+   },
+   {
+    "count": "no_forged.kept",
+    "rederived": 10357,
+    "artefact": 10357,
+    "equal": true
+   },
+   {
+    "count": "no_forged.addresses",
+    "rederived": 14729,
+    "artefact": 14729,
+    "equal": true
+   },
+   {
+    "count": "no_forged.entities",
+    "rederived": 4530,
+    "artefact": 4530,
+    "equal": true
+   },
+   {
+    "count": "no_forged.spenders_over_limit",
+    "rederived": 480,
+    "artefact": 480,
+    "equal": true
+   },
+   {
+    "count": "no_forged.owners_over_limit",
+    "rederived": 36,
+    "artefact": 36,
+    "equal": true
+   },
+   {
+    "count": "owner_caused.candidates",
+    "rederived": 461385,
+    "artefact": 461385,
+    "equal": true
+   },
+   {
+    "count": "owner_caused.kept",
+    "rederived": 10153,
+    "artefact": 10153,
+    "equal": true
+   },
+   {
+    "count": "owner_caused.addresses",
+    "rederived": 14406,
+    "artefact": 14406,
+    "equal": true
+   },
+   {
+    "count": "owner_caused.entities",
+    "rederived": 4406,
+    "artefact": 4406,
+    "equal": true
+   },
+   {
+    "count": "owner_caused.spenders_over_limit",
+    "rederived": 437,
+    "artefact": 437,
+    "equal": true
+   },
+   {
+    "count": "owner_caused.owners_over_limit",
+    "rederived": 36,
+    "artefact": 36,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_no_forged.pairs_only_in_first",
+    "rederived": 349,
+    "artefact": 349,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_no_forged.pairs_only_in_second",
+    "rederived": 13,
+    "artefact": 13,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_no_forged.entities_identical",
+    "rederived": 4511,
+    "artefact": 4511,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_no_forged.pairs_differing_share",
+    "rederived": 0.033812815244,
+    "artefact": 0.033812815244,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_no_forged.addresses_differing_share",
+    "rederived": 0.029677504452,
+    "artefact": 0.029677504452,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_no_forged.entities_differing_share",
+    "rederived": 0.027382492454,
+    "artefact": 0.027382492454,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_owner_caused.pairs_only_in_first",
+    "rederived": 682,
+    "artefact": 682,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_owner_caused.pairs_only_in_second",
+    "rederived": 142,
+    "artefact": 142,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_owner_caused.entities_identical",
+    "rederived": 4268,
+    "artefact": 4268,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_owner_caused.pairs_differing_share",
+    "rederived": 0.076049838486,
+    "artefact": 0.076049838486,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_owner_caused.addresses_differing_share",
+    "rederived": 0.06944081526,
+    "artefact": 0.06944081526,
+    "equal": true
+   },
+   {
+    "count": "raw_vs_owner_caused.entities_differing_share",
+    "rederived": 0.102795879756,
+    "artefact": 0.102795879756,
+    "equal": true
+   }
+  ]
+ },
+ "raw_receipt_check": {
+  "transactions_needed": 478,
+  "receipts_served": 478,
+  "served_by": {
+   "https://arb1.arbitrum.io/rpc": 448,
+   "https://arbitrum.drpc.org": 30
+  },
+  "records_checked": 478,
+  "records_failing_a_condition": 0,
+  "conditions_met": {
+   "sent_by_the_spender": 478,
+   "not_sent_by_the_owner": 478,
+   "approval_log_present": 478,
+   "zero_transfer_out_of_the_owner": 478,
+   "no_positive_transfer_out_of_the_owner": 478,
+   "called_the_token_directly": 478,
+   "status_ok": 478
+  },
+  "pairs": 349,
+  "pairs_with_every_record_confirmed": 349
+ },
+ "generated_utc": "2026-11-18T15:43:59Z"
+}

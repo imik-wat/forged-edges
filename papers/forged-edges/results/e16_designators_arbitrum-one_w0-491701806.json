@@ -1,0 +1,66 @@
+{
+ "chain": "arbitrum-one",
+ "part": "designators",
+ "window": [
+  0,
+  491701806
+ ],
+ "design": "docs/EXPERIMENT_ROUND5_CHECKS.md",
+ "forged_records": 6863,
+ "queries": 27439,
+ "answered": 27439,
+ "unanswered": 0,
+ "accounts": 4970,
+ "accounts_holding_designator_at_a_record_block": 203,
+ "records_with_owner_or_spender_holding_designator": 337,
+ "accounts_with_other_code": 0,
+ "endpoints": [
+  "https://arbitrum-one.public.blastapi.io",
+  "https://arb1.arbitrum.io/rpc"
+ ],
+ "run_status": "of record",
+ "manifest": {
+  "design_sha256": "5fefd63fb36c7039dd4501067647f09cebe79eadb0062c138c93a2a7507e5ae8",
+  "code_sha256": {
+   "round5_checks.py": "9be04a9897138c8328c6553f648644dfc5d5b9b6b8c7bf03f142c27393886c81",
+   "two_sided.py": "d76b3f86581fe1e9b2c04894eee4d123016c58760bd24c8da3e70eb622eebb72",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "review_checks.py": "060d7eeff7538b204a7d06d2544e92e33cf002b28a3cddf0eb71652d07034bf8",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879"
+  },
+  "frame_sha256": "089bbe1eafa86e671331128eade8841f4b21ffbf4fe9b650ec5374b8f56a9107",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_arbitrum-one_w0-491701806.json",
+    "sha256": "56c336541e009f0fa95b0bab9cf2c1d77af9cb9278324f4d84929e907dd0357d"
+   },
+   "defence_baselines": {
+    "file": "defence_baselines_arbitrum-one_w0-491701806.json",
+    "sha256": "e3860e662988a64ae72481402e420104dc3c751b15b0f6fee5d15f18c67d23f5"
+   },
+   "evidence_kinds": {
+    "file": "evidence_kinds_arbitrum-one_w0-491701806.json",
+    "sha256": "f7e8081cc8b9c216d422907852ae7b98cbb6e9d7e64de1e59bd23b375fa9bb14"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_arbitrum-one_w0-491701806.json",
+    "sha256": "0ad4bca63455b9b9bd1e86584ecaee80ebc0824a9e935a46f3b8dde7221e2811"
+   },
+   "self_authorization": {
+    "file": "self_authorization_arbitrum-one_w0-491701806.json",
+    "sha256": "2053168b3916fb79081793642bbb80e7c2f0c70fb697f84122b28ccec58bad18"
+   },
+   "special_accounts": {
+    "file": "special_accounts_arbitrum-one_w0-491701806.json",
+    "sha256": "2f9cb4988d2f496555905cf9215a97d3d5f9f7b4ee22f1ff6ab198297d43f0d4"
+   },
+   "undecided_pairs": {
+    "file": "undecided_pairs_arbitrum-one_w0-491701806.json",
+    "sha256": "313591bedf21f4c3103ec693e81a1c383ae363cd57d0f4042df20d2332cfbfb6"
+   }
+  },
+  "generated_utc": "2026-12-06T10:13:47Z"
+ },
+ "seconds": 526.8
+}

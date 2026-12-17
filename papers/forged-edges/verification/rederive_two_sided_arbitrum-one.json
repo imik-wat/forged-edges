@@ -1,0 +1,185 @@
+{
+ "chain": "arbitrum-one",
+ "limit": 10,
+ "last_block": 491701806,
+ "logs": {
+  "rows": 4854137,
+  "transfer_shaped": 4552796,
+  "transactions_with_logs": 4552796
+ },
+ "section3": {
+  "transactions": 4552796,
+  "first_failing": {
+   "status": 0,
+   "input_longer_than_100_bytes": 158,
+   "input_malformed": 0,
+   "zero_amount": 26790,
+   "self": 6018,
+   "logs_missing": 0,
+   "no_matching_transfer": 0
+  },
+  "draws": 4519830,
+  "drawing_transactions": 4519830,
+  "drawing_pairs": 477327,
+  "diagnostics": {
+   "input_exactly_100_bytes": 4552638,
+   "input_shorter_than_100_bytes": 0,
+   "input_100_bytes_other_selector": 0,
+   "input_100_bytes_high_bytes_not_zero": 0,
+   "input_decoded": 4552638,
+   "status_1_without_any_log": 0,
+   "with_any_log": 4552796,
+   "decoded_with_matching_transfer_log": 4552638
+  },
+  "kinds": {
+   "0": 271114,
+   "1": 1,
+   "120": 40,
+   "2": 4281641
+  },
+  "block_min": 3290718,
+  "block_max": 491701772
+ },
+ "arms": {
+  "two_sided": {
+   "pairs": 365034,
+   "output": {
+    "pairs_kept": 3330,
+    "addresses": 4907,
+    "entities": 1597
+   }
+  },
+  "no_forged": {
+   "pairs": 470739,
+   "output": {
+    "pairs_kept": 10357,
+    "addresses": 14729,
+    "entities": 4530
+   }
+  },
+  "E_minus": {
+   "pairs": 465470,
+   "output": {
+    "pairs_kept": 10299,
+    "addresses": 14652,
+    "entities": 4509
+   }
+  }
+ },
+ "section4": {
+  "drawing_pairs": 477327,
+  "drawing_pairs_both_addresses_nodes": 365815,
+  "drawing_pairs_candidate": 365034,
+  "two_sided_arm_pairs": 365034,
+  "two_sided_output": {
+   "pairs_kept": 3330,
+   "addresses": 4907,
+   "entities": 1597
+  },
+  "comparisons": {
+   "no_forged_vs_two_sided": {
+    "shares": {
+     "pairs": 0.7532337402076881,
+     "addresses": 0.7276615045681332,
+     "entities": 0.7809391165937127
+    },
+    "reading": "moves",
+    "identical_entities": 1101,
+    "reference_kept_pairs": 10357,
+    "reference_kept_in_two_sided_arm": 2709,
+    "reference_kept_in_two_sided_arm_share": 0.26156222844453025,
+    "reference_kept_in_two_sided_output": 2709
+   },
+   "E_minus_vs_two_sided": {
+    "shares": {
+     "pairs": 0.7514657383657017,
+     "addresses": 0.7258810500944564,
+     "entities": 0.7797761790567546
+    },
+    "reading": "moves",
+    "identical_entities": 1102,
+    "reference_kept_pairs": 10299,
+    "reference_kept_in_two_sided_arm": 2713,
+    "reference_kept_in_two_sided_arm_share": 0.2634236333624624,
+    "reference_kept_in_two_sided_output": 2713
+   }
+  },
+  "e_minus": "computed"
+ },
+ "section6": {
+  "forged": {
+   "two_sided_pairs": 0,
+   "kept": 0
+  },
+  "owner_caused": {
+   "two_sided_pairs": 365034,
+   "kept": 3330
+  },
+  "unresolved": {
+   "two_sided_pairs": 0,
+   "kept": 0
+  }
+ },
+ "section5": {
+  "drawing_pairs_not_candidate": 112293,
+  "excluded_known_other_kind": 23484,
+  "excluded_spender_exchange": 88809,
+  "N": 0,
+  "N_both_active_in_cache": 0,
+  "N_empty": true
+ },
+ "inputs": {
+  "transactions": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/arbitrum-one/transactions.parquet",
+   "sha256": "5e9c97a9ea1caaa6e755df234948c29243cdb94fe6e186a9a15f41a5218ca2f2"
+  },
+  "logs": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/arbitrum-one/logs.parquet",
+   "sha256": "d7781e607d626adfbaa1888ced6330de223e6834bb7c01f2c3d013694df22c2d"
+  },
+  "manifest": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/arbitrum-one/manifest.json",
+   "sha256": "65717da2b5c6c35941cf6f25ccf7fb4175dbd5b70a1fe5875a2275b047dd31f3"
+  },
+  "frame": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/frames/arbitrum-one_e11.pkl",
+   "sha256": "089bbe1eafa86e671331128eade8841f4b21ffbf4fe9b650ec5374b8f56a9107",
+   "sidecar_matches": true
+  },
+  "account_status": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/data/account_status/arbitrum-one.json",
+   "sha256": "af2489910b79c01ad38125e002e3d4c33cdb20ee83a288e3332b8b1323d75686"
+  },
+  "exchanges": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/data/labels/dune-spellbook/cex_evms_addresses.sql",
+   "sha256": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+   "source_json_pin_checked": true
+  },
+  "registry": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/results/reference_arbitrum-one_w0-491701806.json",
+   "sha256": "7d7250b40d1217dab805c4c335f03134353d8dbb6fb7efea9d1ae748485dbbad"
+  }
+ },
+ "manifest_check": {
+  "transactions.parquet": {
+   "sha256": "5e9c97a9ea1caaa6e755df234948c29243cdb94fe6e186a9a15f41a5218ca2f2",
+   "rows": 4552796,
+   "manifest_agrees": true
+  },
+  "logs.parquet": {
+   "sha256": "d7781e607d626adfbaa1888ced6330de223e6834bb7c01f2c3d013694df22c2d",
+   "rows": 4854137,
+   "manifest_agrees": true
+  },
+  "block_reached": 491701807,
+  "block_reached_stated": true
+ },
+ "side_inputs": {
+  "exchange_addresses": 4957,
+  "account_codes": 3852451,
+  "registry_contracts": 8
+ },
+ "code_sha256": "a8d43c05cbb35388353739f5c0ddfb15a83df40a0e0fe19547acccb0f7c14b98",
+ "seconds": 49.5,
+ "status": "ok"
+}

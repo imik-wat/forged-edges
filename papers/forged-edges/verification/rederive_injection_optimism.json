@@ -1,0 +1,42 @@
+{
+  "chain": "optimism",
+  "window": "w0-155265270",
+  "design": "docs/EXPERIMENT_INJECTION.md, section 5 and the entry of 2026-12-03",
+  "evaluations": 16352,
+  "spot_every": 100,
+  "g4": {
+    "failures": 0,
+    "reading": "passes",
+    "artefact_reading": "passes"
+  },
+  "c4": {
+    "failures": 0,
+    "reading": "holds on the sample",
+    "artefact_reading": "holds on the sample"
+  },
+  "disagreements_by_field": {},
+  "group_disagreements": [],
+  "sample_shape": [],
+  "checks": {
+    "cases_file_is_the_one_of_the_artefact": true,
+    "pair_classes_equal_the_attribution": true,
+    "raw_output_equals_the_attribution": true,
+    "every_state_point_cached": true,
+    "strict_equals_e11": true,
+    "no_zero_records_equals_e11": true,
+    "state_change_equals_e11": true,
+    "state_consistent_equals_e11": true,
+    "every_case_on_both_channels": true,
+    "every_evaluation_agrees": true,
+    "every_group_count_agrees": true,
+    "sample_shape_as_designed": true
+  },
+  "ok": true,
+  "inputs": {
+    "rows_between_active_eoas": 403331,
+    "candidate_pairs": 138725,
+    "artefact": "injection_optimism_w0-155265270.json",
+    "cases_file_sha256": "b6f5eea1d1bb930bcddd0fcfdfc7a300cd21df206a078b6e546cc3828801e702"
+  },
+  "seconds": 138.4
+}

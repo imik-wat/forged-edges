@@ -1,0 +1,12 @@
+{
+ "chain": "optimism",
+ "counts": {
+  "evaluations": 24490,
+  "prescription_agrees": 24490,
+  "sufficiency_agrees": 24471,
+  "minimality_agrees": 13154
+ },
+ "disagreements": [],
+ "agree": true,
+ "seconds": 1.0
+}

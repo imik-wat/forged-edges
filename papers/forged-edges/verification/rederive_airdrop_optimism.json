@@ -1,0 +1,1132 @@
+{
+ "what": "independent re-derivation of an E10 artefact (airdrop multi-participation); see the script header",
+ "artefact": {
+  "file": "airdrop_optimism_w0-155265270.json",
+  "generated_utc": null
+ },
+ "counts": {
+  "airdrops": {
+   "primary": 40274,
+   "literal": 39790,
+   "both": 39790,
+   "primary_zero_amount": 30,
+   "primary_by_token_class": {
+    "registry": 675,
+    "exact_impersonator": 1,
+    "decorated_impersonator": 101,
+    "other": 39497
+   },
+   "literal_by_token_class": {
+    "registry": 272,
+    "exact_impersonator": 1,
+    "decorated_impersonator": 99,
+    "other": 39418
+   },
+   "primary_recipients": 339050783
+  },
+  "forward_records": {
+   "matched": 29865360,
+   "after_collector_rules": 29596161
+  },
+  "collectors": {
+   "looked_up": 439853,
+   "active_eoa": 284318
+  },
+  "arms": {
+   "raw": {
+    "aggregations": 552202,
+    "candidate_links": 3665854,
+    "links_kept": 530356,
+    "addresses": 606655,
+    "entities": 96510,
+    "entities_of_two": 0,
+    "entities_of_three_to_ten": 90581,
+    "entities_over_ten": 5929,
+    "largest_entity": 1000,
+    "entities_set_aside": 78,
+    "addresses_set_aside": 2286735
+   },
+   "moderate": {
+    "aggregations": 552120,
+    "candidate_links": 3665681,
+    "links_kept": 530237,
+    "addresses": 606575,
+    "entities": 96509,
+    "entities_of_two": 0,
+    "entities_of_three_to_ten": 90581,
+    "entities_over_ten": 5928,
+    "largest_entity": 1000,
+    "entities_set_aside": 78,
+    "addresses_set_aside": 2286700
+   },
+   "strict": {
+    "aggregations": 15213,
+    "candidate_links": 122832,
+    "links_kept": 87986,
+    "addresses": 95372,
+    "entities": 10102,
+    "entities_of_two": 0,
+    "entities_of_three_to_ten": 8883,
+    "entities_over_ten": 1219,
+    "largest_entity": 1000,
+    "entities_set_aside": 16,
+    "addresses_set_aside": 34033
+   },
+   "no_forged": {
+    "aggregations": 552198,
+    "candidate_links": 3665737,
+    "links_kept": 530239,
+    "addresses": 606577,
+    "entities": 96509,
+    "entities_of_two": 0,
+    "entities_of_three_to_ten": 90581,
+    "entities_over_ten": 5928,
+    "largest_entity": 1000,
+    "entities_set_aside": 78,
+    "addresses_set_aside": 2286735
+   },
+   "owner_caused": {
+    "aggregations": 46720,
+    "candidate_links": 455787,
+    "links_kept": 201348,
+    "addresses": 219651,
+    "entities": 22300,
+    "entities_of_two": 0,
+    "entities_of_three_to_ten": 19444,
+    "entities_over_ten": 2856,
+    "largest_entity": 1000,
+    "entities_set_aside": 38,
+    "addresses_set_aside": 221812
+   }
+  },
+  "literal_variant_raw": {
+   "aggregations": 539112,
+   "candidate_links": 3536381,
+   "links_kept": 455429,
+   "addresses": 527431,
+   "entities": 89897,
+   "entities_of_two": 0,
+   "entities_of_three_to_ten": 85134,
+   "entities_over_ten": 4763,
+   "largest_entity": 1000,
+   "entities_set_aside": 67,
+   "addresses_set_aside": 2241512
+  },
+  "records_by_kind": {
+   "registry_positive": 210911,
+   "owner_sent": 238097,
+   "owner_code": 148708,
+   "stranger_zero_transfer": 200,
+   "emitter_controlled": 11260054,
+   "unexplained": 0,
+   "no_receipt": 0
+  },
+  "candidate_links_by_class": {
+   "owner_caused": 467219,
+   "incomplete": 0,
+   "forged": 117,
+   "unresolved": 3198518
+  },
+  "comparisons": {
+   "raw_vs_moderate": {
+    "pairs_only_in_first": 119,
+    "pairs_only_in_second": 0,
+    "pairs_in_both": 530237,
+    "addresses_only_in_first": 80,
+    "addresses_only_in_second": 0,
+    "addresses_in_both": 606575,
+    "entities_first": 96510,
+    "entities_second": 96509,
+    "entities_identical": 96505,
+    "reading": "barely"
+   },
+   "moderate_vs_strict": {
+    "pairs_only_in_first": 446067,
+    "pairs_only_in_second": 3816,
+    "pairs_in_both": 84170,
+    "addresses_only_in_first": 514400,
+    "addresses_only_in_second": 3197,
+    "addresses_in_both": 92175,
+    "entities_first": 96509,
+    "entities_second": 10102,
+    "entities_identical": 9747,
+    "reading": "moves"
+   },
+   "raw_vs_no_forged": {
+    "pairs_only_in_first": 117,
+    "pairs_only_in_second": 0,
+    "pairs_in_both": 530239,
+    "addresses_only_in_first": 78,
+    "addresses_only_in_second": 0,
+    "addresses_in_both": 606577,
+    "entities_first": 96510,
+    "entities_second": 96509,
+    "entities_identical": 96507,
+    "reading": "barely"
+   },
+   "raw_vs_owner_caused": {
+    "pairs_only_in_first": 366023,
+    "pairs_only_in_second": 37015,
+    "pairs_in_both": 164333,
+    "addresses_only_in_first": 430046,
+    "addresses_only_in_second": 43042,
+    "addresses_in_both": 176609,
+    "entities_first": 96510,
+    "entities_second": 22300,
+    "entities_identical": 14046,
+    "reading": "moves"
+   }
+  },
+  "readings": {
+   "E10_L_verdict": "not attributed (upper bound moves, lower bound does not)"
+  }
+ },
+ "diagnostics": {
+  "window": [
+   0,
+   155265270
+  ],
+  "pilot": false,
+  "chunks": 32,
+  "rows": 2901914265,
+  "rows_with_data": 2528844374,
+  "total_erc20_transfers": 2528844374,
+  "erc20_shaped_rows": 2528844292,
+  "pass2_rows_equal_pass1": true,
+  "pass3_rows_equal_pass1": true,
+  "pass1": {
+   "distinct_fingerprints": 1410658120,
+   "rows_fingerprinted": 2528844292,
+   "candidate_fingerprints": 99986
+  },
+  "candidate_rows": 646897051,
+  "airdrop_step": {
+   "exact_candidate_keys": 99986,
+   "keys_with_1000_rows": 99986,
+   "distributions_with_1000_recipients": 42421,
+   "batches": 7,
+   "airdrops_either_rule": 40274
+  },
+  "join": {
+   "forward_candidate_rows": 30398793,
+   "fingerprint_pairs": 36198066,
+   "exact_pairs_before_cutoff": 36198066
+  },
+  "matched_primary_airdrops": 29865360,
+  "inputs": {
+   "registry_tokens": 8,
+   "exact_impersonators": 2,
+   "decorated_impersonators": 119,
+   "exchange_addresses": 4957
+  },
+  "scratch_bytes": 58621038619,
+  "seconds": {
+   "pass1": 69,
+   "pass2": 0,
+   "airdrops": 795,
+   "pass3_and_join": 840,
+   "attribution": 149
+  },
+  "collector_rules": {
+   "zero_address": 246231,
+   "same_as_recipient": 9742,
+   "exchange": 13239
+  },
+  "kinds_of_looked_up": {
+   "i": 2027,
+   "c": 153508,
+   "a": 284318
+  },
+  "shares": {
+   "raw_vs_moderate": {
+    "pairs_differing_share": 0.00022437758788436448,
+    "addresses_differing_share": 0.00013187066784251346,
+    "entities_differing_share": 9.325072010278302e-05
+   },
+   "moderate_vs_strict": {
+    "pairs_differing_share": 0.8423939197045986,
+    "addresses_differing_share": 0.8488369423325439,
+    "entities_differing_share": 0.8993743805748265
+   },
+   "raw_vs_no_forged": {
+    "pairs_differing_share": 0.00022060653598714825,
+    "addresses_differing_share": 0.0001285739011464506,
+    "entities_differing_share": 5.1807029177718835e-05
+   },
+   "raw_vs_owner_caused": {
+    "pairs_differing_share": 0.710360592980607,
+    "addresses_differing_share": 0.7281671302160854,
+    "entities_differing_share": 0.8659272269100072
+   }
+  },
+  "largest_entity_including_set_aside": {
+   "raw": 2028961,
+   "moderate": 2028926,
+   "strict": 6662,
+   "no_forged": 2028961,
+   "owner_caused": 45879
+  },
+  "literal_largest_entity_including_set_aside": 2012412,
+  "records": 11857970,
+  "receipts": {
+   "cache_lines": 4502701,
+   "wanted": 4502701,
+   "found": 4502701,
+   "duplicate_entries": 0,
+   "entries_without_a_receipt": 0
+  },
+  "part2_links": 83965,
+  "part2_records": 164759,
+  "part2_links_by_class": {
+   "owner_caused": 83848,
+   "forged": 117
+  }
+ },
+ "agreement": {
+  "compared": 135,
+  "equal": 135,
+  "differing": [],
+  "table": [
+   {
+    "count": "airdrops.primary",
+    "rederived": 40274,
+    "artefact": 40274,
+    "equal": true
+   },
+   {
+    "count": "airdrops.literal",
+    "rederived": 39790,
+    "artefact": 39790,
+    "equal": true
+   },
+   {
+    "count": "airdrops.both",
+    "rederived": 39790,
+    "artefact": 39790,
+    "equal": true
+   },
+   {
+    "count": "airdrops.primary_zero_amount",
+    "rederived": 30,
+    "artefact": 30,
+    "equal": true
+   },
+   {
+    "count": "airdrops.primary_by_token_class.registry",
+    "rederived": 675,
+    "artefact": 675,
+    "equal": true
+   },
+   {
+    "count": "airdrops.primary_by_token_class.exact_impersonator",
+    "rederived": 1,
+    "artefact": 1,
+    "equal": true
+   },
+   {
+    "count": "airdrops.primary_by_token_class.decorated_impersonator",
+    "rederived": 101,
+    "artefact": 101,
+    "equal": true
+   },
+   {
+    "count": "airdrops.primary_by_token_class.other",
+    "rederived": 39497,
+    "artefact": 39497,
+    "equal": true
+   },
+   {
+    "count": "airdrops.literal_by_token_class.registry",
+    "rederived": 272,
+    "artefact": 272,
+    "equal": true
+   },
+   {
+    "count": "airdrops.literal_by_token_class.exact_impersonator",
+    "rederived": 1,
+    "artefact": 1,
+    "equal": true
+   },
+   {
+    "count": "airdrops.literal_by_token_class.decorated_impersonator",
+    "rederived": 99,
+    "artefact": 99,
+    "equal": true
+   },
+   {
+    "count": "airdrops.literal_by_token_class.other",
+    "rederived": 39418,
+    "artefact": 39418,
+    "equal": true
+   },
+   {
+    "count": "airdrops.primary_recipients",
+    "rederived": 339050783,
+    "artefact": 339050783,
+    "equal": true
+   },
+   {
+    "count": "forward_records.matched",
+    "rederived": 29865360,
+    "artefact": 29865360,
+    "equal": true
+   },
+   {
+    "count": "forward_records.after_collector_rules",
+    "rederived": 29596161,
+    "artefact": 29596161,
+    "equal": true
+   },
+   {
+    "count": "collectors.looked_up",
+    "rederived": 439853,
+    "artefact": 439853,
+    "equal": true
+   },
+   {
+    "count": "collectors.active_eoa",
+    "rederived": 284318,
+    "artefact": 284318,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.aggregations",
+    "rederived": 552202,
+    "artefact": 552202,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.candidate_links",
+    "rederived": 3665854,
+    "artefact": 3665854,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.links_kept",
+    "rederived": 530356,
+    "artefact": 530356,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.addresses",
+    "rederived": 606655,
+    "artefact": 606655,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.entities",
+    "rederived": 96510,
+    "artefact": 96510,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.entities_of_two",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.entities_of_three_to_ten",
+    "rederived": 90581,
+    "artefact": 90581,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.entities_over_ten",
+    "rederived": 5929,
+    "artefact": 5929,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.largest_entity",
+    "rederived": 1000,
+    "artefact": 1000,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.entities_set_aside",
+    "rederived": 78,
+    "artefact": 78,
+    "equal": true
+   },
+   {
+    "count": "arms.raw.addresses_set_aside",
+    "rederived": 2286735,
+    "artefact": 2286735,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.aggregations",
+    "rederived": 552120,
+    "artefact": 552120,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.candidate_links",
+    "rederived": 3665681,
+    "artefact": 3665681,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.links_kept",
+    "rederived": 530237,
+    "artefact": 530237,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.addresses",
+    "rederived": 606575,
+    "artefact": 606575,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.entities",
+    "rederived": 96509,
+    "artefact": 96509,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.entities_of_two",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.entities_of_three_to_ten",
+    "rederived": 90581,
+    "artefact": 90581,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.entities_over_ten",
+    "rederived": 5928,
+    "artefact": 5928,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.largest_entity",
+    "rederived": 1000,
+    "artefact": 1000,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.entities_set_aside",
+    "rederived": 78,
+    "artefact": 78,
+    "equal": true
+   },
+   {
+    "count": "arms.moderate.addresses_set_aside",
+    "rederived": 2286700,
+    "artefact": 2286700,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.aggregations",
+    "rederived": 15213,
+    "artefact": 15213,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.candidate_links",
+    "rederived": 122832,
+    "artefact": 122832,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.links_kept",
+    "rederived": 87986,
+    "artefact": 87986,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.addresses",
+    "rederived": 95372,
+    "artefact": 95372,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.entities",
+    "rederived": 10102,
+    "artefact": 10102,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.entities_of_two",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.entities_of_three_to_ten",
+    "rederived": 8883,
+    "artefact": 8883,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.entities_over_ten",
+    "rederived": 1219,
+    "artefact": 1219,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.largest_entity",
+    "rederived": 1000,
+    "artefact": 1000,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.entities_set_aside",
+    "rederived": 16,
+    "artefact": 16,
+    "equal": true
+   },
+   {
+    "count": "arms.strict.addresses_set_aside",
+    "rederived": 34033,
+    "artefact": 34033,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.aggregations",
+    "rederived": 552198,
+    "artefact": 552198,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.candidate_links",
+    "rederived": 3665737,
+    "artefact": 3665737,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.links_kept",
+    "rederived": 530239,
+    "artefact": 530239,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.addresses",
+    "rederived": 606577,
+    "artefact": 606577,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.entities",
+    "rederived": 96509,
+    "artefact": 96509,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.entities_of_two",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.entities_of_three_to_ten",
+    "rederived": 90581,
+    "artefact": 90581,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.entities_over_ten",
+    "rederived": 5928,
+    "artefact": 5928,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.largest_entity",
+    "rederived": 1000,
+    "artefact": 1000,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.entities_set_aside",
+    "rederived": 78,
+    "artefact": 78,
+    "equal": true
+   },
+   {
+    "count": "arms.no_forged.addresses_set_aside",
+    "rederived": 2286735,
+    "artefact": 2286735,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.aggregations",
+    "rederived": 46720,
+    "artefact": 46720,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.candidate_links",
+    "rederived": 455787,
+    "artefact": 455787,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.links_kept",
+    "rederived": 201348,
+    "artefact": 201348,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.addresses",
+    "rederived": 219651,
+    "artefact": 219651,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.entities",
+    "rederived": 22300,
+    "artefact": 22300,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.entities_of_two",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.entities_of_three_to_ten",
+    "rederived": 19444,
+    "artefact": 19444,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.entities_over_ten",
+    "rederived": 2856,
+    "artefact": 2856,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.largest_entity",
+    "rederived": 1000,
+    "artefact": 1000,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.entities_set_aside",
+    "rederived": 38,
+    "artefact": 38,
+    "equal": true
+   },
+   {
+    "count": "arms.owner_caused.addresses_set_aside",
+    "rederived": 221812,
+    "artefact": 221812,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.aggregations",
+    "rederived": 539112,
+    "artefact": 539112,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.candidate_links",
+    "rederived": 3536381,
+    "artefact": 3536381,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.links_kept",
+    "rederived": 455429,
+    "artefact": 455429,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.addresses",
+    "rederived": 527431,
+    "artefact": 527431,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.entities",
+    "rederived": 89897,
+    "artefact": 89897,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.entities_of_two",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.entities_of_three_to_ten",
+    "rederived": 85134,
+    "artefact": 85134,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.entities_over_ten",
+    "rederived": 4763,
+    "artefact": 4763,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.largest_entity",
+    "rederived": 1000,
+    "artefact": 1000,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.entities_set_aside",
+    "rederived": 67,
+    "artefact": 67,
+    "equal": true
+   },
+   {
+    "count": "literal_variant_raw.addresses_set_aside",
+    "rederived": 2241512,
+    "artefact": 2241512,
+    "equal": true
+   },
+   {
+    "count": "records_by_kind.registry_positive",
+    "rederived": 210911,
+    "artefact": 210911,
+    "equal": true
+   },
+   {
+    "count": "records_by_kind.owner_sent",
+    "rederived": 238097,
+    "artefact": 238097,
+    "equal": true
+   },
+   {
+    "count": "records_by_kind.owner_code",
+    "rederived": 148708,
+    "artefact": 148708,
+    "equal": true
+   },
+   {
+    "count": "records_by_kind.stranger_zero_transfer",
+    "rederived": 200,
+    "artefact": 200,
+    "equal": true
+   },
+   {
+    "count": "records_by_kind.emitter_controlled",
+    "rederived": 11260054,
+    "artefact": 11260054,
+    "equal": true
+   },
+   {
+    "count": "records_by_kind.unexplained",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "records_by_kind.no_receipt",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "candidate_links_by_class.owner_caused",
+    "rederived": 467219,
+    "artefact": 467219,
+    "equal": true
+   },
+   {
+    "count": "candidate_links_by_class.incomplete",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "candidate_links_by_class.forged",
+    "rederived": 117,
+    "artefact": 117,
+    "equal": true
+   },
+   {
+    "count": "candidate_links_by_class.unresolved",
+    "rederived": 3198518,
+    "artefact": 3198518,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.pairs_only_in_first",
+    "rederived": 119,
+    "artefact": 119,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.pairs_only_in_second",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.pairs_in_both",
+    "rederived": 530237,
+    "artefact": 530237,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.addresses_only_in_first",
+    "rederived": 80,
+    "artefact": 80,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.addresses_only_in_second",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.addresses_in_both",
+    "rederived": 606575,
+    "artefact": 606575,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.entities_first",
+    "rederived": 96510,
+    "artefact": 96510,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.entities_second",
+    "rederived": 96509,
+    "artefact": 96509,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.entities_identical",
+    "rederived": 96505,
+    "artefact": 96505,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_moderate.reading",
+    "rederived": "barely",
+    "artefact": "barely",
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.pairs_only_in_first",
+    "rederived": 446067,
+    "artefact": 446067,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.pairs_only_in_second",
+    "rederived": 3816,
+    "artefact": 3816,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.pairs_in_both",
+    "rederived": 84170,
+    "artefact": 84170,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.addresses_only_in_first",
+    "rederived": 514400,
+    "artefact": 514400,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.addresses_only_in_second",
+    "rederived": 3197,
+    "artefact": 3197,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.addresses_in_both",
+    "rederived": 92175,
+    "artefact": 92175,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.entities_first",
+    "rederived": 96509,
+    "artefact": 96509,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.entities_second",
+    "rederived": 10102,
+    "artefact": 10102,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.entities_identical",
+    "rederived": 9747,
+    "artefact": 9747,
+    "equal": true
+   },
+   {
+    "count": "comparisons.moderate_vs_strict.reading",
+    "rederived": "moves",
+    "artefact": "moves",
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.pairs_only_in_first",
+    "rederived": 117,
+    "artefact": 117,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.pairs_only_in_second",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.pairs_in_both",
+    "rederived": 530239,
+    "artefact": 530239,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.addresses_only_in_first",
+    "rederived": 78,
+    "artefact": 78,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.addresses_only_in_second",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.addresses_in_both",
+    "rederived": 606577,
+    "artefact": 606577,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.entities_first",
+    "rederived": 96510,
+    "artefact": 96510,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.entities_second",
+    "rederived": 96509,
+    "artefact": 96509,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.entities_identical",
+    "rederived": 96507,
+    "artefact": 96507,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_no_forged.reading",
+    "rederived": "barely",
+    "artefact": "barely",
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.pairs_only_in_first",
+    "rederived": 366023,
+    "artefact": 366023,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.pairs_only_in_second",
+    "rederived": 37015,
+    "artefact": 37015,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.pairs_in_both",
+    "rederived": 164333,
+    "artefact": 164333,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.addresses_only_in_first",
+    "rederived": 430046,
+    "artefact": 430046,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.addresses_only_in_second",
+    "rederived": 43042,
+    "artefact": 43042,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.addresses_in_both",
+    "rederived": 176609,
+    "artefact": 176609,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.entities_first",
+    "rederived": 96510,
+    "artefact": 96510,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.entities_second",
+    "rederived": 22300,
+    "artefact": 22300,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.entities_identical",
+    "rederived": 14046,
+    "artefact": 14046,
+    "equal": true
+   },
+   {
+    "count": "comparisons.raw_vs_owner_caused.reading",
+    "rederived": "moves",
+    "artefact": "moves",
+    "equal": true
+   },
+   {
+    "count": "readings.E10_L_verdict",
+    "rederived": "not attributed (upper bound moves, lower bound does not)",
+    "artefact": "not attributed (upper bound moves, lower bound does not)",
+    "equal": true
+   }
+  ]
+ },
+ "part2_selection": {
+  "rule": "every transaction holding a record of a forged link, plus a uniform sample without replacement of the other transactions (fixed seed)",
+  "population_transactions": 160810,
+  "forged_link_transactions": 56,
+  "other_transactions": 160754,
+  "sampled_other_transactions": 3000,
+  "sample_asked": 3000,
+  "seed": 20261125
+ },
+ "part2": {
+  "transactions": 3056,
+  "records": 3265,
+  "served": 3056,
+  "not_served": 0,
+  "by_endpoint": {
+   "https://mainnet.optimism.io": 2194,
+   "https://10.rpc.thirdweb.com": 862
+  },
+  "from_to_equal": 3056,
+  "transfer_list_equal_diagnostic": 3056,
+  "record_presence_equal": 3265,
+  "kind_equal": 3265,
+  "records_confirmed": 3265,
+  "confirmed_by_link_class": {
+   "owner_caused": 3065,
+   "forged": 200
+  },
+  "ok": true
+ },
+ "generated_utc": "2026-11-30T23:40:39Z"
+}

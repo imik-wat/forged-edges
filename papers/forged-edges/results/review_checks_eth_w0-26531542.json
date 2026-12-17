@@ -1,0 +1,112 @@
+{
+ "chain": "eth",
+ "design": "docs/EXPERIMENT_ETHEREUM.md",
+ "window": {
+  "blocks": [
+   0,
+   26531542
+  ]
+ },
+ "degree_limit": 10,
+ "checks_against_the_record": {
+  "attribution_comparisons": "reproduced",
+  "e8_loss": "no E8 artefact for this chain"
+ },
+ "arm_outputs": {
+  "raw": {
+   "pairs_between_active_eoas": 2491778,
+   "owners_over_limit": 2207,
+   "spenders_over_limit": 9227,
+   "pairs_dropped_by_limit": 2411744,
+   "pairs_kept": 80034,
+   "addresses": 110438,
+   "entities": 32516,
+   "entities_of_two": 22035,
+   "entities_of_three_to_ten": 9452,
+   "entities_over_ten": 1029,
+   "largest_entity": 1447
+  },
+  "no_forged": {
+   "pairs_between_active_eoas": 2490619,
+   "owners_over_limit": 2202,
+   "spenders_over_limit": 9226,
+   "pairs_dropped_by_limit": 2410890,
+   "pairs_kept": 79729,
+   "addresses": 109915,
+   "entities": 32298,
+   "entities_of_two": 21858,
+   "entities_of_three_to_ten": 9413,
+   "entities_over_ten": 1027,
+   "largest_entity": 1447
+  },
+  "owner_caused": {
+   "pairs_between_active_eoas": 2456506,
+   "owners_over_limit": 2079,
+   "spenders_over_limit": 8633,
+   "pairs_dropped_by_limit": 2385406,
+   "pairs_kept": 71100,
+   "addresses": 98281,
+   "entities": 29193,
+   "entities_of_two": 19758,
+   "entities_of_three_to_ten": 8507,
+   "entities_over_ten": 928,
+   "largest_entity": 691
+  }
+ },
+ "agreement": {
+  "raw_vs_no_forged": {
+   "addresses": 110438,
+   "address_pairs_together_first": 1701399.0,
+   "address_pairs_together_second": 1700797.0,
+   "address_pairs_together_both": 1700797.0,
+   "adjusted_rand_index": 0.9998230060893948,
+   "pairwise_precision": 0.9996461735313116,
+   "pairwise_recall": 1.0
+  },
+  "raw_vs_owner_caused": {
+   "addresses": 110894,
+   "address_pairs_together_first": 1701399.0,
+   "address_pairs_together_second": 615068.0,
+   "address_pairs_together_both": 611565.0,
+   "adjusted_rand_index": 0.5279459268768536,
+   "pairwise_precision": 0.3594483128296184,
+   "pairwise_recall": 0.9943046947654568
+  }
+ },
+ "scope": "the pairwise measures of docs/EXPERIMENT_REVIEW_CHECKS.md only (docs/EXPERIMENT_ETHEREUM.md, section 3)",
+ "run_status": "of record",
+ "validation": {
+  "ok": true,
+  "checks_against_the_record": "passed"
+ },
+ "manifest": {
+  "design_sha256": "ac070b1d194eca65169a6f643f472e92b22c7cc567514b54c9d0ee8fe86629a4",
+  "code_sha256": {
+   "review_checks.py": "8c5651d3446a7060c56175d287a69c06a2be751f6351ab857d448ae2cd49d612",
+   "reference_checks.py": "165c6510bee5eef75b6501a871ab4ebdb70bdab93f58f2b12da843ca21ad4385",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "39a4107f63d43caa8bd964923b181403809305d277a612b124cb138575a47e25",
+   "account_status.py": "e3cadf60eebd7f4c66eda02a7643133857dd2c84772a7b9ff5408c0307f328b6"
+  },
+  "frame_sha256": "378bcfe79f9bdf8e55c051d9dd06c6faa7b1f3a74c146eef6104181525e7e568",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_eth_w0-26531542.json",
+    "sha256": "72f76ef9de1b3fea872763043b66e7033b75e60c570e78f2f34685254c62a9a6"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_eth_w0-26531542.json",
+    "sha256": "965566c248e5ac73d5807c2cb10a4c493df4eba53827710551a92f005d8a3861"
+   },
+   "self_authorization": {
+    "file": "self_authorization_eth_w0-26531542.json",
+    "sha256": "cc2fa79335e971ecbf2cb3bb02556f10f13fe7470817c6f1d7919e11ba7b95a3"
+   }
+  },
+  "inputs": {
+   "approval_attribution_eth_w0-26531542.json": "72f76ef9de1b3fea872763043b66e7033b75e60c570e78f2f34685254c62a9a6"
+  },
+  "generated_utc": "2026-12-14T01:37:39Z"
+ },
+ "seconds": 2.7
+}

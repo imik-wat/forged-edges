@@ -1,0 +1,933 @@
+{
+ "what": "independent re-derivation of the run of record of limit_sensitivity.py; see the script header",
+ "artefact": "2026-11-23T11:14:17Z",
+ "inputs": {
+  "chunks": 156,
+  "rows_between_active_eoas": 403331
+ },
+ "pairs_by_class": {
+  "owner_caused": 106278,
+  "forged": 30797,
+  "unresolved": 1650
+ },
+ "agreement": {
+  "compared": 152,
+  "equal": 152,
+  "differing": [],
+  "table": [
+   {
+    "count": "pairs.owner_caused",
+    "rederived": 106278,
+    "artefact": 106278,
+    "equal": true
+   },
+   {
+    "count": "pairs.incomplete",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "pairs.forged",
+    "rederived": 30797,
+    "artefact": 30797,
+    "equal": true
+   },
+   {
+    "count": "pairs.unresolved",
+    "rederived": 1650,
+    "artefact": 1650,
+    "equal": true
+   },
+   {
+    "count": "L5.raw.candidates",
+    "rederived": 138725,
+    "artefact": 138725,
+    "equal": true
+   },
+   {
+    "count": "L5.raw.kept",
+    "rederived": 1991,
+    "artefact": 1991,
+    "equal": true
+   },
+   {
+    "count": "L5.raw.addresses",
+    "rederived": 3140,
+    "artefact": 3140,
+    "equal": true
+   },
+   {
+    "count": "L5.raw.entities",
+    "rederived": 1183,
+    "artefact": 1183,
+    "equal": true
+   },
+   {
+    "count": "L5.raw.spenders_over_limit",
+    "rederived": 254,
+    "artefact": 254,
+    "equal": true
+   },
+   {
+    "count": "L5.raw.owners_over_limit",
+    "rederived": 42,
+    "artefact": 42,
+    "equal": true
+   },
+   {
+    "count": "L5.no_forged.candidates",
+    "rederived": 107928,
+    "artefact": 107928,
+    "equal": true
+   },
+   {
+    "count": "L5.no_forged.kept",
+    "rederived": 1978,
+    "artefact": 1978,
+    "equal": true
+   },
+   {
+    "count": "L5.no_forged.addresses",
+    "rederived": 3117,
+    "artefact": 3117,
+    "equal": true
+   },
+   {
+    "count": "L5.no_forged.entities",
+    "rederived": 1173,
+    "artefact": 1173,
+    "equal": true
+   },
+   {
+    "count": "L5.no_forged.spenders_over_limit",
+    "rederived": 252,
+    "artefact": 252,
+    "equal": true
+   },
+   {
+    "count": "L5.no_forged.owners_over_limit",
+    "rederived": 41,
+    "artefact": 41,
+    "equal": true
+   },
+   {
+    "count": "L5.owner_caused.candidates",
+    "rederived": 106278,
+    "artefact": 106278,
+    "equal": true
+   },
+   {
+    "count": "L5.owner_caused.kept",
+    "rederived": 1881,
+    "artefact": 1881,
+    "equal": true
+   },
+   {
+    "count": "L5.owner_caused.addresses",
+    "rederived": 2989,
+    "artefact": 2989,
+    "equal": true
+   },
+   {
+    "count": "L5.owner_caused.entities",
+    "rederived": 1132,
+    "artefact": 1132,
+    "equal": true
+   },
+   {
+    "count": "L5.owner_caused.spenders_over_limit",
+    "rederived": 237,
+    "artefact": 237,
+    "equal": true
+   },
+   {
+    "count": "L5.owner_caused.owners_over_limit",
+    "rederived": 22,
+    "artefact": 22,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_no_forged.pairs_only_in_first",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_no_forged.pairs_only_in_second",
+    "rederived": 5,
+    "artefact": 5,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_no_forged.entities_identical",
+    "rederived": 1171,
+    "artefact": 1171,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_no_forged.pairs_differing_share",
+    "rederived": 0.011523046092,
+    "artefact": 0.011523046092,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_no_forged.addresses_differing_share",
+    "rederived": 0.011125238398,
+    "artefact": 0.011125238398,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_no_forged.entities_differing_share",
+    "rederived": 0.011814345992,
+    "artefact": 0.011814345992,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_owner_caused.pairs_only_in_first",
+    "rederived": 130,
+    "artefact": 130,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_owner_caused.pairs_only_in_second",
+    "rederived": 20,
+    "artefact": 20,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_owner_caused.entities_identical",
+    "rederived": 1105,
+    "artefact": 1105,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_owner_caused.pairs_differing_share",
+    "rederived": 0.07458975634,
+    "artefact": 0.07458975634,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_owner_caused.addresses_differing_share",
+    "rederived": 0.061056627649,
+    "artefact": 0.061056627649,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_vs_owner_caused.entities_differing_share",
+    "rederived": 0.086776859504,
+    "artefact": 0.086776859504,
+    "equal": true
+   },
+   {
+    "count": "L5.forged_kept_in_raw",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L5.forged_removed_spender_over",
+    "rederived": 30779,
+    "artefact": 30779,
+    "equal": true
+   },
+   {
+    "count": "L5.forged_removed_only_owner_over",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L5.pushed_out",
+    "rederived": 5,
+    "artefact": 5,
+    "equal": true
+   },
+   {
+    "count": "L5.pushed_out_owner_caused",
+    "rederived": 5,
+    "artefact": 5,
+    "equal": true
+   },
+   {
+    "count": "L5.raw_entities_meeting_several_no_forged",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L5.unresolved_in_raw",
+    "rederived": 112,
+    "artefact": 112,
+    "equal": true
+   },
+   {
+    "count": "L10.raw.candidates",
+    "rederived": 138725,
+    "artefact": 138725,
+    "equal": true
+   },
+   {
+    "count": "L10.raw.kept",
+    "rederived": 2732,
+    "artefact": 2732,
+    "equal": true
+   },
+   {
+    "count": "L10.raw.addresses",
+    "rederived": 3941,
+    "artefact": 3941,
+    "equal": true
+   },
+   {
+    "count": "L10.raw.entities",
+    "rederived": 1254,
+    "artefact": 1254,
+    "equal": true
+   },
+   {
+    "count": "L10.raw.spenders_over_limit",
+    "rederived": 165,
+    "artefact": 165,
+    "equal": true
+   },
+   {
+    "count": "L10.raw.owners_over_limit",
+    "rederived": 13,
+    "artefact": 13,
+    "equal": true
+   },
+   {
+    "count": "L10.no_forged.candidates",
+    "rederived": 107928,
+    "artefact": 107928,
+    "equal": true
+   },
+   {
+    "count": "L10.no_forged.kept",
+    "rederived": 2714,
+    "artefact": 2714,
+    "equal": true
+   },
+   {
+    "count": "L10.no_forged.addresses",
+    "rederived": 3912,
+    "artefact": 3912,
+    "equal": true
+   },
+   {
+    "count": "L10.no_forged.entities",
+    "rederived": 1243,
+    "artefact": 1243,
+    "equal": true
+   },
+   {
+    "count": "L10.no_forged.spenders_over_limit",
+    "rederived": 163,
+    "artefact": 163,
+    "equal": true
+   },
+   {
+    "count": "L10.no_forged.owners_over_limit",
+    "rederived": 13,
+    "artefact": 13,
+    "equal": true
+   },
+   {
+    "count": "L10.owner_caused.candidates",
+    "rederived": 106278,
+    "artefact": 106278,
+    "equal": true
+   },
+   {
+    "count": "L10.owner_caused.kept",
+    "rederived": 2593,
+    "artefact": 2593,
+    "equal": true
+   },
+   {
+    "count": "L10.owner_caused.addresses",
+    "rederived": 3769,
+    "artefact": 3769,
+    "equal": true
+   },
+   {
+    "count": "L10.owner_caused.entities",
+    "rederived": 1201,
+    "artefact": 1201,
+    "equal": true
+   },
+   {
+    "count": "L10.owner_caused.spenders_over_limit",
+    "rederived": 148,
+    "artefact": 148,
+    "equal": true
+   },
+   {
+    "count": "L10.owner_caused.owners_over_limit",
+    "rederived": 10,
+    "artefact": 10,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_no_forged.pairs_only_in_first",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_no_forged.pairs_only_in_second",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_no_forged.entities_identical",
+    "rederived": 1242,
+    "artefact": 1242,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_no_forged.pairs_differing_share",
+    "rederived": 0.006588579795,
+    "artefact": 0.006588579795,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_no_forged.addresses_differing_share",
+    "rederived": 0.007358538442,
+    "artefact": 0.007358538442,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_no_forged.entities_differing_share",
+    "rederived": 0.010358565737,
+    "artefact": 0.010358565737,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_owner_caused.pairs_only_in_first",
+    "rederived": 199,
+    "artefact": 199,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_owner_caused.pairs_only_in_second",
+    "rederived": 60,
+    "artefact": 60,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_owner_caused.entities_identical",
+    "rederived": 1159,
+    "artefact": 1159,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_owner_caused.pairs_differing_share",
+    "rederived": 0.09276504298,
+    "artefact": 0.09276504298,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_owner_caused.addresses_differing_share",
+    "rederived": 0.0725,
+    "artefact": 0.0725,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_vs_owner_caused.entities_differing_share",
+    "rederived": 0.105709876543,
+    "artefact": 0.105709876543,
+    "equal": true
+   },
+   {
+    "count": "L10.forged_kept_in_raw",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L10.forged_removed_spender_over",
+    "rederived": 30779,
+    "artefact": 30779,
+    "equal": true
+   },
+   {
+    "count": "L10.forged_removed_only_owner_over",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L10.pushed_out",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L10.pushed_out_owner_caused",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L10.raw_entities_meeting_several_no_forged",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L10.unresolved_in_raw",
+    "rederived": 181,
+    "artefact": 181,
+    "equal": true
+   },
+   {
+    "count": "L20.raw.candidates",
+    "rederived": 138725,
+    "artefact": 138725,
+    "equal": true
+   },
+   {
+    "count": "L20.raw.kept",
+    "rederived": 3655,
+    "artefact": 3655,
+    "equal": true
+   },
+   {
+    "count": "L20.raw.addresses",
+    "rederived": 4818,
+    "artefact": 4818,
+    "equal": true
+   },
+   {
+    "count": "L20.raw.entities",
+    "rederived": 1288,
+    "artefact": 1288,
+    "equal": true
+   },
+   {
+    "count": "L20.raw.spenders_over_limit",
+    "rederived": 109,
+    "artefact": 109,
+    "equal": true
+   },
+   {
+    "count": "L20.raw.owners_over_limit",
+    "rederived": 7,
+    "artefact": 7,
+    "equal": true
+   },
+   {
+    "count": "L20.no_forged.candidates",
+    "rederived": 107928,
+    "artefact": 107928,
+    "equal": true
+   },
+   {
+    "count": "L20.no_forged.kept",
+    "rederived": 3637,
+    "artefact": 3637,
+    "equal": true
+   },
+   {
+    "count": "L20.no_forged.addresses",
+    "rederived": 4789,
+    "artefact": 4789,
+    "equal": true
+   },
+   {
+    "count": "L20.no_forged.entities",
+    "rederived": 1277,
+    "artefact": 1277,
+    "equal": true
+   },
+   {
+    "count": "L20.no_forged.spenders_over_limit",
+    "rederived": 107,
+    "artefact": 107,
+    "equal": true
+   },
+   {
+    "count": "L20.no_forged.owners_over_limit",
+    "rederived": 7,
+    "artefact": 7,
+    "equal": true
+   },
+   {
+    "count": "L20.owner_caused.candidates",
+    "rederived": 106278,
+    "artefact": 106278,
+    "equal": true
+   },
+   {
+    "count": "L20.owner_caused.kept",
+    "rederived": 3419,
+    "artefact": 3419,
+    "equal": true
+   },
+   {
+    "count": "L20.owner_caused.addresses",
+    "rederived": 4617,
+    "artefact": 4617,
+    "equal": true
+   },
+   {
+    "count": "L20.owner_caused.entities",
+    "rederived": 1238,
+    "artefact": 1238,
+    "equal": true
+   },
+   {
+    "count": "L20.owner_caused.spenders_over_limit",
+    "rederived": 98,
+    "artefact": 98,
+    "equal": true
+   },
+   {
+    "count": "L20.owner_caused.owners_over_limit",
+    "rederived": 5,
+    "artefact": 5,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_no_forged.pairs_only_in_first",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_no_forged.pairs_only_in_second",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_no_forged.entities_identical",
+    "rederived": 1276,
+    "artefact": 1276,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_no_forged.pairs_differing_share",
+    "rederived": 0.004924760602,
+    "artefact": 0.004924760602,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_no_forged.addresses_differing_share",
+    "rederived": 0.00601909506,
+    "artefact": 0.00601909506,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_no_forged.entities_differing_share",
+    "rederived": 0.010085337471,
+    "artefact": 0.010085337471,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_owner_caused.pairs_only_in_first",
+    "rederived": 326,
+    "artefact": 326,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_owner_caused.pairs_only_in_second",
+    "rederived": 90,
+    "artefact": 90,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_owner_caused.entities_identical",
+    "rederived": 1180,
+    "artefact": 1180,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_owner_caused.pairs_differing_share",
+    "rederived": 0.111081441923,
+    "artefact": 0.111081441923,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_owner_caused.addresses_differing_share",
+    "rederived": 0.078802687844,
+    "artefact": 0.078802687844,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_vs_owner_caused.entities_differing_share",
+    "rederived": 0.123328380386,
+    "artefact": 0.123328380386,
+    "equal": true
+   },
+   {
+    "count": "L20.forged_kept_in_raw",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L20.forged_removed_spender_over",
+    "rederived": 30779,
+    "artefact": 30779,
+    "equal": true
+   },
+   {
+    "count": "L20.forged_removed_only_owner_over",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L20.pushed_out",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L20.pushed_out_owner_caused",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L20.raw_entities_meeting_several_no_forged",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L20.unresolved_in_raw",
+    "rederived": 308,
+    "artefact": 308,
+    "equal": true
+   },
+   {
+    "count": "L50.raw.candidates",
+    "rederived": 138725,
+    "artefact": 138725,
+    "equal": true
+   },
+   {
+    "count": "L50.raw.kept",
+    "rederived": 5327,
+    "artefact": 5327,
+    "equal": true
+   },
+   {
+    "count": "L50.raw.addresses",
+    "rederived": 6450,
+    "artefact": 6450,
+    "equal": true
+   },
+   {
+    "count": "L50.raw.entities",
+    "rederived": 1289,
+    "artefact": 1289,
+    "equal": true
+   },
+   {
+    "count": "L50.raw.spenders_over_limit",
+    "rederived": 55,
+    "artefact": 55,
+    "equal": true
+   },
+   {
+    "count": "L50.raw.owners_over_limit",
+    "rederived": 5,
+    "artefact": 5,
+    "equal": true
+   },
+   {
+    "count": "L50.no_forged.candidates",
+    "rederived": 107928,
+    "artefact": 107928,
+    "equal": true
+   },
+   {
+    "count": "L50.no_forged.kept",
+    "rederived": 5309,
+    "artefact": 5309,
+    "equal": true
+   },
+   {
+    "count": "L50.no_forged.addresses",
+    "rederived": 6421,
+    "artefact": 6421,
+    "equal": true
+   },
+   {
+    "count": "L50.no_forged.entities",
+    "rederived": 1278,
+    "artefact": 1278,
+    "equal": true
+   },
+   {
+    "count": "L50.no_forged.spenders_over_limit",
+    "rederived": 53,
+    "artefact": 53,
+    "equal": true
+   },
+   {
+    "count": "L50.no_forged.owners_over_limit",
+    "rederived": 5,
+    "artefact": 5,
+    "equal": true
+   },
+   {
+    "count": "L50.owner_caused.candidates",
+    "rederived": 106278,
+    "artefact": 106278,
+    "equal": true
+   },
+   {
+    "count": "L50.owner_caused.kept",
+    "rederived": 4897,
+    "artefact": 4897,
+    "equal": true
+   },
+   {
+    "count": "L50.owner_caused.addresses",
+    "rederived": 6102,
+    "artefact": 6102,
+    "equal": true
+   },
+   {
+    "count": "L50.owner_caused.entities",
+    "rederived": 1246,
+    "artefact": 1246,
+    "equal": true
+   },
+   {
+    "count": "L50.owner_caused.spenders_over_limit",
+    "rederived": 50,
+    "artefact": 50,
+    "equal": true
+   },
+   {
+    "count": "L50.owner_caused.owners_over_limit",
+    "rederived": 4,
+    "artefact": 4,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_no_forged.pairs_only_in_first",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_no_forged.pairs_only_in_second",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_no_forged.entities_identical",
+    "rederived": 1277,
+    "artefact": 1277,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_no_forged.pairs_differing_share",
+    "rederived": 0.003379012577,
+    "artefact": 0.003379012577,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_no_forged.addresses_differing_share",
+    "rederived": 0.004496124031,
+    "artefact": 0.004496124031,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_no_forged.entities_differing_share",
+    "rederived": 0.01007751938,
+    "artefact": 0.01007751938,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_owner_caused.pairs_only_in_first",
+    "rederived": 479,
+    "artefact": 479,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_owner_caused.pairs_only_in_second",
+    "rederived": 49,
+    "artefact": 49,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_owner_caused.entities_identical",
+    "rederived": 1181,
+    "artefact": 1181,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_owner_caused.pairs_differing_share",
+    "rederived": 0.098214285714,
+    "artefact": 0.098214285714,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_owner_caused.addresses_differing_share",
+    "rederived": 0.068328716528,
+    "artefact": 0.068328716528,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_vs_owner_caused.entities_differing_share",
+    "rederived": 0.12776957164,
+    "artefact": 0.12776957164,
+    "equal": true
+   },
+   {
+    "count": "L50.forged_kept_in_raw",
+    "rederived": 18,
+    "artefact": 18,
+    "equal": true
+   },
+   {
+    "count": "L50.forged_removed_spender_over",
+    "rederived": 30779,
+    "artefact": 30779,
+    "equal": true
+   },
+   {
+    "count": "L50.forged_removed_only_owner_over",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L50.pushed_out",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L50.pushed_out_owner_caused",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L50.raw_entities_meeting_several_no_forged",
+    "rederived": 0,
+    "artefact": 0,
+    "equal": true
+   },
+   {
+    "count": "L50.unresolved_in_raw",
+    "rederived": 461,
+    "artefact": 461,
+    "equal": true
+   }
+  ]
+ },
+ "generated_utc": "2026-11-23T11:16:49Z"
+}

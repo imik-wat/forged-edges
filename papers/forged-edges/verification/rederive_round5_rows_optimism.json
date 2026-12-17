@@ -1,0 +1,229 @@
+{
+ "chain": "optimism",
+ "status": "ok",
+ "limit": 10,
+ "arms": {
+  "E_minus": {
+   "forged_pairs_kept": 0,
+   "forged_pairs_in_its_output": 0,
+   "owner_caused_pairs_removed": 0,
+   "owner_caused_pairs_of_the_raw_output_missing_from_its_output": 0
+  },
+  "E": {
+   "forged_pairs_kept": 0,
+   "forged_pairs_in_its_output": 0,
+   "owner_caused_pairs_removed": 0,
+   "owner_caused_pairs_of_the_raw_output_missing_from_its_output": 0
+  },
+  "V_sent_registry": {
+   "forged_pairs_kept": 0,
+   "forged_pairs_in_its_output": 0,
+   "owner_caused_pairs_removed": 47278,
+   "owner_caused_pairs_of_the_raw_output_missing_from_its_output": 431
+  },
+  "no_zero_records": {
+   "forged_pairs_kept": 0,
+   "forged_pairs_in_its_output": 0,
+   "owner_caused_pairs_removed": 29,
+   "owner_caused_pairs_of_the_raw_output_missing_from_its_output": 24
+  },
+  "state_change": {
+   "forged_pairs_kept": 0,
+   "forged_pairs_in_its_output": 0,
+   "owner_caused_pairs_removed": 44,
+   "owner_caused_pairs_of_the_raw_output_missing_from_its_output": 25
+  },
+  "state_consistent": {
+   "forged_pairs_kept": 30797,
+   "forged_pairs_in_its_output": 18,
+   "owner_caused_pairs_removed": 3,
+   "owner_caused_pairs_of_the_raw_output_missing_from_its_output": 2
+  },
+  "strict": {
+   "forged_pairs_kept": 0,
+   "forged_pairs_in_its_output": 0,
+   "owner_caused_pairs_removed": 47293,
+   "owner_caused_pairs_of_the_raw_output_missing_from_its_output": 444
+  }
+ },
+ "raw": {
+  "pairs": 138725,
+  "owner_caused_pairs": 106278,
+  "forged_pairs": 30797,
+  "classes": {
+   "owner_caused": 106278,
+   "incomplete": 0,
+   "forged": 30797,
+   "unresolved": 1650
+  },
+  "output": {
+   "pairs_kept": 2732,
+   "addresses": 3941,
+   "entities": 1254
+  },
+  "owner_caused_pairs_kept_in_raw_output": 2533,
+  "forged_pairs_kept_in_raw_output": 18
+ },
+ "arm_sizes": {
+  "E_minus": {
+   "pairs": 106824,
+   "output": {
+    "pairs_kept": 2701,
+    "addresses": 3899,
+    "entities": 1240
+   }
+  },
+  "E": {
+   "pairs": 106824,
+   "output": {
+    "pairs_kept": 2701,
+    "addresses": 3899,
+    "entities": 1240
+   }
+  },
+  "V_sent_registry": {
+   "pairs": 59546,
+   "output": {
+    "pairs_kept": 2387,
+    "addresses": 3383,
+    "entities": 1038
+   }
+  },
+  "no_zero_records": {
+   "pairs": 106808,
+   "output": {
+    "pairs_kept": 2687,
+    "addresses": 3874,
+    "entities": 1231
+   }
+  },
+  "state_change": {
+   "pairs": 106762,
+   "output": {
+    "pairs_kept": 2682,
+    "addresses": 3867,
+    "entities": 1229
+   }
+  },
+  "state_consistent": {
+   "pairs": 138721,
+   "output": {
+    "pairs_kept": 2729,
+    "addresses": 3936,
+    "entities": 1252
+   }
+  },
+  "strict": {
+   "pairs": 58985,
+   "output": {
+    "pairs_kept": 2223,
+    "addresses": 3196,
+    "entities": 992
+   }
+  }
+ },
+ "owner_caused_arm": {
+  "pairs": 106278,
+  "output": {
+   "pairs_kept": 2593,
+   "addresses": 3769,
+   "entities": 1201
+  }
+ },
+ "comparisons_with_owner_caused_output": {
+  "E_minus": {
+   "shares": {
+    "pairs": 0.08188405797101449,
+    "addresses": 0.0621683093252464,
+    "entities": 0.08848864526233359
+   },
+   "reading": "moves",
+   "identical_entities": 1164
+  },
+  "E": {
+   "shares": {
+    "pairs": 0.08188405797101449,
+    "addresses": 0.0621683093252464,
+    "entities": 0.08848864526233359
+   },
+   "reading": "moves",
+   "identical_entities": 1164
+  },
+  "V_sent_registry": {
+   "shares": {
+    "pairs": 0.25813221406086045,
+    "addresses": 0.23625154130702836,
+    "entities": 0.37988422575976843
+   },
+   "reading": "moves",
+   "identical_entities": 857
+  },
+  "no_zero_records": {
+   "shares": {
+    "pairs": 0.09386281588447654,
+    "addresses": 0.07286938981341402,
+    "entities": 0.11180124223602485
+   },
+   "reading": "moves",
+   "identical_entities": 1144
+  },
+  "state_change": {
+   "shares": {
+    "pairs": 0.09291395516992046,
+    "addresses": 0.07220398889169402,
+    "entities": 0.1104199066874028
+   },
+   "reading": "moves",
+   "identical_entities": 1144
+  },
+  "state_consistent": {
+   "shares": {
+    "pairs": 0.09315657470440702,
+    "addresses": 0.07326831707926981,
+    "entities": 0.10725308641975309
+   },
+   "reading": "moves",
+   "identical_entities": 1157
+  },
+  "strict": {
+   "shares": {
+    "pairs": 0.20966542750929368,
+    "addresses": 0.20165246578879423,
+    "entities": 0.348644578313253
+   },
+   "reading": "moves",
+   "identical_entities": 865
+  }
+ },
+ "checks": {
+  "V_sent_registry_pairs_outside_E_minus": 0,
+  "E_minus_pairs_outside_V_sent_registry": 47278
+ },
+ "records": {
+  "rows": 118645,
+  "by_class": {
+   "emitter_controlled": 9272,
+   "owner_sent": 48466,
+   "stranger_zero_transfer": 60866,
+   "unexplained": 41
+  },
+  "owner_sent_registry": 57,
+  "owner_sent_not_registry": 48409,
+  "r1": 543,
+  "r3": 317,
+  "on_registry_positive_pairs": 0
+ },
+ "inputs": {
+  "frame": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/frames/optimism_e11.pkl",
+   "sha256": "38ce7db4900890417f4f3f92b5dbfb32e8da5b58ae33be5a9af5a1d7e8175578",
+   "sidecar_matches": true
+  }
+ },
+ "code_sha256": "5c4680bdccc9bfc4d1e8c83601aca8e66690ec476cf64e533f30359af969f852",
+ "shared_code": {
+  "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/verification/rederive_two_sided.py",
+  "sha256": "71d29896793786fbefb8befb27b0f4858800926c5bec2779766918801cdc5c51"
+ },
+ "seconds": 0.6
+}

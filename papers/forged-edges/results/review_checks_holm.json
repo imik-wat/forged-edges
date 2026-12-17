@@ -1,0 +1,74 @@
+{
+ "design": "docs/EXPERIMENT_REVIEW_CHECKS.md",
+ "level": 0.05,
+ "tests": 9,
+ "holm": {
+  "arbitrum-one:addresses": {
+   "p": 0.000999000999000999,
+   "adjusted_p": 0.008991008991008992,
+   "reading": "exceeds matched removal after correction"
+  },
+  "base:addresses": {
+   "p": 0.000999000999000999,
+   "adjusted_p": 0.008991008991008992,
+   "reading": "exceeds matched removal after correction"
+  },
+  "arbitrum-one:pairs": {
+   "p": 0.8761238761238761,
+   "adjusted_p": 1.0,
+   "reading": "does not exceed"
+  },
+  "arbitrum-one:entities": {
+   "p": 1.0,
+   "adjusted_p": 1.0,
+   "reading": "does not exceed"
+  },
+  "base:entities": {
+   "p": 1.0,
+   "adjusted_p": 1.0,
+   "reading": "does not exceed"
+  },
+  "base:pairs": {
+   "p": 1.0,
+   "adjusted_p": 1.0,
+   "reading": "does not exceed"
+  },
+  "optimism:addresses": {
+   "p": 1.0,
+   "adjusted_p": 1.0,
+   "reading": "does not exceed"
+  },
+  "optimism:entities": {
+   "p": 1.0,
+   "adjusted_p": 1.0,
+   "reading": "does not exceed"
+  },
+  "optimism:pairs": {
+   "p": 1.0,
+   "adjusted_p": 1.0,
+   "reading": "does not exceed"
+  }
+ },
+ "inputs": {
+  "arbitrum-one": "reference_arbitrum-one_w0-491701806.json",
+  "optimism": "reference_optimism_w0-155265270.json",
+  "base": "reference_base_w0-49743280.json"
+ },
+ "run_status": "of record",
+ "manifest": {
+  "design_sha256": "2c61353dc49a5538ae43dafc0040396c4ffe5ac95b6db66fd1ab01c676d855c1",
+  "code_sha256": {
+   "review_checks.py": "060d7eeff7538b204a7d06d2544e92e33cf002b28a3cddf0eb71652d07034bf8",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879",
+   "account_status.py": "d9915051a74cf77577ef441f6f280fee52b4101842996f1b32a09a8c93aa16c0"
+  },
+  "inputs": {
+   "reference_arbitrum-one_w0-491701806.json": "7d7250b40d1217dab805c4c335f03134353d8dbb6fb7efea9d1ae748485dbbad",
+   "reference_optimism_w0-155265270.json": "3f6e92a9cce3792b0a12dfcd2b1d7f24ea3c44d91fce290d93e82d78c364ecd8",
+   "reference_base_w0-49743280.json": "0e0e408ca16324bcc63661fe217f3e57cab6e1da0944a458c8fee6972a220059"
+  },
+  "generated_utc": "2026-12-05T10:04:48Z"
+ }
+}

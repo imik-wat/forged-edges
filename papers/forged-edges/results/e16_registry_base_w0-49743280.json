@@ -1,0 +1,209 @@
+{
+ "chain": "base",
+ "part": "registry",
+ "window": [
+  0,
+  49743280
+ ],
+ "design": "docs/EXPERIMENT_ROUND5_CHECKS.md",
+ "slots": {
+  "block": 49743280,
+  "contracts": {
+   "0x4200000000000000000000000000000000000006": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": null,
+    "eip1967_admin": null,
+    "zos_implementation": null,
+    "code_keccak": "0x8a3a1f6a9f9dce633117adee5b458245835a8645a8c8726a26382a4622508b1c",
+    "code_bytes": 2041
+   },
+   "0x50c5725949a6f0c72e6c4a641f24049a917db0cb": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": null,
+    "eip1967_admin": null,
+    "zos_implementation": null,
+    "code_keccak": "0x1e46e35ba09d34326c25ed69598cfa5872647304d08a0f62ef10c8b25864bb34",
+    "code_bytes": 5835
+   },
+   "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": null,
+    "eip1967_admin": null,
+    "zos_implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+    "code_keccak": "0xa6705a10bb756b5dea144591118be77d7af0c3eee3bf2dfe2583dcb0364fefab",
+    "code_bytes": 1852
+   },
+   "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": null,
+    "eip1967_admin": null,
+    "zos_implementation": "0x7458bfdc30034eb860b265e6068121d18fa5aa72",
+    "code_keccak": "0x91149353e08445ba77a52bf7e4cef919054027f4ad42812b4314bbaf2abd8b71",
+    "code_bytes": 1550
+   },
+   "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca": {
+    "eip1967_implementation": "0x1833c6171e0a3389b156eaedb301cffbf328b463",
+    "eip1967_beacon": null,
+    "eip1967_admin": "0xd94e416cf2c7167608b2515b7e4102b41efff94f",
+    "zos_implementation": null,
+    "code_keccak": "0x8cd2f08c7ee9e6ab6e0180e8d6cb0613bbd54d2c4ae2ecdcaddfcdd9a226215b",
+    "code_bytes": 2096
+   },
+   "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": null,
+    "eip1967_admin": null,
+    "zos_implementation": null,
+    "code_keccak": "0x478746a8e4b17181c4efbeb2069d86f22ec395788099ed65c9442ca44df265bc",
+    "code_bytes": 6774
+   }
+  },
+  "implementations": {
+   "0x1833c6171e0a3389b156eaedb301cffbf328b463": {
+    "code_keccak": "0x52d26999b253f8d0045cb197f063c956a8df24270a6804f8b878027dd51cbf12",
+    "code_bytes": 7322
+   },
+   "0x2ce6311ddae708829bc0784c967b7d77d19fd779": {
+    "code_keccak": "0x11b75a237997ab8328f65b2d5a55c10f0346d0a175741ed42ddf4f2c66b9e873",
+    "code_bytes": 23464
+   },
+   "0x7458bfdc30034eb860b265e6068121d18fa5aa72": {
+    "code_keccak": "0xe0aec0f6e7056bff3d64782ea95ddf88ec9beb40b65b0c854a698b248a6ca547",
+    "code_bytes": 16328
+   }
+  }
+ },
+ "upgrades": {
+  "by_contract": {
+   "0x4200000000000000000000000000000000000006": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   },
+   "0x50c5725949a6f0c72e6c4a641f24049a917db0cb": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   },
+   "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": {
+    "Upgraded(address)": {
+     "count": 1,
+     "blocks": [
+      7894750
+     ]
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 5,
+     "blocks": [
+      2798054,
+      2921988,
+      7894680,
+      7894750,
+      9963223
+     ]
+    }
+   },
+   "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 1,
+     "blocks": [
+      18688094
+     ]
+    }
+   },
+   "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca": {
+    "Upgraded(address)": {
+     "count": 1,
+     "blocks": [
+      2062478
+     ]
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 2,
+     "blocks": [
+      2062407,
+      2062484
+     ]
+    }
+   },
+   "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   }
+  },
+  "rounds": 1
+ },
+ "run_status": "of record",
+ "manifest": {
+  "design_sha256": "f438ed84c2882a830380b7ad70f264c481637f52e9c805bf3bf19c26e9201330",
+  "code_sha256": {
+   "round5_checks.py": "8d9d761bd27f94d8d6710b6e31c92f8a09cd78fbe0cfa71b3823244d66b6d4a2",
+   "two_sided.py": "d76b3f86581fe1e9b2c04894eee4d123016c58760bd24c8da3e70eb622eebb72",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "review_checks.py": "060d7eeff7538b204a7d06d2544e92e33cf002b28a3cddf0eb71652d07034bf8",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879"
+  },
+  "frame_sha256": "518149ec96b1785d35eec1f4a3ce434de99e31431649bcc145f11812893c2023",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_base_w0-49743280.json",
+    "sha256": "e95143b886286168f92aa9faf9c9676ad6a3fe84eb443bed9e3917371929ac71"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_base_w0-49743280.json",
+    "sha256": "1c2747d73513c4063cc4552622906767acb7613413b852af8775e17d0a087e9e"
+   },
+   "self_authorization": {
+    "file": "self_authorization_base_w0-49743280.json",
+    "sha256": "48a7489d76c252adbde7547d6cdc886aeb081c184a7520f8f02be65bd87757fd"
+   }
+  },
+  "generated_utc": "2026-12-06T09:35:37Z"
+ },
+ "seconds": 897.4
+}

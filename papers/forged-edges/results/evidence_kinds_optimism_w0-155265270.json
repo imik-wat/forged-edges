@@ -1,0 +1,145 @@
+{
+  "chain": "optimism",
+  "question": "formal_core.tex W1 and W2: is the restricted heuristic of record the one its formal statement describes?",
+  "readings_fixed": {
+    "W1": "a description, no threshold",
+    "W2": "the implementation equals the uniform rule on the data of record if no forged pair holds a record with a verified permit",
+    "fixed": "2026-11-24, before any count of either check"
+  },
+  "window": {
+    "blocks": [
+      0,
+      155265270
+    ],
+    "chunks_used": 156,
+    "chunks_completed_on_disk": 156,
+    "corpus_complete": true,
+    "limited_to_chunks": null
+  },
+  "labels": {
+    "exchanges": 328,
+    "source": "dune",
+    "addresses": 4957,
+    "pinned": {
+      "source": "https://github.com/duneanalytics/spellbook",
+      "commit": "e5f9ff909fb2ca8d0e33f3f0b7035d4d567e7901",
+      "fetched_utc": "2026-11-16T15:18:40Z",
+      "sha256": {
+        "cex_evms_addresses.sql": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+        "cex_deposit_addresses.sql": "23aa83119d3e97c2f3ba6c347b680a9b3fc6e6c177d5826ab808491960e96509"
+      }
+    }
+  },
+  "candidates": {
+    "pairs": 138725,
+    "addresses": 138207,
+    "with_a_positive_registry_record": 58985,
+    "without": 79740
+  },
+  "records": {
+    "rows": 118645,
+    "receipt_does_not_contain_the_record": 0,
+    "by_class": {
+      "registry_positive": 0,
+      "owner_sent": 48466,
+      "allowance_spent": 0,
+      "stranger_zero_transfer": 60866,
+      "emitter_controlled": 9272,
+      "unexplained": 41,
+      "no_receipt": 0
+    }
+  },
+  "receipts": {
+    "transactions": 118533,
+    "from_cache": 118533,
+    "fetched": 0,
+    "by_endpoint": {},
+    "missing": 0
+  },
+  "transactions": {
+    "transactions": 68780,
+    "from_cache": 68780,
+    "fetched": 0,
+    "rejected_for_another_sender": {},
+    "missing": 0
+  },
+  "state_calls": {
+    "points": 1029,
+    "from_cache": 1029,
+    "fetched": 0,
+    "missing": 0
+  },
+  "classes": {
+    "old": {
+      "owner_caused": 106278,
+      "incomplete": 0,
+      "forged": 30797,
+      "unresolved": 1650
+    },
+    "primary": {
+      "owner_caused": 106824,
+      "incomplete": 0,
+      "forged": 30797,
+      "unresolved": 1104
+    }
+  },
+  "W1": {
+    "records_with_allowance_spent": 0,
+    "records_with_allowance_spent_sent_by_their_spender": 0,
+    "pairs_with_an_allowance_spent_record": 0,
+    "pairs_resting_only_on_allowance_spent": 0,
+    "of_which_in_the_raw_output": 0,
+    "of_which_in_the_restricted_output": 0,
+    "record_vs_without_allowance_spent": {
+      "pairs_only_in_first": 0,
+      "pairs_only_in_second": 0,
+      "pairs_in_both": 2701,
+      "pairs_differing_share": 0.0,
+      "addresses_only_in_first": 0,
+      "addresses_only_in_second": 0,
+      "addresses_in_both": 3899,
+      "addresses_differing_share": 0.0,
+      "entities_first": 1240,
+      "entities_second": 1240,
+      "entities_identical": 1240,
+      "entities_differing_share": 0.0,
+      "common_addresses_changing_entity": 0,
+      "common_addresses_changing_entity_share": 0.0,
+      "first_entities_joining_several_second_entities": 0,
+      "second_entities_joining_several_first_entities": 0,
+      "reading": "barely"
+    }
+  },
+  "W2": {
+    "forged_pairs": 30797,
+    "forged_records_asked": 57462,
+    "permit_candidates": 0,
+    "permits_verified": 0,
+    "forged_pairs_with_a_verified_permit": 0,
+    "of_which_in_the_raw_output": 0,
+    "reading": "the implementation equals the uniform rule on the data of record"
+  },
+  "seconds": 421.3,
+  "run_status": "of record",
+  "validation": {
+    "ok": true,
+    "checks": {
+      "no_receipt_missing": true,
+      "no_body_missing": true,
+      "no_state_call_missing": true,
+      "e8_artefact_found": true,
+      "old_classes_equal_e8": true,
+      "primary_classes_equal_e8": true,
+      "window_equals_e8": true
+    }
+  },
+  "manifest": {
+    "script_sha256": "ab38dd2edd4d997e444437b3228b9caa86b7d7ccc83af93b9a40130c002dd0c5",
+    "note": "formal_core.tex",
+    "note_sha256": "17995b2aaed44a32de48f38563c274f9e559643239a37f25e691329c1c18f369",
+    "e8_artefact": "undecided_pairs_optimism_w0-155265270.json",
+    "e8_artefact_sha256": "e04f200caa34bca45a0886df795f887ee6ddc8e85f24d6bb0e923551e39803a3",
+    "started_utc": "2026-11-24T03:14:47Z",
+    "ended_utc": "2026-11-24T03:21:48Z"
+  }
+}

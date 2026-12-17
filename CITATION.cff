@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these artefacts, please cite the paper."
+title: "Forged Token Events and Address Clustering on Optimistic Rollups: artefacts"
+type: software
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/imik-wat/forged-edges"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24819318"
+    description: "data record: pseudonymised candidate pairs"
+authors:
+  - family-names: "Kaczyński"
+    given-names: "Kamil"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    orcid: "https://orcid.org/0000-0002-8540-5538"
+  - family-names: "Glet"
+    given-names: "Michał"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    orcid: "https://orcid.org/0000-0002-0618-9655"
+  - family-names: "Pontaza Rodas"
+    given-names: "Ricardo Neftali"
+    affiliation: "Technology Innovation Institute, Abu Dhabi, United Arab Emirates"
+    orcid: "https://orcid.org/0000-0002-5858-8180"
+preferred-citation:
+  type: article
+  title: "Forged Token Events and Address Clustering on Optimistic Rollups"
+  authors:
+    - family-names: "Kaczyński"
+      given-names: "Kamil"
+      orcid: "https://orcid.org/0000-0002-8540-5538"
+    - family-names: "Glet"
+      given-names: "Michał"
+      orcid: "https://orcid.org/0000-0002-0618-9655"
+    - family-names: "Pontaza Rodas"
+      given-names: "Ricardo Neftali"
+      orcid: "https://orcid.org/0000-0002-5858-8180"
+  journal: "IEEE Transactions on Information Forensics and Security"
+  status: submitted

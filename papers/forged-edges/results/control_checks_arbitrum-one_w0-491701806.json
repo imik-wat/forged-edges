@@ -1,0 +1,228 @@
+{
+ "chain": "arbitrum-one",
+ "what": "Two checks made after E19 (`scripts/matched_controls.py`): subsets of forged pairs and token ties.",
+ "status": "post hoc, after E19",
+ "window": [
+  0,
+  491701806
+ ],
+ "run_status": "of record",
+ "subsets": {},
+ "ties": {
+  "pairs_tied_token": 23636,
+  "forged_pairs_tied_token": 10,
+  "pairs_tied_zero_token": 13391,
+  "forged_pairs_tied_zero_token": 10,
+  "variants": {
+   "M1": {
+    "attributes": "T",
+    "status": "full",
+    "cells": 24,
+    "cells_too_small": 0,
+    "small_cells": [],
+    "forged_pairs": 4880,
+    "forged_pairs_covered": 4880,
+    "forged_pairs_in_the_raw_output": 349,
+    "forged_pairs_in_the_raw_output_covered": 349,
+    "share_covered": 1.0,
+    "share_covered_in_the_raw_output": 1.0,
+    "smallest_ratio_of_other_to_forged": 2.1531914893617023,
+    "draws": 1000,
+    "seed": 20261204,
+    "observed_comparison": {
+     "pairs_only_in_first": 349,
+     "pairs_only_in_second": 13,
+     "pairs_in_both": 10344,
+     "pairs_differing_share": 0.03381281524378853,
+     "addresses_only_in_first": 434,
+     "addresses_only_in_second": 16,
+     "addresses_in_both": 14713,
+     "addresses_differing_share": 0.029677504451625668,
+     "entities_first": 4619,
+     "entities_second": 4530,
+     "entities_identical": 4511,
+     "entities_differing_share": 0.02738249245364381,
+     "common_addresses_changing_entity": 14,
+     "common_addresses_changing_entity_share": 0.0009515394549038266,
+     "first_entities_joining_several_second_entities": 1,
+     "second_entities_joining_several_first_entities": 0,
+     "reading": "moves"
+    },
+    "by_share": {
+     "pairs": {
+      "observed": 0.03381281524378853,
+      "null_median": 0.045051698670605614,
+      "null_q025": 0.04044526901669759,
+      "null_q975": 0.04987599889776798,
+      "null_q95": 0.049094276625693635,
+      "null_max": 0.052920710492583775,
+      "p": 1.0,
+      "reading": "does not exceed"
+     },
+     "addresses": {
+      "observed": 0.029677504451625668,
+      "null_median": 0.03302488314030162,
+      "null_q025": 0.029584497561835604,
+      "null_q975": 0.03675136244798446,
+      "null_q95": 0.03606388462471482,
+      "null_max": 0.03874154966198648,
+      "p": 0.97002997002997,
+      "reading": "does not exceed"
+     },
+     "entities": {
+      "observed": 0.02738249245364381,
+      "null_median": 0.09446456746119325,
+      "null_q025": 0.08934494195688225,
+      "null_q975": 0.09971827327027749,
+      "null_q95": 0.09882503449977058,
+      "null_max": 0.10388808887060276,
+      "p": 1.0,
+      "reading": "does not exceed"
+     }
+    },
+    "null_readings": {
+     "moves": 1000
+    },
+    "brought_back_median": 139.0
+   },
+   "M3": {
+    "attributes": "TS",
+    "status": "full",
+    "cells": 28,
+    "cells_too_small": 0,
+    "small_cells": [],
+    "forged_pairs": 4880,
+    "forged_pairs_covered": 4880,
+    "forged_pairs_in_the_raw_output": 349,
+    "forged_pairs_in_the_raw_output_covered": 349,
+    "share_covered": 1.0,
+    "share_covered_in_the_raw_output": 1.0,
+    "smallest_ratio_of_other_to_forged": 1.3659574468085107,
+    "draws": 1000,
+    "seed": 20261204,
+    "observed_comparison": {
+     "pairs_only_in_first": 349,
+     "pairs_only_in_second": 13,
+     "pairs_in_both": 10344,
+     "pairs_differing_share": 0.03381281524378853,
+     "addresses_only_in_first": 434,
+     "addresses_only_in_second": 16,
+     "addresses_in_both": 14713,
+     "addresses_differing_share": 0.029677504451625668,
+     "entities_first": 4619,
+     "entities_second": 4530,
+     "entities_identical": 4511,
+     "entities_differing_share": 0.02738249245364381,
+     "common_addresses_changing_entity": 14,
+     "common_addresses_changing_entity_share": 0.0009515394549038266,
+     "first_entities_joining_several_second_entities": 1,
+     "second_entities_joining_several_first_entities": 0,
+     "reading": "moves"
+    },
+    "by_share": {
+     "pairs": {
+      "observed": 0.03381281524378853,
+      "null_median": 0.05706472196900638,
+      "null_q025": 0.052224326872938334,
+      "null_q975": 0.061938877301169856,
+      "null_q95": 0.06091693145710395,
+      "null_max": 0.06465322361877204,
+      "p": 1.0,
+      "reading": "does not exceed"
+     },
+     "addresses": {
+      "observed": 0.029677504451625668,
+      "null_median": 0.04325584407174772,
+      "null_q025": 0.03939151165331631,
+      "null_q975": 0.047080010521857445,
+      "null_q95": 0.04633199658500591,
+      "null_max": 0.04928580620254793,
+      "p": 1.0,
+      "reading": "does not exceed"
+     },
+     "entities": {
+      "observed": 0.02738249245364381,
+      "null_median": 0.08991091775429874,
+      "null_q025": 0.08632066977803891,
+      "null_q975": 0.09382103740442241,
+      "null_q95": 0.0933010593300553,
+      "null_max": 0.09711340206185567,
+      "p": 1.0,
+      "reading": "does not exceed"
+     }
+    },
+    "null_readings": {
+     "moves": 1000
+    },
+    "brought_back_median": 277.0
+   },
+   "ZM1": {
+    "attributes": "ZT",
+    "status": "not feasible",
+    "cells": 24,
+    "cells_too_small": 1,
+    "small_cells": [
+     {
+      "forged": 235,
+      "other": 134,
+      "stratum": 1
+     }
+    ],
+    "forged_pairs": 4880,
+    "forged_pairs_covered": 4645,
+    "forged_pairs_in_the_raw_output": 349,
+    "forged_pairs_in_the_raw_output_covered": 114,
+    "share_covered": 0.951844262295082,
+    "share_covered_in_the_raw_output": 0.32664756446991405,
+    "smallest_ratio_of_other_to_forged": 1.16
+   },
+   "ZM3": {
+    "attributes": "ZTS",
+    "status": "not feasible",
+    "cells": 28,
+    "cells_too_small": 3,
+    "small_cells": [
+     {
+      "forged": 235,
+      "other": 109,
+      "stratum": 1
+     },
+     {
+      "forged": 2169,
+      "other": 2031,
+      "stratum": 2
+     },
+     {
+      "forged": 50,
+      "other": 37,
+      "stratum": 4
+     }
+    ],
+    "forged_pairs": 4880,
+    "forged_pairs_covered": 2426,
+    "forged_pairs_in_the_raw_output": 349,
+    "forged_pairs_in_the_raw_output_covered": 64,
+    "share_covered": 0.4971311475409836,
+    "share_covered_in_the_raw_output": 0.1833810888252149,
+    "smallest_ratio_of_other_to_forged": 2.053763440860215
+   }
+  },
+  "readings_that_differ": []
+ },
+ "manifest": {
+  "lists": {
+   "pairs_arbitrum-one.csv.gz": "56376edb41d2dfd16e57b3b5e99832349b1396f53ef208431a654aaf347b920e",
+   "pairs_arbitrum-one_records.csv.gz": "f94c143bfac5ac391dad7dd4d5f8d68a59d70b300b35c2783694f178707d90cb"
+  },
+  "inputs": {
+   "matched_controls_arbitrum-one_w0-491701806.json": "c4ba26667fb62e277199907bd5a1f4727e211d390ec8e347007f9479f1e83025"
+  },
+  "code_sha256": {
+   "control_checks.py": "d6c83165b0ab9b2f87c214af32b79276ca210fb208f8bcbb124794737130992a",
+   "matched_controls.py": "7d15327f8616fb56dac2ae80d7e912f7b7f2c4d9b0f063f6b5625e4a3cf99402",
+   "reference_checks.py": "165c6510bee5eef75b6501a871ab4ebdb70bdab93f58f2b12da843ca21ad4385",
+   "self_authorization.py": "39a4107f63d43caa8bd964923b181403809305d277a612b124cb138575a47e25"
+  },
+  "generated_utc": "2026-12-17T06:50:25Z"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "arbitrum-one": {
+  "compared": 41,
+  "equal": 41,
+  "differences": []
+ },
+ "base": {
+  "compared": 32,
+  "equal": 32,
+  "differences": []
+ },
+ "optimism": {
+  "compared": 41,
+  "equal": 41,
+  "differences": []
+ }
+}

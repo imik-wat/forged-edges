@@ -1,0 +1,66 @@
+{
+ "chain": "optimism",
+ "part": "designators",
+ "window": [
+  0,
+  155265270
+ ],
+ "design": "docs/EXPERIMENT_ROUND5_CHECKS.md",
+ "forged_records": 57462,
+ "queries": 229802,
+ "answered": 229802,
+ "unanswered": 0,
+ "answers_stored_earlier": 180900,
+ "accounts": 30447,
+ "accounts_holding_designator_at_a_record_block": 745,
+ "records_with_owner_or_spender_holding_designator": 1523,
+ "accounts_with_other_code": 0,
+ "endpoints": [
+  "https://mainnet.optimism.io"
+ ],
+ "run_status": "of record",
+ "manifest": {
+  "design_sha256": "665f6983cb34f343a52cbaf8cad05e47531690a5e17077ab1a7f588cffb8cc42",
+  "code_sha256": {
+   "round5_checks.py": "76acb90ad4c0d6b04eedeef54ffdfa6c6e20dfadc08e28a15f41eff78cddd0fb",
+   "two_sided.py": "d76b3f86581fe1e9b2c04894eee4d123016c58760bd24c8da3e70eb622eebb72",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "review_checks.py": "060d7eeff7538b204a7d06d2544e92e33cf002b28a3cddf0eb71652d07034bf8",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879"
+  },
+  "frame_sha256": "38ce7db4900890417f4f3f92b5dbfb32e8da5b58ae33be5a9af5a1d7e8175578",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_optimism_w0-155265270.json",
+    "sha256": "7262141c0a77c500107961a7f8baf58e052e876b0361399b6cdc6dd69b891f84"
+   },
+   "defence_baselines": {
+    "file": "defence_baselines_optimism_w0-155265270.json",
+    "sha256": "ce167b23ff24d443b9be8e3b3c74dfad811902bea8326e37076e179bbc0b0337"
+   },
+   "evidence_kinds": {
+    "file": "evidence_kinds_optimism_w0-155265270.json",
+    "sha256": "6e707b8b70d12b31dce031c90e50185daa06c58d2160dd46ca0c59d3f79bc4bd"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_optimism_w0-155265270.json",
+    "sha256": "23a9b65067f3a226cf60625457a84236ec838cffa9c67bcb1ac679dfd9fabfda"
+   },
+   "self_authorization": {
+    "file": "self_authorization_optimism_w0-155265270.json",
+    "sha256": "00e19036e2b3b3be6c0ff1f15d405883c952feb3e40530f845e873b4f90f9467"
+   },
+   "special_accounts": {
+    "file": "special_accounts_optimism_w0-155265270.json",
+    "sha256": "7e3f165fe57d7c0a446768a656fcbb757fdc5391d352f86f2464743d21a61c8d"
+   },
+   "undecided_pairs": {
+    "file": "undecided_pairs_optimism_w0-155265270.json",
+    "sha256": "e04f200caa34bca45a0886df795f887ee6ddc8e85f24d6bb0e923551e39803a3"
+   }
+  },
+  "generated_utc": "2026-12-07T16:34:26Z"
+ },
+ "seconds": 9744.7
+}

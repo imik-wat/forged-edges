@@ -1,0 +1,276 @@
+{
+  "chain": "optimism",
+  "question": "who caused the approvals behind the candidate pairs of the self-authorization heuristic, and does its output change without the ones the owner did not cause",
+  "readings": {
+    "lower_bound": "raw_vs_no_forged",
+    "upper_bound": "raw_vs_owner_caused",
+    "rule": "as self_authorization.py: moves, barely or small on the shares of kept pairs, clustered addresses and entities that differ",
+    "verdict": "moves only if the lower bound reads moves; 'not attributed' if only the upper bound does; otherwise the upper bound's reading",
+    "fixed": "2026-11-17, before the run of record",
+    "not_independent_of_the_data": "fixed after two pilots of self_authorization.py and one exploratory attribution on windows inside the window of record"
+  },
+  "degree_limit": 10,
+  "window": {
+    "blocks": [
+      0,
+      155265270
+    ],
+    "chunks_used": 156,
+    "chunks_completed_on_disk": 156,
+    "corpus_complete": true,
+    "limited_to_chunks": null,
+    "chunks_by_source": {
+      "hypersync": 6,
+      "eth_getLogs": 150
+    }
+  },
+  "labels": {
+    "exchanges": 328,
+    "source": "dune",
+    "addresses": 4957,
+    "pinned": {
+      "source": "https://github.com/duneanalytics/spellbook",
+      "commit": "e5f9ff909fb2ca8d0e33f3f0b7035d4d567e7901",
+      "fetched_utc": "2026-11-16T15:18:40Z",
+      "sha256": {
+        "cex_evms_addresses.sql": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+        "cex_deposit_addresses.sql": "23aa83119d3e97c2f3ba6c347b680a9b3fc6e6c177d5826ab808491960e96509"
+      }
+    }
+  },
+  "candidates": {
+    "pairs": 138725,
+    "addresses": 138207,
+    "with_a_positive_registry_record": 58985,
+    "without": 79740,
+    "without_and_no_record_found": 0
+  },
+  "records": {
+    "rows": 118645,
+    "receipt_does_not_contain_the_record": 0,
+    "by_class": {
+      "registry_positive": 0,
+      "owner_sent": 48466,
+      "allowance_spent": 0,
+      "stranger_zero_transfer": 60866,
+      "emitter_controlled": 9272,
+      "unexplained": 41,
+      "no_receipt": 0
+    }
+  },
+  "receipts": {
+    "transactions": 118533,
+    "from_cache": 97961,
+    "fetched": 20572,
+    "by_endpoint": {
+      "https://optimism.gateway.tenderly.co": 3340,
+      "https://mainnet.optimism.io": 6704,
+      "https://optimism.drpc.org": 10528
+    },
+    "missing": 0,
+    "audit": {
+      "sampled": 200,
+      "checked": 194,
+      "not_checked": 6,
+      "contradicted": 0
+    },
+    "endpoints": [
+      "https://optimism.gateway.tenderly.co",
+      "https://mainnet.optimism.io",
+      "https://optimism.drpc.org"
+    ]
+  },
+  "pairs": {
+    "owner_caused": 106278,
+    "incomplete": 0,
+    "forged": 30797,
+    "unresolved": 1650
+  },
+  "pairs_without_a_positive_registry_record": {
+    "owner_caused": 47293,
+    "incomplete": 0,
+    "forged": 30797,
+    "unresolved": 1650
+  },
+  "forged_pairs": {
+    "pairs": 30797,
+    "share_of_candidate_pairs": 0.22200036042530186,
+    "share_of_pairs_without_a_positive_registry_record": 0.386217707549536,
+    "records": 57462,
+    "distinct_spenders": 18,
+    "distinct_owners": 30429,
+    "distinct_transaction_senders": 18,
+    "records_sent_by_the_named_spender": 57462,
+    "pairs_of_the_most_active_sender": 15332,
+    "most_owners_named_by_one_spender": 15332,
+    "kept_in_raw": 18,
+    "removed_because_the_spender_is_over_the_limit": 30779,
+    "removed_because_only_the_owner_is_over_the_limit": 0,
+    "spender_within_the_limit": 18,
+    "tokens_by_records": [
+      [
+        "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+        34028
+      ],
+      [
+        "0x7f5c764cbc14f9669b88837ca1490cca17c31607",
+        16127
+      ],
+      [
+        "0x4200000000000000000000000000000000000042",
+        6859
+      ]
+    ],
+    "block_span": [
+      40639325,
+      155265214
+    ]
+  },
+  "unresolved_pairs": {
+    "pairs": 1650,
+    "in_the_raw_output": 181,
+    "of_those": {
+      "records": 510,
+      "records_by_kind": {
+        "emitter_controlled": 500,
+        "unexplained": 10
+      },
+      "records_by_token_class": {
+        "registry": 10,
+        "exact_impersonator": 0,
+        "decorated_impersonator": 70,
+        "other": 430
+      },
+      "records_of_positive_value": 480,
+      "records_sent_by_the_named_spender": 322,
+      "distinct_tokens": 52,
+      "pairs_with_emitter_controlled_records_only": 179
+    }
+  },
+  "effects": {
+    "pairs_removed_from_the_output_by_forged_pairs": 0,
+    "of_which_owner_caused": 0,
+    "raw_entities_holding_several_no_forged_entities": 0,
+    "forged_pairs_in_the_raw_output": 18
+  },
+  "arms": {
+    "raw": {
+      "pairs_between_active_eoas": 138725,
+      "owners_over_limit": 13,
+      "spenders_over_limit": 165,
+      "pairs_dropped_by_limit": 135993,
+      "pairs_kept": 2732,
+      "addresses": 3941,
+      "entities": 1254,
+      "entities_of_two": 812,
+      "entities_of_three_to_ten": 419,
+      "entities_over_ten": 23,
+      "largest_entity": 37
+    },
+    "no_forged": {
+      "pairs_between_active_eoas": 107928,
+      "owners_over_limit": 13,
+      "spenders_over_limit": 163,
+      "pairs_dropped_by_limit": 105214,
+      "pairs_kept": 2714,
+      "addresses": 3912,
+      "entities": 1243,
+      "entities_of_two": 805,
+      "entities_of_three_to_ten": 415,
+      "entities_over_ten": 23,
+      "largest_entity": 37
+    },
+    "owner_caused": {
+      "pairs_between_active_eoas": 106278,
+      "owners_over_limit": 10,
+      "spenders_over_limit": 148,
+      "pairs_dropped_by_limit": 103685,
+      "pairs_kept": 2593,
+      "addresses": 3769,
+      "entities": 1201,
+      "entities_of_two": 780,
+      "entities_of_three_to_ten": 399,
+      "entities_over_ten": 22,
+      "largest_entity": 37
+    }
+  },
+  "comparisons": {
+    "raw_vs_no_forged": {
+      "pairs_only_in_first": 18,
+      "pairs_only_in_second": 0,
+      "pairs_in_both": 2714,
+      "pairs_differing_share": 0.006588579795021962,
+      "addresses_only_in_first": 29,
+      "addresses_only_in_second": 0,
+      "addresses_in_both": 3912,
+      "addresses_differing_share": 0.007358538442019792,
+      "entities_first": 1254,
+      "entities_second": 1243,
+      "entities_identical": 1242,
+      "entities_differing_share": 0.010358565737051793,
+      "common_addresses_changing_entity": 0,
+      "common_addresses_changing_entity_share": 0.0,
+      "first_entities_joining_several_second_entities": 0,
+      "second_entities_joining_several_first_entities": 0,
+      "reading": "moves"
+    },
+    "raw_vs_owner_caused": {
+      "pairs_only_in_first": 199,
+      "pairs_only_in_second": 60,
+      "pairs_in_both": 2533,
+      "pairs_differing_share": 0.09276504297994269,
+      "addresses_only_in_first": 231,
+      "addresses_only_in_second": 59,
+      "addresses_in_both": 3710,
+      "addresses_differing_share": 0.0725,
+      "entities_first": 1254,
+      "entities_second": 1201,
+      "entities_identical": 1159,
+      "entities_differing_share": 0.10570987654320987,
+      "common_addresses_changing_entity": 36,
+      "common_addresses_changing_entity_share": 0.009703504043126684,
+      "first_entities_joining_several_second_entities": 2,
+      "second_entities_joining_several_first_entities": 0,
+      "reading": "moves"
+    }
+  },
+  "reading_lower_bound": "moves",
+  "reading_upper_bound": "moves",
+  "verdict": "moves",
+  "seconds": 9385.4,
+  "run_status": "of record",
+  "validation": {
+    "ok": true,
+    "checks": {
+      "pair_classes_add_up": true,
+      "record_kinds_add_up": true,
+      "every_pair_has_a_record": true,
+      "no_receipt_missing": true,
+      "every_receipt_contains_its_record": true,
+      "receipt_audit_checked_something": true,
+      "arms_nested": true,
+      "arm_sizes_match_the_classes": true,
+      "pairs_kept_within_candidates": true,
+      "forged_pairs_add_up": true,
+      "same_candidates_as_self_authorization": true
+    },
+    "self_authorization": "compared with the self_authorization artefact of the same window"
+  },
+  "manifest": {
+    "scripts_sha256": {
+      "self_authorization.py": "2a217fd80fc1378079d122f09bc8d05841d4f3538551bf562e762b5b6737c380",
+      "account_status.py": "8aaaf0ab55c1d9312de0fff1f892df09a2a3a165756137ac655f9306a02a80a5",
+      "fetch_approvals.py": "595e4a74e1197e656e0e3957b1a222981e44841c1ed2b84a0ff72ade46ac2ec2",
+      "fetch_approvals_rpc.py": "eab4e6f7093c6fd1f9670f8404e40fb9875a3bf3786dcf7f4b0fbe8fc316ff71",
+      "edge_provenance.py": "56399126c80ebdededa967612e04eab29a3fbb8e95a826bb835188a6aa848109",
+      "deposit_reuse.py": "b0f464a88c050342de87942e5266b77b00435d3deb83ccfb5a742d86edb789c0",
+      "approval_attribution.py": "078a15575a7ef5d35126f1b6967535efc8115e1fca277ec7fc74fa420bb2d184"
+    },
+    "git_head": "3db67d2f91b4899931e7844e59935a2bf43bf990",
+    "git_note": "the scripts are untracked at the time of the run",
+    "chain_dir": "/Volumes/Crucial X9/Rollups_paper/data/raw/hypersync_approvals/optimism",
+    "generated_utc": "2026-11-21T23:57:17Z",
+    "python": "3.11.13",
+    "numpy": "2.1.3"
+  }
+}

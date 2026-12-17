@@ -1,0 +1,12 @@
+{
+ "chain": "arbitrum-one",
+ "counts": {
+  "evaluations": 27000,
+  "prescription_agrees": 27000,
+  "sufficiency_agrees": 26977,
+  "minimality_agrees": 12982
+ },
+ "disagreements": [],
+ "agree": true,
+ "seconds": 2.7
+}

@@ -1,0 +1,509 @@
+{
+  "chain": "arbitrum-one",
+  "question": "do addresses below 0x10000 that the cache classes as active EOAs reach any output of the self-authorization runs of record?",
+  "reading_fixed": "no output of record contains such an address if every count of kept pairs is zero; fixed 2026-11-24 before any count",
+  "window": {
+    "blocks": [
+      0,
+      491701806
+    ],
+    "chunks_used": 492,
+    "chunks_completed_on_disk": 492,
+    "corpus_complete": true,
+    "limited_to_chunks": null
+  },
+  "labels": {
+    "exchanges": 328,
+    "source": "dune",
+    "addresses": 4957,
+    "pinned": {
+      "source": "https://github.com/duneanalytics/spellbook",
+      "commit": "e5f9ff909fb2ca8d0e33f3f0b7035d4d567e7901",
+      "fetched_utc": "2026-11-16T15:18:40Z",
+      "sha256": {
+        "cex_evms_addresses.sql": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+        "cex_deposit_addresses.sql": "23aa83119d3e97c2f3ba6c347b680a9b3fc6e6c177d5826ab808491960e96509"
+      }
+    }
+  },
+  "special_addresses_classed_active": [
+    "0x0000000000000000000000000000000000000001",
+    "0x0000000000000000000000000000000000000002"
+  ],
+  "of_which_among_the_candidate_accounts": [
+    "0x0000000000000000000000000000000000000001",
+    "0x0000000000000000000000000000000000000002"
+  ],
+  "node_ids": {
+    "0": "0x0000000000000000000000000000000000000001",
+    "1": "0x0000000000000000000000000000000000000002"
+  },
+  "candidate_pairs": 475619,
+  "candidate_pairs_touching": 22262,
+  "arms": {
+    "raw": {
+      "candidate_pairs_touching": 22262,
+      "degrees": {
+        "0": {
+          "out": 0,
+          "in": 22260
+        },
+        "1": {
+          "out": 0,
+          "in": 2
+        }
+      },
+      "limits": {
+        "5": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "10": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "20": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "50": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        }
+      }
+    },
+    "no_forged": {
+      "candidate_pairs_touching": 22262,
+      "degrees": {
+        "0": {
+          "out": 0,
+          "in": 22260
+        },
+        "1": {
+          "out": 0,
+          "in": 2
+        }
+      },
+      "limits": {
+        "5": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "10": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "20": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "50": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        }
+      }
+    },
+    "owner_caused": {
+      "candidate_pairs_touching": 22259,
+      "degrees": {
+        "0": {
+          "out": 0,
+          "in": 22257
+        },
+        "1": {
+          "out": 0,
+          "in": 2
+        }
+      },
+      "limits": {
+        "5": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "10": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "20": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "50": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        }
+      }
+    },
+    "no_forged_e8": {
+      "candidate_pairs_touching": 22262,
+      "degrees": {
+        "0": {
+          "out": 0,
+          "in": 22260
+        },
+        "1": {
+          "out": 0,
+          "in": 2
+        }
+      },
+      "limits": {
+        "5": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "10": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "20": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "50": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        }
+      }
+    },
+    "owner_caused_e8": {
+      "candidate_pairs_touching": 22261,
+      "degrees": {
+        "0": {
+          "out": 0,
+          "in": 22259
+        },
+        "1": {
+          "out": 0,
+          "in": 2
+        }
+      },
+      "limits": {
+        "5": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "10": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "20": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        },
+        "50": {
+          "kept_pairs": 2,
+          "entities": 1,
+          "addresses_in_those_entities": 3
+        }
+      }
+    }
+  },
+  "comparisons_with_and_without_them": {
+    "5": {
+      "raw_vs_no_forged": {
+        "with": {
+          "pairs_differing_share": 0.025565610859728506,
+          "addresses_differing_share": 0.023393141040199864,
+          "entities_differing_share": 0.025217585360410622,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.025571396243494002,
+          "addresses_differing_share": 0.02339845524761472,
+          "entities_differing_share": 0.025223214285714286,
+          "reading": "moves"
+        }
+      },
+      "raw_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.06139858569985408,
+          "addresses_differing_share": 0.05888546288636535,
+          "entities_differing_share": 0.09094884127678181,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.06141237229145616,
+          "addresses_differing_share": 0.05889875131638333,
+          "entities_differing_share": 0.09096872949923464,
+          "reading": "moves"
+        }
+      },
+      "no_forged_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.03826706504251896,
+          "addresses_differing_share": 0.037654653039268425,
+          "entities_differing_share": 0.06980374665477253,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.038275862068965515,
+          "addresses_differing_share": 0.03766333589546503,
+          "entities_differing_share": 0.06981931742136963,
+          "reading": "moves"
+        }
+      },
+      "no_forged_e8_vs_owner_caused_e8": {
+        "with": {
+          "pairs_differing_share": 0.005679184051923968,
+          "addresses_differing_share": 0.005340970663364038,
+          "entities_differing_share": 0.008871701546860783,
+          "reading": "small"
+        },
+        "without": {
+          "pairs_differing_share": 0.005680500811500116,
+          "addresses_differing_share": 0.0053422112109012074,
+          "entities_differing_share": 0.008873720136518772,
+          "reading": "small"
+        }
+      }
+    },
+    "10": {
+      "raw_vs_no_forged": {
+        "with": {
+          "pairs_differing_share": 0.03381281524378853,
+          "addresses_differing_share": 0.029677504451625668,
+          "entities_differing_share": 0.02738249245364381,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.033819133034379674,
+          "addresses_differing_share": 0.029683377308707123,
+          "entities_differing_share": 0.027388397670907914,
+          "reading": "moves"
+        }
+      },
+      "raw_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.0760498384863867,
+          "addresses_differing_share": 0.06944081525999478,
+          "entities_differing_share": 0.10279587975614883,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.07606387888858118,
+          "addresses_differing_share": 0.06945442665795491,
+          "entities_differing_share": 0.1028174936921783,
+          "reading": "moves"
+        }
+      },
+      "no_forged_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.046294532291865115,
+          "addresses_differing_share": 0.043054809242342826,
+          "entities_differing_share": 0.080343716433942,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.046303353658536585,
+          "addresses_differing_share": 0.043063486731609,
+          "entities_differing_share": 0.08036097980232058,
+          "reading": "moves"
+        }
+      },
+      "no_forged_e8_vs_owner_caused_e8": {
+        "with": {
+          "pairs_differing_share": 0.009347595644213164,
+          "addresses_differing_share": 0.00820283370618941,
+          "entities_differing_share": 0.010783450704225352,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.009349397590361446,
+          "addresses_differing_share": 0.008204502305397342,
+          "entities_differing_share": 0.01078582434514638,
+          "reading": "moves"
+        }
+      }
+    },
+    "20": {
+      "raw_vs_no_forged": {
+        "with": {
+          "pairs_differing_share": 0.03362594851956554,
+          "addresses_differing_share": 0.0297129994372538,
+          "entities_differing_share": 0.028565337881048817,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.03358597116956457,
+          "addresses_differing_share": 0.029692947924867843,
+          "entities_differing_share": 0.02857142857142857,
+          "reading": "moves"
+        }
+      },
+      "raw_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.07834642778471253,
+          "addresses_differing_share": 0.07112225006961849,
+          "entities_differing_share": 0.12111225540679711,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.07825449211587826,
+          "addresses_differing_share": 0.07107474814938498,
+          "entities_differing_share": 0.1211372064276885,
+          "reading": "moves"
+        }
+      },
+      "no_forged_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.04843844754396604,
+          "addresses_differing_share": 0.04450936587042447,
+          "entities_differing_share": 0.09810526315789474,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.04837976983646275,
+          "addresses_differing_share": 0.04447879100120213,
+          "entities_differing_share": 0.09812592124657822,
+          "reading": "moves"
+        }
+      },
+      "no_forged_e8_vs_owner_caused_e8": {
+        "with": {
+          "pairs_differing_share": 0.006536450322977545,
+          "addresses_differing_share": 0.0061413673232908455,
+          "entities_differing_share": 0.012828875842574472,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.006528417818740399,
+          "addresses_differing_share": 0.0061371005094951366,
+          "entities_differing_share": 0.01283166594171379,
+          "reading": "moves"
+        }
+      }
+    },
+    "50": {
+      "raw_vs_no_forged": {
+        "with": {
+          "pairs_differing_share": 0.0259189173691152,
+          "addresses_differing_share": 0.02445929638912095,
+          "entities_differing_share": 0.027526881720430108,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.02592189023341171,
+          "addresses_differing_share": 0.0244627025019728,
+          "entities_differing_share": 0.027532802753280277,
+          "reading": "moves"
+        }
+      },
+      "raw_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.07340492017499006,
+          "addresses_differing_share": 0.06740692959823075,
+          "entities_differing_share": 0.12401656314699792,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.07341326211716574,
+          "addresses_differing_share": 0.06741624809916594,
+          "entities_differing_share": 0.12404224477117416,
+          "reading": "moves"
+        }
+      },
+      "no_forged_vs_owner_caused": {
+        "with": {
+          "pairs_differing_share": 0.05030860603237452,
+          "addresses_differing_share": 0.04545668882916018,
+          "entities_differing_share": 0.10295983086680761,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.050314465408805034,
+          "addresses_differing_share": 0.04546312016600641,
+          "entities_differing_share": 0.10298160287587228,
+          "reading": "moves"
+        }
+      },
+      "no_forged_e8_vs_owner_caused_e8": {
+        "with": {
+          "pairs_differing_share": 0.009528851244044468,
+          "addresses_differing_share": 0.008366211912344917,
+          "entities_differing_share": 0.014673674989049496,
+          "reading": "moves"
+        },
+        "without": {
+          "pairs_differing_share": 0.009529972351314784,
+          "addresses_differing_share": 0.008367405153560901,
+          "entities_differing_share": 0.014676889375684557,
+          "reading": "moves"
+        }
+      }
+    }
+  },
+  "labels_that_change_without_them": [],
+  "classes": {
+    "old": {
+      "owner_caused": 461385,
+      "incomplete": 0,
+      "forged": 4880,
+      "unresolved": 9354
+    },
+    "primary": {
+      "owner_caused": 465476,
+      "incomplete": 0,
+      "forged": 4880,
+      "unresolved": 5263
+    }
+  },
+  "transactions": {
+    "transactions": 25954,
+    "from_cache": 25954,
+    "fetched": 0,
+    "rejected_for_another_sender": {},
+    "missing": 0
+  },
+  "state_calls": {
+    "points": 17121,
+    "from_cache": 17121,
+    "fetched": 0,
+    "missing": 0
+  },
+  "receipts": {
+    "transactions": 242646,
+    "from_cache": 242646,
+    "fetched": 0,
+    "by_endpoint": {},
+    "missing": 0
+  },
+  "reading": "found in: no_forged at L=10; no_forged at L=20; no_forged at L=5; no_forged at L=50; no_forged_e8 at L=10; no_forged_e8 at L=20; no_forged_e8 at L=5; no_forged_e8 at L=50; owner_caused at L=10; owner_caused at L=20; owner_caused at L=5; owner_caused at L=50; owner_caused_e8 at L=10; owner_caused_e8 at L=20; owner_caused_e8 at L=5; owner_caused_e8 at L=50; raw at L=10; raw at L=20; raw at L=5; raw at L=50",
+  "seconds": 611.1,
+  "run_status": "of record",
+  "validation": {
+    "ok": true,
+    "checks": {
+      "e8_artefact_found": true,
+      "no_receipt_missing": true,
+      "no_body_missing": true,
+      "no_state_call_missing": true,
+      "old_classes_equal_e8": true,
+      "primary_classes_equal_e8": true
+    }
+  },
+  "manifest": {
+    "script_sha256": "914f186b8e779a54f42ae034d08bbc3d336d771e22fd3fb1c61bf945b6538890",
+    "account_cache_sha256": "8622296ea943a0967643c50be8474f52b7ee4be57f8d8223f2763c706d2aaaf6",
+    "started_utc": "2026-11-24T02:44:08Z",
+    "ended_utc": "2026-11-24T02:54:20Z"
+  }
+}

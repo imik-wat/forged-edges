@@ -1,0 +1,280 @@
+{
+ "chain": "arbitrum-one",
+ "part": "registry",
+ "window": [
+  0,
+  491701806
+ ],
+ "design": "docs/EXPERIMENT_ROUND5_CHECKS.md",
+ "slots": {
+  "block": 491701806,
+  "contracts": {
+   "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+    "eip1967_admin": null,
+    "zos_implementation": null,
+    "code_keccak": "0x9bb54fba14f3f66acb4acfdcb38af3737d65543274ad5e9bc794080b876ddf18",
+    "code_bytes": 760
+   },
+   "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": {
+    "eip1967_implementation": "0x8b194beae1d3e0788a1a35173978001acdfba668",
+    "eip1967_beacon": null,
+    "eip1967_admin": "0xd570ace65c43af47101fc6250fd6fc63d1c22a86",
+    "zos_implementation": null,
+    "code_keccak": "0x2d240bb4510ed1acfeaba905eb4bcc4524d63c8ae66e48fcccac55ea714db7a7",
+    "code_bytes": 2092
+   },
+   "0x912ce59144191c1204e64559fe8253a0e49e6548": {
+    "eip1967_implementation": "0xd47d14a315394ddf063174f2286ab4eb7c507fa0",
+    "eip1967_beacon": null,
+    "eip1967_admin": "0xdb216562328215e010f819b5abe947bad4ca961e",
+    "zos_implementation": null,
+    "code_keccak": "0x9bf9f69edb06af79f6871dcd5b3c205dd358be1783b5f05c1ca163ae09a78880",
+    "code_bytes": 2593
+   },
+   "0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": null,
+    "eip1967_admin": null,
+    "zos_implementation": "0x86e721b43d4ecfa71119dd38c0f938a75fdb57b3",
+    "code_keccak": "0xad30d819dbc47814b7e6cb837fd7cc57fcb591479a38596ee93de4fc52e8c435",
+    "code_bytes": 1852
+   },
+   "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": null,
+    "eip1967_admin": null,
+    "zos_implementation": null,
+    "code_keccak": "0xc98b96ae5d7eb1927fcc867d2d558f5e12503149075bebcc338316c7a5f0fe35",
+    "code_bytes": 4926
+   },
+   "0xf97f4df75117a78c1a5a0dbb814af92458539fb4": {
+    "eip1967_implementation": null,
+    "eip1967_beacon": "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+    "eip1967_admin": null,
+    "zos_implementation": null,
+    "code_keccak": "0x9bb54fba14f3f66acb4acfdcb38af3737d65543274ad5e9bc794080b876ddf18",
+    "code_bytes": 760
+   },
+   "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": {
+    "eip1967_implementation": "0x3263cd783823d04a6b9819517e0e6840d37ca3f4",
+    "eip1967_beacon": null,
+    "eip1967_admin": "0x553ec478a66be27ba25a6bc5db20aec2ed6a1b4a",
+    "zos_implementation": null,
+    "code_keccak": "0xfc1ea81db44e2de921b958dc92da921a18968ff3f3465bd475fb86dd1af03986",
+    "code_bytes": 2141
+   },
+   "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8": {
+    "eip1967_implementation": "0x1efb3f88bc88f03fd1804a5c53b7141bbef5ded8",
+    "eip1967_beacon": null,
+    "eip1967_admin": "0xd570ace65c43af47101fc6250fd6fc63d1c22a86",
+    "zos_implementation": null,
+    "code_keccak": "0x2d240bb4510ed1acfeaba905eb4bcc4524d63c8ae66e48fcccac55ea714db7a7",
+    "code_bytes": 2092
+   }
+  },
+  "implementations": {
+   "0x1efb3f88bc88f03fd1804a5c53b7141bbef5ded8": {
+    "code_keccak": "0x391447ee520d8187660b4014cb7236ad755e0a1274cb8312d94b497dcf360744",
+    "code_bytes": 12930
+   },
+   "0x3263cd783823d04a6b9819517e0e6840d37ca3f4": {
+    "code_keccak": "0x1d4c20a1a19a0e182c0d2bffbe433a96bd70a1dbb383b7a2d293976df4042279",
+    "code_bytes": 18744
+   },
+   "0x86e721b43d4ecfa71119dd38c0f938a75fdb57b3": {
+    "code_keccak": "0xda0578bf7fe0d04e320e166ab8f98061328fda8ae0a299882aeb38f1543c6a9d",
+    "code_bytes": 23464
+   },
+   "0x8b194beae1d3e0788a1a35173978001acdfba668": {
+    "code_keccak": "0x0d1c20f9ed551efe8f402bc9aa1a9b5058f925ec615284c5b4a7a4623c3b2dcd",
+    "code_bytes": 8588
+   },
+   "0xd47d14a315394ddf063174f2286ab4eb7c507fa0": {
+    "code_keccak": "0x4ed0051dbe33461d7a75e3a6454026e3af9d2b25ba2811aa0b3eeaa1b73491d1",
+    "code_bytes": 13797
+   }
+  }
+ },
+ "upgrades": {
+  "by_contract": {
+   "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   },
+   "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   },
+   "0x912ce59144191c1204e64559fe8253a0e49e6548": {
+    "Upgraded(address)": {
+     "count": 2,
+     "blocks": [
+      70398215,
+      447212499
+     ]
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 1,
+     "blocks": [
+      70398215
+     ]
+    }
+   },
+   "0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
+    "Upgraded(address)": {
+     "count": 1,
+     "blocks": [
+      159778092
+     ]
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 5,
+     "blocks": [
+      34266985,
+      34478121,
+      159777601,
+      159778092,
+      179115783
+     ]
+    }
+   },
+   "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   },
+   "0xf97f4df75117a78c1a5a0dbb814af92458539fb4": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   },
+   "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": {
+    "Upgraded(address)": {
+     "count": 2,
+     "blocks": [
+      228105,
+      300530396
+     ]
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 1,
+     "blocks": [
+      228105
+     ]
+    }
+   },
+   "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8": {
+    "Upgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "BeaconUpgraded(address)": {
+     "count": 0,
+     "blocks": []
+    },
+    "AdminChanged(address,address)": {
+     "count": 0,
+     "blocks": []
+    }
+   }
+  },
+  "rounds": 1
+ },
+ "run_status": "of record",
+ "manifest": {
+  "design_sha256": "82b5bc45c9c4b7b1aebe932f122b38f4b62a7df2c2d4dc4e675a14b711f7efb4",
+  "code_sha256": {
+   "round5_checks.py": "ab7d667794a9a0ecf9083f1f596426e19af3c2ddf0b520c36964f7bf7d955214",
+   "two_sided.py": "d76b3f86581fe1e9b2c04894eee4d123016c58760bd24c8da3e70eb622eebb72",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "review_checks.py": "060d7eeff7538b204a7d06d2544e92e33cf002b28a3cddf0eb71652d07034bf8",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879"
+  },
+  "frame_sha256": "089bbe1eafa86e671331128eade8841f4b21ffbf4fe9b650ec5374b8f56a9107",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_arbitrum-one_w0-491701806.json",
+    "sha256": "56c336541e009f0fa95b0bab9cf2c1d77af9cb9278324f4d84929e907dd0357d"
+   },
+   "defence_baselines": {
+    "file": "defence_baselines_arbitrum-one_w0-491701806.json",
+    "sha256": "e3860e662988a64ae72481402e420104dc3c751b15b0f6fee5d15f18c67d23f5"
+   },
+   "evidence_kinds": {
+    "file": "evidence_kinds_arbitrum-one_w0-491701806.json",
+    "sha256": "f7e8081cc8b9c216d422907852ae7b98cbb6e9d7e64de1e59bd23b375fa9bb14"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_arbitrum-one_w0-491701806.json",
+    "sha256": "0ad4bca63455b9b9bd1e86584ecaee80ebc0824a9e935a46f3b8dde7221e2811"
+   },
+   "self_authorization": {
+    "file": "self_authorization_arbitrum-one_w0-491701806.json",
+    "sha256": "2053168b3916fb79081793642bbb80e7c2f0c70fb697f84122b28ccec58bad18"
+   },
+   "special_accounts": {
+    "file": "special_accounts_arbitrum-one_w0-491701806.json",
+    "sha256": "2f9cb4988d2f496555905cf9215a97d3d5f9f7b4ee22f1ff6ab198297d43f0d4"
+   },
+   "undecided_pairs": {
+    "file": "undecided_pairs_arbitrum-one_w0-491701806.json",
+    "sha256": "313591bedf21f4c3103ec693e81a1c383ae363cd57d0f4042df20d2332cfbfb6"
+   }
+  },
+  "generated_utc": "2026-12-06T09:05:07Z"
+ },
+ "seconds": 150.0
+}

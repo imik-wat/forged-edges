@@ -1,0 +1,407 @@
+% Working note on the formal model of the paper.
+\documentclass[journal,10pt]{IEEEtran}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\newtheorem{remark}{Remark}
+\newcommand{\outd}{\mathrm{out}}
+\newcommand{\ind}{\mathrm{in}}
+\newcommand{\snd}{\sigma}
+\newcommand{\tgt}{\tau}
+\newcommand{\Reg}{\mathcal{R}}
+\begin{document}
+\title{What a transaction fixes, and a heuristic that reads only records with evidence of the
+owner's acts}
+\author{Working note, version 4}
+\maketitle
+
+\section{Transactions, acts and records}
+
+\begin{definition}[Transactions and logs]\label{def:tx}
+Accounts are addresses. A transaction $t$ has a type, a sender $\snd(t)$, a target $\tgt(t)$
+(none for a creation), an input $\iota(t)$, a block $b(t)$, and a receipt: a finite sequence of
+logs. A log $\ell$ has an index $i(\ell)$, an emitter $e(\ell)$, topics and data. An
+\emph{Approval record} $r$ is a log with the Approval signature as first topic, three topics and
+a 32-byte data field; its owner $o(r)$ and spender $s(r)$ are the second and third topics, its
+value $v(r)$ is the data, its token is $e(r)$, and $t(r)$ is the transaction that carries it. A
+\emph{Transfer log} of token $e$ from $f$ to $g$ with value $w$ is defined in the same way.
+A transaction is \emph{ordinary} if its type is legacy, 1, 2 or 4. L1-to-L2 transactions
+(OP Stack type \texttt{0x7E}; Arbitrum types \texttt{0x64}, \texttt{0x65}, \texttt{0x66},
+\texttt{0x68}, \texttt{0x69}, and the internal type \texttt{0x6A}) carry no L2 signature and
+their sender is set by the bridge or the rollup. Transactions of the Arbitrum Classic era, which
+nodes return with type \texttt{0x78}, are in the window of record and are not ordinary in this
+sense either.
+\end{definition}
+
+\begin{assumption}[Model]\label{ass:model}
+The model has only ordinary transactions. (M1), (M2), (M3) and (M5) are properties of the
+protocol, (M6) is cryptographic, and (M4) is an assumption about the data.
+\begin{itemize}
+\item[(M1)] An ordinary transaction carries an ECDSA signature over a digest of its type, nonce,
+target, value and input (and, for type 4, its authorisation list); $\snd(t)$ is the address to
+which that signature recovers.
+\item[(M2)] The emitter of a log is the address in whose context the instruction that wrote it
+ran: a contract, an account running code delegated to it under EIP-7702, or an address whose
+creation is under way (init code).
+\item[(M3)] Code runs in the context of $a$ only if $a$ holds contract code, holds a delegation
+designator, is being created, or is a precompile. A designator is written at $a$ only through an
+authorisation that recovers to $a$.
+\item[(M4)] No account classed as an active EOA at lookup time held contract code other than a
+designator, or was being created, at any block up to the end of the window, and none is a
+precompile whose call writes a log. (The lookup of record classes the precompiles
+\texttt{0x\dots01} and \texttt{0x\dots02} as active EOAs on Arbitrum One, and the zero address
+on Optimism; a call to them writes no log and calls no code. Whether they reach an output is
+measured separately.)
+\item[(M5)] The execution of $t$ begins with a call from $\snd(t)$ to $\tgt(t)$, or a creation,
+and every log of $t$ is written by code reached from that call.
+\item[(M6)] Call a digest \emph{bound to} $a$ if it is computed by Keccak-256 from a string
+that contains $a$, directly or through nested Keccak-256 hashes, as an EIP-712 digest contains
+its struct hash. Except with negligible probability, an ECDSA signature that recovers to $a$ for a
+digest bound to $a$ was produced with the key of $a$ for that digest, or is the other-$s$ form of
+one that was; in particular, for an address of which nobody holds the key, none is produced
+except with negligible probability. This assumes unforgeability of ECDSA on secp256k1, collision
+resistance of Keccak-256, and that no address $a$ is recovered from a digest bound to $a$ without
+its key (an assumption of random-oracle type, not implied by preimage resistance). Whether a
+digest is bound to $a$ is a property of how the verifier computes it. A signature can be
+submitted again by anyone. Transaction and EIP-7702 authorisation digests need not be bound to the
+signer (a transaction is when its target or input contains its sender), so signers without a
+known key exist for them (a random signature recovers to some address).
+\end{itemize}
+\end{assumption}
+
+\begin{definition}[Acts and control]\label{def:acts}
+An \emph{act of} an account $a$ is one of: an ordinary transaction $t$ with $\snd(t)=a$; code that
+runs in the context of $a$ (contract code, a designator's code or init code), including a
+signature validation by such code (ERC-1271); a signature that recovers to $a$ for a digest bound
+to $a$. The \emph{controllers} of $a$ are whoever can make an act of $a$ happen: the holder of its
+key, the builder of a keyless signature for the transactions it fixes, anyone allowed by code that
+runs in its context, and anyone holding a signed transaction of $a$ that can still be included or
+a signature of $a$ that a contract will still accept. A \emph{stranger} to $a$ is anyone who is not
+a controller of $a$. An account
+$s$ is \emph{named by} $a$ if an act of $a$ set an allowance of $a$ for $s$ on a registry token
+(any value, zero included), or $a$ signed a permit that names $s$ for some token (any value or
+\texttt{allowed} flag).
+\end{definition}
+
+\begin{lemma}[What a transaction fixes]\label{lem:fixes}
+Let $t$ be an ordinary transaction and $o$ an account.
+\begin{itemize}
+\item[(a)] The signature of $t$ fixes its nonce, target, value and input (and authorisation
+list). The topics and data of every log of $t$ are computed by the code that runs in the context
+of its emitter.
+\item[(b)] A log of $t$ whose emitter is not $o$ may name $o$ in any topic, whatever $\snd(t)$
+is.
+\item[(c)] If $\tgt(t)=o$ and $t$ has at least one log, then code ran in the context of $o$
+during $t$. Under (M4), if $o$ is classed as an active EOA and $b(t)$ is not after the end of
+the window, that code was the code of a designator that $o$ held during $t$.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+(a) (M1) for the first sentence. Every log is written by code reached from the first call (M5),
+and its contents are the operands of the instruction that wrote it, in the context of its emitter
+(M2). (b) Nothing in the model restricts the topics a contract writes. (c) By (M5) every log is
+written by code reached from the first call, which is the call to $o$. If no code ran in the
+context of $o$, that call reached nothing. Under (M4), at a block of the window $o$ held no
+contract code and was not being created, and a call to $o$ writes no log and calls no code if
+$o$ is a precompile;
+so by (M3) the code that wrote or reached the logs was a designator's.
+\end{proof}
+
+\begin{lemma}[What a permit fixes]\label{lem:permit}
+Let a permit encoding (EIP-2612: owner, spender, value, deadline, $v,r,s$; or DAI-style: holder,
+spender, nonce, expiry, allowed, $v,r,s$) name $o$ and $s$, and let its signature recover to $o$
+for the EIP-712 digest built with a domain separator $d$ and a nonce $n$. Then, except with
+negligible probability, the key of $o$ signed the EIP-712 digest of a Permit message that names
+$o$ and $s$, for $d$ and $n$. Nothing more follows if $d$ and $n$ were returned by a token outside
+the registry, since such a token may return the values of another token.
+\end{lemma}
+\begin{proof}The struct hash of the Permit message is a Keccak-256 hash of a string that
+contains $o$ and $s$, and the EIP-712 digest is a Keccak-256 hash of a string that contains the
+struct hash, so the digest is bound to $o$ and (M6) applies. By collision resistance, no other
+message gives the same digest.\end{proof}
+
+\section{Evidence and the restricted heuristic}
+
+Let $\Reg$ be the registry tokens, $V^{+}$ the accounts classed as active EOAs at lookup time,
+and $X$ the labelled exchanges. $V^{+}$ and $X$ are fixed parameters below.
+
+\begin{definition}[Evidence]\label{def:evidence}
+For an Approval record $r$ with $o=o(r)$, $s=s(r)$, $e=e(r)$, $t=t(r)$, $b=b(t)$:
+\begin{itemize}
+\item $E_{\mathrm{pos}}(r)$: $e\in\Reg$ and $v(r)>0$;
+\item $E_{\mathrm{sent}}(r)$: $\snd(t)=o$;
+\item $E_{\mathrm{spent}}(r)$: $e\in\Reg$, $v(r)=0$, $\snd(t)\ne o$, and the receipt of $t$ has
+a Transfer log of $e$ from $o$ with positive value at index $i(r)-1$ or $i(r)+1$;
+\item $E_{\mathrm{sig}}(r)$: $\iota(t)$ contains, at some byte offset, a permit encoding that
+names $o$ and $s$ whose signature recovers to $o$, for the domain separator that $e$ returns at
+block $b-1$ and, for EIP-2612, a nonce among $n,\dots,n+3$ with $n$ the value of
+$\texttt{nonces}(o)$ that $e$ returns at $b-1$;
+\item $E_{\mathrm{code}}(r)$: $\tgt(t)=o$ and $\snd(t)\ne o$.
+\end{itemize}
+$E$ is the disjunction of the five; $E^{-}$ is the disjunction without $E_{\mathrm{spent}}$.
+\end{definition}
+
+The model is static: a record comes with its transaction, its receipt and the state reads that
+its evidence needs, and adding records changes none of them. An adversary who changes the state
+that a later record reads, or changes $V^{+}$ (for example by submitting an authorisation of
+chain id 0 that an inactive account signed for another chain, which raises its nonce), is outside
+it.
+
+\begin{definition}[Candidate and restricted pairs]\label{def:pairs}
+For a finite set $D$ of Approval records let
+\[P(D)=\{(o(r),s(r)):r\in D,\ o(r)\ne s(r),\ o(r),s(r)\in V^{+},\ s(r)\notin X\},\]
+and for a predicate $F$ on records let
+$P_F(D)=\{(o(r),s(r))\in P(D):r\in D,\ F(r)\}$. The heuristic is $H(P(D))$ as in Definition~1
+of the counts note, with limit $L$; the \emph{restricted heuristic} is $H(P_E(D))$.
+\end{definition}
+
+\begin{theorem}[Invariance]\label{thm:invariance}
+Fix $V^{+}$ and $X$. Let $D$ and $D'$ be finite sets of Approval records such that no record of
+$D'$ satisfies $F$, for a predicate $F$ on records (in particular $F\in\{E,E^{-}\}$). Then
+$P_F(D\cup D')=P_F(D)$, so $K(P_F(D\cup D'))=K(P_F(D))$ and $H(P_F(D\cup D'))=H(P_F(D))$.
+\end{theorem}
+\begin{proof}
+$P_F(D)$ is the set of pairs of the records of $D$ that satisfy $F$ and the account conditions.
+Whether a record satisfies $F$ depends on the record, its transaction, its receipt and its state
+reads only (static model), and the account conditions depend on $V^{+}$ and $X$ only. The records
+of $D'$ add no pair, and adding them changes neither the records of $D$ nor what they satisfy.
+$K$ and $H$ are functions of the pair set.
+\end{proof}
+
+The raw heuristic has no such property: one record can add a pair to $P(D)$, and the counts note
+gives the least number of records that removes a chosen kept pair or joins chosen entities.
+
+\begin{proposition}[Where added pairs act]\label{prop:local}
+Let $P\subseteq P'$. Then $K(P')\setminus K(P)\subseteq P'\setminus P$. Every pair
+$(u,v)\in K(P)\setminus K(P')$ has $\outd_{P'}(u)>L$ or $\ind_{P'}(v)>L$, and then $P'\setminus P$
+holds a pair with owner $u$ or a pair with spender $v$, respectively.
+\end{proposition}
+\begin{proof}
+A pair of $P$ that is in $K(P')$ is in $K(P)$ by the Monotonicity lemma of the counts note, which
+gives the first claim. If $(u,v)\in K(P)$ then $\outd_P(u)\le L$ and $\ind_P(v)\le L$; if
+moreover $(u,v)\notin K(P')$, one of the two degrees exceeds $L$ in $P'$, so it grew, and a degree
+grows only by a pair of $P'\setminus P$ at that account in that role.
+\end{proof}
+
+\section{What a stranger can add}
+
+\begin{assumption}[Registry tokens and code in the owner's context]\label{ass:tokens}
+Over the whole history of each registry token, upgrades included:
+\begin{itemize}
+\item[(A0)] Every allowance is zero when the token is created.
+\item[(A1)] The allowance of $o$ for $s$ becomes positive only in a call made in the context of
+$o$, on the verification of a permit signature that recovers to $o$ and names $s$, or on a
+validation, by code in the context of $o$ (ERC-1271), of a permit that names $o$ and $s$.
+\item[(A2)] The token writes an Approval record with owner $o$, spender $s$ and a positive value
+only when the allowance of $o$ for $s$ is positive after it.
+\end{itemize}
+\begin{itemize}
+\item[(B)] What code that runs in the context of $o$ does is an act of $o$, attributed to the
+controllers of $o$.
+\end{itemize}
+\end{assumption}
+
+(B) is a convention, not a fact. A designator fixes the address of the delegate; the code at that
+address decides who may act in the context of $o$. If code that anyone may call can set
+allowances of $o$ or validate permits for $o$, anyone is a controller of $o$, and being named by
+$o$ means nothing. This holds whether the designator was written by a key or by a keyless
+authorisation.
+
+\begin{theorem}[What a stranger can add]\label{thm:stranger}
+Assume the model, (A0), (A1), (A2) and (B). Let $o\in V^{+}$, and let $t$ be an ordinary transaction
+with $\snd(t)\ne o$ during which no code runs in the context of $o$. Let $r$ be an Approval record
+of $t$ with $o(r)=o$. Then:
+\begin{itemize}
+\item[(i)] $E_{\mathrm{sent}}(r)$ and $E_{\mathrm{code}}(r)$ are false;
+\item[(ii)] if $E_{\mathrm{pos}}(r)$, then $s(r)$ is named by $o$;
+\item[(iii)] if $E_{\mathrm{sig}}(r)$, then $s(r)$ is named by $o$;
+\item[(iv)] if $E_{\mathrm{spent}}(r)$, then the receipt of $t$ has a Transfer log of $e(r)$ from
+$o$ with positive value next to $r$, and nothing is implied about $s(r)$.
+\end{itemize}
+\end{theorem}
+\begin{proof}
+(i) $E_{\mathrm{sent}}$ is false since $\snd(t)\ne o$. If $\tgt(t)=o$, then $t$ has the log $r$,
+so by Lemma~\ref{lem:fixes}(c) code ran in the context of $o$ during $t$, which the hypothesis
+excludes; so $E_{\mathrm{code}}$ is false. (ii) By (A2) the allowance of $o$ for $s(r)$ is
+positive after $r$, and by (A0) it was zero when the token was created, so it became positive at
+some point up to $r$. By (A1) that happened in a call
+made in the context of $o$, which by (M3) and (M5) is an ordinary transaction sent by $o$ or code
+running in the context of $o$, or on a permit that recovers to $o$ and names $s(r)$, or on its
+validation by code in the context of $o$. Each is an act of $o$ that set an allowance for $s(r)$,
+or a permit of $o$ that names $s(r)$ (Lemma~\ref{lem:permit}). (iii) Lemma~\ref{lem:permit}.
+(iv) The definition of $E_{\mathrm{spent}}$.
+\end{proof}
+
+The hypothesis ``no code runs in the context of $o$ during $t$'' cannot be read from a receipt:
+code delegated by $o$ may be reached through another contract, for example an ERC-4337 entry
+point, without $\tgt(t)=o$. Theorem~\ref{thm:stranger} is a statement about the model, not a
+filter that can be applied to the data.
+
+\begin{corollary}[No pair with a spender the owner never named, under $E^{-}$]\label{cor:named}
+Under the hypotheses of Theorem~\ref{thm:stranger}, let $D$ be any record set and $D_A$ a set of
+records of transactions of the kind in that theorem for the account $o$. Every pair of
+$P_{E^{-}}(D\cup D_A)\setminus P_{E^{-}}(D)$ whose owner is $o$ has a spender named by $o$. By
+Proposition~\ref{prop:local}, applied to all new pairs, the pairs that enter $K$ are new pairs,
+and a pair of $K(P_{E^{-}}(D))$ leaves only if its owner owns a new pair and now exceeds $L$, or
+its spender is the spender of a new pair and now exceeds $L$.
+\end{corollary}
+\begin{proof}
+A new pair with owner $o$ comes from a record of $D_A$ with owner $o$ that satisfies $E^{-}$; by
+Theorem~\ref{thm:stranger}(i) it satisfies $E_{\mathrm{pos}}$ or $E_{\mathrm{sig}}$, and (ii) or
+(iii) applies. The rest is Proposition~\ref{prop:local} with $P=P_{E^{-}}(D)$ and
+$P'=P_{E^{-}}(D\cup D_A)$.
+\end{proof}
+
+The corollary does not say that the output is unchanged. A stranger who replays a permit that $o$
+signed can add the pair it names, and that pair can push $o$ over the limit. It says that no pair
+with owner $o$ enters with a spender that $o$ never named. It also says nothing about pairs whose
+owner the stranger controls, which the next proposition addresses.
+
+\begin{proposition}[A stranger acting as an owner]\label{prop:owner}
+Let $Q$ be accounts outside $V$ (the accounts of Definition~1 of the counts note), each controlled
+by the injector and classed as an active EOA. An injection is a finite set $R$ of pairs over the
+accounts of $V$ and $Q$, as in the
+counts note, and it is in \emph{channel O} if every pair of $R\setminus P$ has its owner in $Q$. Each
+such pair can rest on a record with $E_{\mathrm{sent}}$ (the owner's own approval) or
+$E_{\mathrm{pos}}$, so the restricted heuristic admits it. For $(o,s)\in K(P)$:
+\begin{itemize}
+\item[(a)] the least number of new pairs in channel O with $(o,s)\notin K(P\cup R)$ is
+$L+1-\ind_P(s)$, attained by $\{(q_1,s),\dots,(q_k,s)\}$ with distinct $q_j\in Q$, and the kept
+pairs that leave are exactly those with spender $s$;
+\item[(b)] for $L\ge 2$ and $C_1,C_2$ as in the joining section of the counts note, two new pairs
+$\{(q,u),(q,v)\}$ with $q\in Q$, $u\in C_1$, $v\in C_2$ join them when $u$ and $v$ have room in,
+and no pair of $K(P)$ leaves; no injection in channel O with one new pair joins them.
+\end{itemize}
+\end{proposition}
+\begin{proof}
+(a) By the counts note's Lemma ``A kept pair depends on two numbers'', $(o,s)$ leaves iff
+$\outd(o)$ or $\ind(s)$ exceeds $L$. A new pair in channel O has its owner in $Q$, so
+$\outd(o)$ does not change for $o$ in the accounts of $P$, and each new pair raises $\ind(s)$ by
+at most one. So at least $L+1-\ind_P(s)$ new pairs are needed, and the named injection, whose
+owners are distinct and new, raises $\ind(s)$ by exactly that much. Only $\ind(s)$ changes among
+the degrees of accounts of $P$, and the new pairs are not kept since $s$ is over the limit; by
+the same lemma the kept pairs that leave are those with spender $s$. Since $(o,s)\in K(P)$,
+$\ind_P(s)\le L$, so the number is at least $1$. (b) The injection of count 2 with room in of the
+counts note's join theorem for $L\ge 2$, channel T: $q$ gets out-degree $2\le L$, $u$ and $v$ get
+one new pair in each and stay within $L$, so every pair of $K(P)$ stays kept and the two new pairs
+are kept and join $C_1$ and $C_2$. With one new pair $(q,x)$, the owner $q$ is outside $V$, so it
+is in neither $C_1$ nor $C_2$ and is an end of no other pair; no path between two accounts of $V$
+passes through it, and by the Monotonicity lemma no other new path appears.
+\end{proof}
+
+Proposition~\ref{prop:owner} restates, for the accounts a stranger controls, the spender-side
+cases of the counts note. Under $E^{-}$, and for transactions during which no code runs in the
+owner's context, the restricted heuristic admits no pair of channel S whose spender the owner
+never named (Corollary~\ref{cor:named}). With $E$, the evidence $E_{\mathrm{spent}}$ does not
+close channel S (Proposition~\ref{prop:spent}): a stranger can add a pair with owner $o$ and a
+spender $o$ never named when it can make a registry token of $o$ move out of $o$ next to its record
+in the same transaction. Channel O stays open under both: there each record
+is an act of an account the stranger controls, and costs what that account's acts cost.
+
+\begin{proposition}[$E_{\mathrm{spent}}$ can be met by a stranger]\label{prop:spent}
+There are executions that satisfy the model, (A0), (A1), (A2) and (B) in which an ordinary transaction
+not sent by $o$, during which no code runs in the context of $o$, carries a record $r$ with
+$o(r)=o$, $E_{\mathrm{spent}}(r)$, and a spender $s(r)\in V^{+}$ that $o$ never named.
+\end{proposition}
+\begin{proof}
+Let a registry token $T$ write, for $\texttt{transferFrom}(f,g,w)$ called by $c$, first
+$\mathrm{Approval}(f,c,a-w)$ with $a$ the allowance of $f$ for $c$, then
+$\mathrm{Transfer}(f,g,w)$, and accept $w=0$ with $a=0$. Let $o$ have set, by its own
+transaction, an allowance of 5 for a contract $C$ whose public function makes $C$ call
+$T.\texttt{transferFrom}(o,C,1)$. Let $z$ be an active EOA that holds a designator and that $o$
+never named. $z$ sends a transaction to itself whose delegated code calls $C$'s function and then
+$T.\texttt{transferFrom}(o,z,0)$. The logs of $t$ are $\mathrm{Approval}(o,C,4)$,
+$\mathrm{Transfer}(o,C,1)$, $\mathrm{Approval}(o,z,0)$, $\mathrm{Transfer}(o,z,0)$, at indices
+$k,\dots,k+3$. The third is $r$: its token is in the registry, its value is $0$,
+$\snd(t)=z\ne o$, and index $k+1$ holds a Transfer of $T$ from $o$ with positive value. No code
+runs in the context of $o$. (A1) holds: the only positive allowance is that of $o$ for $C$, which
+$o$ set. (A2) holds: the only positive Approval of $t$ is $\mathrm{Approval}(o,C,4)$, and the
+allowance of $o$ for $C$ is 4 after it.
+\end{proof}
+
+This construction uses a designator at $s(r)$, so that one transaction of $s(r)$ makes two
+calls. It is one construction among others: with a token that takes its caller from a trusted
+forwarder (ERC-2771), a contract that makes the two calls in turn gives the same logs with a
+spender that runs no code. Whether a given record with $E_{\mathrm{spent}}$ is a stranger's
+therefore depends on the token and on the transaction, not on the logs alone.
+
+\begin{remark}[$E_{\mathrm{sent}}$ means an act, not consent]\label{rem:sent}
+A record of a transaction that $o$ sent satisfies $E_{\mathrm{sent}}$ whatever its emitter wrote
+(Lemma~\ref{lem:fixes}(b)). A contract that $o$ is induced to call can therefore add a pair
+$(o,z)$ for any $z$. The restricted heuristic reads records of the owner's acts, or records that
+rest on an allowance or a signature of the owner; it does not read the owner's intent.
+\end{remark}
+
+\begin{remark}[The implementation]\label{rem:impl}
+The model gives every record a receipt; the runs of record have no incomplete pair, and their
+validation refuses one. The runs read records only of the pairs without a record satisfying
+$E_{\mathrm{pos}}$. They evaluate $E_{\mathrm{sent}}$ and $E_{\mathrm{spent}}$ on those records,
+$E_{\mathrm{code}}$ on the records of the pairs that these leave unresolved or forged, and
+$E_{\mathrm{sig}}$ on the records of the unresolved pairs only. A pair is forged when it has no
+record with $E_{\mathrm{pos}}$, $E_{\mathrm{sent}}$ or $E_{\mathrm{spent}}$ and every record is a
+stranger's zero transfer (registry token, value zero, not sent by $o$, and the transaction has a
+zero-value Transfer of the token from $o$ and no positive one); otherwise it is unresolved. The
+implemented pair set is $P_E(D)$ minus the forged pairs that have a record with $E_{\mathrm{sig}}$
+and no record with $E_{\mathrm{code}}$. If such a pair exists, Theorem~\ref{thm:invariance} fails
+for the implementation: a record without evidence of kind emitter\_controlled or unexplained (a
+record of the stranger's own token suffices) added to it makes the pair unresolved,
+$E_{\mathrm{sig}}$ is then asked, and the pair enters. An added record that is itself a stranger's
+zero transfer leaves the pair forged. The corpus stores no fourth topic, so the condition of three
+topics in Definition~\ref{def:tx} is enforced only where a receipt is read, which is not done for
+the records of pairs with $E_{\mathrm{pos}}$.
+\end{remark}
+
+\begin{remark}[Limits of the evidence]\label{rem:limits}
+$E_{\mathrm{sig}}$ is sufficient evidence, not necessary evidence. It recognises only the two
+permit encodings with $v$ in $\{0,1,27,28\}$, so a permit whose signature is passed as one
+\texttt{bytes} argument (as in an overload of USDC's \texttt{permit}, or in Permit2) is not seen.
+It is not tied to the record: any permit in the input that names $o$ and $s$ and verifies for the
+record's token (its domain separator and nonce at $b-1$) counts, executed or not, which
+Lemma~\ref{lem:permit} allows since the signature names $s$ either way.
+$E_{\mathrm{code}}$ sees only transactions sent to the owner, not code delegated by the owner and
+reached through another contract.
+\end{remark}
+
+\section{What the runs of record allow}
+
+The runs of record read the records only of pairs without a record with $E_{\mathrm{pos}}$
+(Remark~\ref{rem:impl}). Among them, the attribution of record counts 7 records with
+$E_{\mathrm{spent}}$ on Arbitrum One and none on Optimism, so at most 7 pairs of the restricted
+heuristic of record rest on $E_{\mathrm{spent}}$ without $E_{\mathrm{pos}}$; a pair with a record
+with $E_{\mathrm{pos}}$ is in the restricted set whatever its other records are. Check~2 found that
+6 of the 7 are records of native USDC that name the precompile \texttt{0x\dots01} as spender.
+USDC writes no Approval in \texttt{transferFrom}, so these records come from an approval or a
+permit of the owner, and the precompile cannot hold a designator; the seventh, on USDT, is not
+decided. For records added later, Corollary~\ref{cor:named} holds with $E^{-}$ and fails with $E$.
+Pairs that rest on $E_{\mathrm{sent}}$ may have a spender the owner never named
+(Remark~\ref{rem:sent}).
+
+\texttt{scripts/evidence\_kinds.py}, committed
+before its first run, settles this from the runs' own classification. On Arbitrum One (artefact of
+commit \texttt{a7286fe}) it asked every one of the 6,863 records of the forged pairs, every body
+was in the cache, and none holds a permit candidate; so the case of Remark~\ref{rem:impl} does not
+occur and the implemented set equals $P_E(D)$ there. The 8 records of that shape without a cached
+body belong to no forged pair. The same artefact counts 6 pairs that rest only on
+$E_{\mathrm{spent}}$, one of them in the restricted output, and none of the 7 records sent by its
+spender. On Optimism (same commit as this sentence) it asked all 57,462 records of the forged
+pairs, every body cached, and found no permit candidate either, and no record with
+$E_{\mathrm{spent}}$ exists; so the implemented set equals $P_E(D)$ on both chains.
+
+(M4) fails on the data of record for the precompiles of Arbitrum One that the lookup classes as
+active EOAs. \texttt{scripts/special\_accounts.py} (artefact of commit \texttt{ebfe0c2}) finds
+that \texttt{0x\dots01} is cut by the limit in every arm, but that the two pairs with spender
+\texttt{0x\dots02} form one entity of three addresses in every output of record, at every limit.
+Without the pairs that touch the two precompiles, no comparison of record changes its label, and
+no share moves by more than 0.01 percentage points. No theorem depends on this, since the theorems
+concern the pair sets, whatever accounts $V^{+}$ holds. On Optimism the zero address is the
+spender of 865 candidate pairs and is cut by the limit in every arm at every limit, so no
+output of record contains it. Whether L1-to-L2 transactions are among those behind
+the records with $E_{\mathrm{sent}}$ is not known: their receipts carry the type, but the cache
+does not keep it.
+
+\end{document}

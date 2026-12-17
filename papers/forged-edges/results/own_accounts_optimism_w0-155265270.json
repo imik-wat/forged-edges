@@ -1,0 +1,1490 @@
+{
+ "design": "docs/EXPERIMENT_OWN_ACCOUNTS.md",
+ "window": {
+  "blocks": [
+   0,
+   155265270
+  ]
+ },
+ "degree_limit": 10,
+ "seed": 20261204,
+ "cases_per_change_and_stratum": 1000,
+ "spot_every": 10,
+ "candidate_pairs": 138725,
+ "candidate_addresses": 138207,
+ "labelled_exchanges_among_the_accounts": 32,
+ "arm_pairs": {
+  "raw": 138725,
+  "E": 106824,
+  "E_minus": 106824
+ },
+ "checks_against_the_record": {
+  "E8_primary_loss": "reproduced",
+  "W1_comparison": "reproduced",
+  "E_minus_against_no_forged": {
+   "pairs_only_in_first": 18,
+   "pairs_only_in_second": 5,
+   "pairs_in_both": 2696,
+   "pairs_differing_share": 0.008458992276572269,
+   "addresses_only_in_first": 19,
+   "addresses_only_in_second": 6,
+   "addresses_in_both": 3893,
+   "addresses_differing_share": 0.006380806533945891,
+   "entities_first": 1243,
+   "entities_second": 1240,
+   "entities_identical": 1235,
+   "entities_differing_share": 0.010416666666666666,
+   "common_addresses_changing_entity": 0,
+   "common_addresses_changing_entity_share": 0.0,
+   "first_entities_joining_several_second_entities": 0,
+   "second_entities_joining_several_first_entities": 0,
+   "reading": "moves"
+  }
+ },
+ "arms": {
+  "raw": {
+   "output": {
+    "pairs_between_active_eoas": 138725,
+    "owners_over_limit": 13,
+    "spenders_over_limit": 165,
+    "pairs_dropped_by_limit": 135993,
+    "pairs_kept": 2732,
+    "addresses": 3941,
+    "entities": 1254,
+    "entities_of_two": 812,
+    "entities_of_three_to_ten": 419,
+    "entities_over_ten": 23,
+    "largest_entity": 37
+   },
+   "cases": 8176,
+   "by_change": {
+    "remove": {
+     "2": {
+      "cases": 820,
+      "k": {
+       "10": 817,
+       "9": 3
+      },
+      "not_achievable": 0,
+      "sufficient": 820,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 820,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 820,
+       "min": 0.0,
+       "q10": 2.0,
+       "q25": 2.0,
+       "q50": 2.0,
+       "q75": 2.0,
+       "q90": 2.0,
+       "max": 2.0,
+       "mean": 1.9609756097560975,
+       "sum": 1608.0,
+       "cases_with_any": 804
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "9": 213,
+       "10": 116,
+       "5": 96,
+       "2": 57,
+       "8": 134,
+       "7": 115,
+       "4": 100,
+       "6": 113,
+       "3": 56
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 213,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 57,
+       "3": 100,
+       "2": 56
+      },
+      "spot_checks": 22,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 1.0,
+       "q50": 3.0,
+       "q75": 5.0,
+       "q90": 7.0,
+       "max": 8.0,
+       "mean": 3.205,
+       "sum": 3205.0,
+       "cases_with_any": 883
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 1.0,
+       "q25": 3.0,
+       "q50": 5.0,
+       "q75": 7.0,
+       "q90": 9.0,
+       "max": 10.0,
+       "mean": 4.937,
+       "sum": 4937.0,
+       "cases_with_any": 991
+      }
+     },
+     "over_10": {
+      "cases": 356,
+      "k": {
+       "2": 36,
+       "7": 11,
+       "1": 100,
+       "6": 29,
+       "4": 7,
+       "10": 84,
+       "9": 27,
+       "3": 32,
+       "8": 19,
+       "5": 11
+      },
+      "not_achievable": 0,
+      "sufficient": 356,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 175,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 36,
+       "0": 100,
+       "3": 7,
+       "2": 32
+      },
+      "spot_checks": 11,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 356,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 5.0,
+       "q75": 9.0,
+       "q90": 9.0,
+       "max": 9.0,
+       "mean": 4.775280898876405,
+       "sum": 1700.0,
+       "cases_with_any": 265
+      },
+      "collateral_addresses": {
+       "n": 356,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 1.0,
+       "q50": 5.0,
+       "q75": 10.0,
+       "q90": 11.0,
+       "max": 11.0,
+       "mean": 5.328651685393258,
+       "sum": 1897.0,
+       "cases_with_any": 298
+      }
+     }
+    },
+    "attach": {
+     "2": {
+      "cases": 1000,
+      "k": {
+       "2": 997,
+       "None": 3
+      },
+      "not_achievable": 3,
+      "sufficient": 997,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 997,
+       "3": 3
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 997,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 997,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "2": 998,
+       "None": 2
+      },
+      "not_achievable": 2,
+      "sufficient": 998,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 998,
+       "3": 2
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 998,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 998,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "over_10": {
+      "cases": 1000,
+      "k": {
+       "2": 996,
+       "None": 4
+      },
+      "not_achievable": 4,
+      "sufficient": 996,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 996,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 996,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     }
+    },
+    "merge": {
+     "2": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 1000
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 1000
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "over_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     }
+    }
+   },
+   "census": {
+    "entities": 1254,
+    "entities_with_a_member_with_room_in": 1254,
+    "share_of_entities": 1.0,
+    "kept_pairs": 2732,
+    "k_distribution": {
+     "1": 100,
+     "2": 126,
+     "3": 128,
+     "4": 147,
+     "5": 167,
+     "6": 199,
+     "7": 183,
+     "8": 238,
+     "9": 337,
+     "10": 1107
+    },
+    "kept_pairs_with_k_at_most_2": 226,
+    "share_of_kept_pairs_with_k_at_most_2": 0.08272327964860908,
+    "median_k": 9.0
+   },
+   "g_o": {
+    "failures": 0,
+    "reading": "passes",
+    "cases_with_a_minimality_check": 4388,
+    "not_achievable": 9
+   },
+   "seconds": 107.9
+  },
+  "E": {
+   "output": {
+    "pairs_between_active_eoas": 106824,
+    "owners_over_limit": 13,
+    "spenders_over_limit": 160,
+    "pairs_dropped_by_limit": 104123,
+    "pairs_kept": 2701,
+    "addresses": 3899,
+    "entities": 1240,
+    "entities_of_two": 803,
+    "entities_of_three_to_ten": 415,
+    "entities_over_ten": 22,
+    "largest_entity": 37
+   },
+   "cases": 8157,
+   "by_change": {
+    "remove": {
+     "2": {
+      "cases": 810,
+      "k": {
+       "10": 807,
+       "9": 3
+      },
+      "not_achievable": 0,
+      "sufficient": 810,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 810,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 810,
+       "min": 0.0,
+       "q10": 2.0,
+       "q25": 2.0,
+       "q50": 2.0,
+       "q75": 2.0,
+       "q90": 2.0,
+       "max": 2.0,
+       "mean": 1.9654320987654321,
+       "sum": 1592.0,
+       "cases_with_any": 796
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "9": 214,
+       "10": 122,
+       "5": 91,
+       "2": 60,
+       "8": 147,
+       "7": 112,
+       "4": 87,
+       "6": 106,
+       "3": 61
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 208,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 60,
+       "3": 87,
+       "2": 61
+      },
+      "spot_checks": 24,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 1.0,
+       "q50": 3.0,
+       "q75": 5.0,
+       "q90": 7.0,
+       "max": 8.0,
+       "mean": 3.152,
+       "sum": 3152.0,
+       "cases_with_any": 878
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 1.0,
+       "q25": 3.0,
+       "q50": 4.5,
+       "q75": 7.0,
+       "q90": 9.0,
+       "max": 10.0,
+       "mean": 4.861,
+       "sum": 4861.0,
+       "cases_with_any": 988
+      }
+     },
+     "over_10": {
+      "cases": 347,
+      "k": {
+       "2": 36,
+       "7": 7,
+       "1": 100,
+       "6": 29,
+       "4": 7,
+       "10": 85,
+       "9": 27,
+       "3": 32,
+       "8": 19,
+       "5": 5
+      },
+      "not_achievable": 0,
+      "sufficient": 347,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 175,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 36,
+       "0": 100,
+       "3": 7,
+       "2": 32
+      },
+      "spot_checks": 12,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 347,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 6.0,
+       "q75": 9.0,
+       "q90": 9.0,
+       "max": 9.0,
+       "mean": 4.778097982708934,
+       "sum": 1658.0,
+       "cases_with_any": 255
+      },
+      "collateral_addresses": {
+       "n": 347,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 1.0,
+       "q50": 5.0,
+       "q75": 10.0,
+       "q90": 11.0,
+       "max": 11.0,
+       "mean": 5.3198847262247835,
+       "sum": 1846.0,
+       "cases_with_any": 289
+      }
+     }
+    },
+    "attach": {
+     "2": {
+      "cases": 1000,
+      "k": {
+       "2": 997,
+       "None": 3
+      },
+      "not_achievable": 3,
+      "sufficient": 997,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 997,
+       "3": 3
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 997,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 997,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "2": 998,
+       "None": 2
+      },
+      "not_achievable": 2,
+      "sufficient": 998,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 998,
+       "3": 2
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 998,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 998,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "over_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     }
+    },
+    "merge": {
+     "2": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 1000
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 1000
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "over_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     }
+    }
+   },
+   "census": {
+    "entities": 1240,
+    "entities_with_a_member_with_room_in": 1240,
+    "share_of_entities": 1.0,
+    "kept_pairs": 2701,
+    "k_distribution": {
+     "1": 100,
+     "2": 126,
+     "3": 128,
+     "4": 147,
+     "5": 161,
+     "6": 194,
+     "7": 183,
+     "8": 235,
+     "9": 335,
+     "10": 1092
+    },
+    "kept_pairs_with_k_at_most_2": 226,
+    "share_of_kept_pairs_with_k_at_most_2": 0.08367271380970011,
+    "median_k": 9.0
+   },
+   "g_o": {
+    "failures": 0,
+    "reading": "passes",
+    "cases_with_a_minimality_check": 4383,
+    "not_achievable": 5
+   },
+   "seconds": 81.4
+  },
+  "E_minus": {
+   "output": {
+    "pairs_between_active_eoas": 106824,
+    "owners_over_limit": 13,
+    "spenders_over_limit": 160,
+    "pairs_dropped_by_limit": 104123,
+    "pairs_kept": 2701,
+    "addresses": 3899,
+    "entities": 1240,
+    "entities_of_two": 803,
+    "entities_of_three_to_ten": 415,
+    "entities_over_ten": 22,
+    "largest_entity": 37
+   },
+   "cases": 8157,
+   "by_change": {
+    "remove": {
+     "2": {
+      "cases": 810,
+      "k": {
+       "10": 807,
+       "9": 3
+      },
+      "not_achievable": 0,
+      "sufficient": 810,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 810,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 810,
+       "min": 0.0,
+       "q10": 2.0,
+       "q25": 2.0,
+       "q50": 2.0,
+       "q75": 2.0,
+       "q90": 2.0,
+       "max": 2.0,
+       "mean": 1.9654320987654321,
+       "sum": 1592.0,
+       "cases_with_any": 796
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "9": 214,
+       "10": 122,
+       "5": 91,
+       "2": 60,
+       "8": 147,
+       "7": 112,
+       "4": 87,
+       "6": 106,
+       "3": 61
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 208,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 60,
+       "3": 87,
+       "2": 61
+      },
+      "spot_checks": 24,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 1.0,
+       "q50": 3.0,
+       "q75": 5.0,
+       "q90": 7.0,
+       "max": 8.0,
+       "mean": 3.152,
+       "sum": 3152.0,
+       "cases_with_any": 878
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 1.0,
+       "q25": 3.0,
+       "q50": 4.5,
+       "q75": 7.0,
+       "q90": 9.0,
+       "max": 10.0,
+       "mean": 4.861,
+       "sum": 4861.0,
+       "cases_with_any": 988
+      }
+     },
+     "over_10": {
+      "cases": 347,
+      "k": {
+       "2": 36,
+       "7": 7,
+       "1": 100,
+       "6": 29,
+       "4": 7,
+       "10": 85,
+       "9": 27,
+       "3": 32,
+       "8": 19,
+       "5": 5
+      },
+      "not_achievable": 0,
+      "sufficient": 347,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 175,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 36,
+       "0": 100,
+       "3": 7,
+       "2": 32
+      },
+      "spot_checks": 12,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 347,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 6.0,
+       "q75": 9.0,
+       "q90": 9.0,
+       "max": 9.0,
+       "mean": 4.778097982708934,
+       "sum": 1658.0,
+       "cases_with_any": 255
+      },
+      "collateral_addresses": {
+       "n": 347,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 1.0,
+       "q50": 5.0,
+       "q75": 10.0,
+       "q90": 11.0,
+       "max": 11.0,
+       "mean": 5.3198847262247835,
+       "sum": 1846.0,
+       "cases_with_any": 289
+      }
+     }
+    },
+    "attach": {
+     "2": {
+      "cases": 1000,
+      "k": {
+       "2": 997,
+       "None": 3
+      },
+      "not_achievable": 3,
+      "sufficient": 997,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 997,
+       "3": 3
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 997,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 997,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "2": 998,
+       "None": 2
+      },
+      "not_achievable": 2,
+      "sufficient": 998,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 998,
+       "3": 2
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 998,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 998,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "over_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     }
+    },
+    "merge": {
+     "2": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 1000
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "3_to_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 1000,
+      "minimality_failed": 0,
+      "minimality_bound": {
+       "1": 1000
+      },
+      "spot_checks": 100,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     },
+     "over_10": {
+      "cases": 1000,
+      "k": {
+       "2": 1000
+      },
+      "not_achievable": 0,
+      "sufficient": 1000,
+      "insufficient": 0,
+      "local_disagrees": 0,
+      "minimality_checked": 0,
+      "minimality_failed": 0,
+      "minimality_bound": {},
+      "spot_checks": 0,
+      "spot_disagrees": 0,
+      "collateral_pairs": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      },
+      "collateral_addresses": {
+       "n": 1000,
+       "min": 0.0,
+       "q10": 0.0,
+       "q25": 0.0,
+       "q50": 0.0,
+       "q75": 0.0,
+       "q90": 0.0,
+       "max": 0.0,
+       "mean": 0.0,
+       "sum": 0.0,
+       "cases_with_any": 0
+      }
+     }
+    }
+   },
+   "census": {
+    "entities": 1240,
+    "entities_with_a_member_with_room_in": 1240,
+    "share_of_entities": 1.0,
+    "kept_pairs": 2701,
+    "k_distribution": {
+     "1": 100,
+     "2": 126,
+     "3": 128,
+     "4": 147,
+     "5": 161,
+     "6": 194,
+     "7": 183,
+     "8": 235,
+     "9": 335,
+     "10": 1092
+    },
+    "kept_pairs_with_k_at_most_2": 226,
+    "share_of_kept_pairs_with_k_at_most_2": 0.08367271380970011,
+    "median_k": 9.0
+   },
+   "g_o": {
+    "failures": 0,
+    "reading": "passes",
+    "cases_with_a_minimality_check": 4383,
+    "not_achievable": 5
+   },
+   "seconds": 82.2
+  }
+ },
+ "readings": {
+  "raw": "passes",
+  "E": "passes",
+  "E_minus": "passes"
+ },
+ "reading": "passes",
+ "chain": "optimism",
+ "run_status": "of record",
+ "validation": {
+  "ok": true,
+  "checks_against_the_record": "passed"
+ },
+ "manifest": {
+  "design_sha256": "af35546366e45cfc7496e27e09174008b683f1726f5070d26f8e35e3552c1d11",
+  "code_sha256": {
+   "own_accounts.py": "db6e8d3ab8529041188a52e32a1a6f753699957d88b01cb7c5e4d8153e891019",
+   "injection.py": "e6dfd0717deb35bcb9cff4ca44cda27baf26ee1d717cd1923991ac14ed8fb6ae",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "export_pairs.py": "11ed1248c19205f3bb9b0a056b31c1c3804c86c6f2e9ef372d4cac49fee18f77",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879"
+  },
+  "frame_sha256": "38ce7db4900890417f4f3f92b5dbfb32e8da5b58ae33be5a9af5a1d7e8175578",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_optimism_w0-155265270.json",
+    "sha256": "7262141c0a77c500107961a7f8baf58e052e876b0361399b6cdc6dd69b891f84"
+   },
+   "defence_baselines": {
+    "file": "defence_baselines_optimism_w0-155265270.json",
+    "sha256": "ce167b23ff24d443b9be8e3b3c74dfad811902bea8326e37076e179bbc0b0337"
+   },
+   "evidence_kinds": {
+    "file": "evidence_kinds_optimism_w0-155265270.json",
+    "sha256": "6e707b8b70d12b31dce031c90e50185daa06c58d2160dd46ca0c59d3f79bc4bd"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_optimism_w0-155265270.json",
+    "sha256": "23a9b65067f3a226cf60625457a84236ec838cffa9c67bcb1ac679dfd9fabfda"
+   },
+   "self_authorization": {
+    "file": "self_authorization_optimism_w0-155265270.json",
+    "sha256": "00e19036e2b3b3be6c0ff1f15d405883c952feb3e40530f845e873b4f90f9467"
+   },
+   "special_accounts": {
+    "file": "special_accounts_optimism_w0-155265270.json",
+    "sha256": "7e3f165fe57d7c0a446768a656fcbb757fdc5391d352f86f2464743d21a61c8d"
+   },
+   "undecided_pairs": {
+    "file": "undecided_pairs_optimism_w0-155265270.json",
+    "sha256": "e04f200caa34bca45a0886df795f887ee6ddc8e85f24d6bb0e923551e39803a3"
+   }
+  },
+  "inputs": {
+   "undecided_pairs_optimism_w0-155265270.json": "e04f200caa34bca45a0886df795f887ee6ddc8e85f24d6bb0e923551e39803a3",
+   "evidence_kinds_optimism_w0-155265270.json": "6e707b8b70d12b31dce031c90e50185daa06c58d2160dd46ca0c59d3f79bc4bd"
+  },
+  "outside_the_repository": {
+   "optimism_cases.jsonl": "5f8fead056fa529364194c02025892e4726bb0db62f0609f622327e8cd3af37d",
+   "optimism_arms.npz": "1baa3c222c4aeee87e1ada0559d722c311cb41bc62459854ee9c5d5c375f6853"
+  },
+  "generated_utc": "2026-12-04T18:44:48Z"
+ },
+ "seconds": 272.0
+}

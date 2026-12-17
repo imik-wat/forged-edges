@@ -1,0 +1,59 @@
+{
+ "chain": "base",
+ "part": "types",
+ "window": [
+  0,
+  49743280
+ ],
+ "design": "docs/EXPERIMENT_ROUND5_CHECKS.md",
+ "population_pairs": 212979,
+ "pairs_drawn": 1000,
+ "pairs_with_owner_sent_rows": 1000,
+ "transactions": 1120,
+ "answered": 1120,
+ "unanswered": 0,
+ "by_type": {
+  "0x0": 269,
+  "0x2": 851
+ },
+ "pairs_only_on_non_ordinary_types": 0,
+ "share_wilson_95": [
+  0.0,
+  0.0038267584855551234
+ ],
+ "seed": 16,
+ "endpoints": [
+  "https://mainnet.base.org",
+  "https://base-mainnet.public.blastapi.io",
+  "https://base.drpc.org"
+ ],
+ "run_status": "of record",
+ "manifest": {
+  "design_sha256": "fddf04a9d6d9dae3e1aed063a6bcd9966a6f3ac793ccbd205b3e995fb3190d28",
+  "code_sha256": {
+   "round5_checks.py": "ba7cc2aa97af1ef1937b48bd2d21898a79a0ae5e479b77bf53e8b52b32b278c1",
+   "two_sided.py": "d76b3f86581fe1e9b2c04894eee4d123016c58760bd24c8da3e70eb622eebb72",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "review_checks.py": "060d7eeff7538b204a7d06d2544e92e33cf002b28a3cddf0eb71652d07034bf8",
+   "pair_frame.py": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879"
+  },
+  "frame_sha256": "518149ec96b1785d35eec1f4a3ce434de99e31431649bcc145f11812893c2023",
+  "frame_artefacts": {
+   "approval_attribution": {
+    "file": "approval_attribution_base_w0-49743280.json",
+    "sha256": "e95143b886286168f92aa9faf9c9676ad6a3fe84eb443bed9e3917371929ac71"
+   },
+   "limit_sensitivity": {
+    "file": "limit_sensitivity_base_w0-49743280.json",
+    "sha256": "1c2747d73513c4063cc4552622906767acb7613413b852af8775e17d0a087e9e"
+   },
+   "self_authorization": {
+    "file": "self_authorization_base_w0-49743280.json",
+    "sha256": "48a7489d76c252adbde7547d6cdc886aeb081c184a7520f8f02be65bd87757fd"
+   }
+  },
+  "generated_utc": "2026-12-06T08:51:10Z"
+ },
+ "seconds": 27.5
+}

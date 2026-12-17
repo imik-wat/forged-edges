@@ -1,0 +1,376 @@
+{
+ "chain": "base",
+ "what": "Two checks made after E19 (`scripts/matched_controls.py`): subsets of forged pairs and token ties.",
+ "status": "post hoc, after E19",
+ "window": [
+  0,
+  49743280
+ ],
+ "run_status": "of record",
+ "subsets": {},
+ "ties": {
+  "pairs_tied_token": 3322,
+  "forged_pairs_tied_token": 0,
+  "pairs_tied_zero_token": 25,
+  "forged_pairs_tied_zero_token": 0,
+  "variants": {
+   "M1": {
+    "attributes": "T",
+    "status": "not feasible",
+    "cells": 17,
+    "cells_too_small": 13,
+    "small_cells": [
+     {
+      "forged": 69,
+      "other": 9,
+      "stratum": 0
+     },
+     {
+      "forged": 1101,
+      "other": 31,
+      "stratum": 0
+     },
+     {
+      "forged": 16,
+      "other": 9,
+      "stratum": 1
+     },
+     {
+      "forged": 116,
+      "other": 47,
+      "stratum": 1
+     },
+     {
+      "forged": 49,
+      "other": 35,
+      "stratum": 2
+     },
+     {
+      "forged": 12,
+      "other": 2,
+      "stratum": 2
+     },
+     {
+      "forged": 54,
+      "other": 3,
+      "stratum": 3
+     },
+     {
+      "forged": 858,
+      "other": 17,
+      "stratum": 3
+     },
+     {
+      "forged": 7,
+      "other": 1,
+      "stratum": 4
+     },
+     {
+      "forged": 65,
+      "other": 32,
+      "stratum": 4
+     },
+     {
+      "forged": 7,
+      "other": 0,
+      "stratum": 5
+     },
+     {
+      "forged": 185,
+      "other": 38,
+      "stratum": 6
+     },
+     {
+      "forged": 2,
+      "other": 0,
+      "stratum": 7
+     }
+    ],
+    "forged_pairs": 2639,
+    "forged_pairs_covered": 98,
+    "forged_pairs_in_the_raw_output": 2293,
+    "forged_pairs_in_the_raw_output_covered": 7,
+    "share_covered": 0.03713527851458886,
+    "share_covered_in_the_raw_output": 0.0030527692978630614,
+    "smallest_ratio_of_other_to_forged": 2.0
+   },
+   "M3": {
+    "attributes": "TS",
+    "status": "not feasible",
+    "cells": 17,
+    "cells_too_small": 14,
+    "small_cells": [
+     {
+      "forged": 69,
+      "other": 8,
+      "stratum": 0
+     },
+     {
+      "forged": 1101,
+      "other": 22,
+      "stratum": 0
+     },
+     {
+      "forged": 16,
+      "other": 5,
+      "stratum": 1
+     },
+     {
+      "forged": 116,
+      "other": 8,
+      "stratum": 1
+     },
+     {
+      "forged": 49,
+      "other": 23,
+      "stratum": 2
+     },
+     {
+      "forged": 12,
+      "other": 1,
+      "stratum": 2
+     },
+     {
+      "forged": 91,
+      "other": 18,
+      "stratum": 2
+     },
+     {
+      "forged": 54,
+      "other": 3,
+      "stratum": 3
+     },
+     {
+      "forged": 858,
+      "other": 10,
+      "stratum": 3
+     },
+     {
+      "forged": 7,
+      "other": 0,
+      "stratum": 4
+     },
+     {
+      "forged": 65,
+      "other": 17,
+      "stratum": 4
+     },
+     {
+      "forged": 7,
+      "other": 0,
+      "stratum": 5
+     },
+     {
+      "forged": 185,
+      "other": 29,
+      "stratum": 6
+     },
+     {
+      "forged": 2,
+      "other": 0,
+      "stratum": 7
+     }
+    ],
+    "forged_pairs": 2639,
+    "forged_pairs_covered": 7,
+    "forged_pairs_in_the_raw_output": 2293,
+    "forged_pairs_in_the_raw_output_covered": 7,
+    "share_covered": 0.002652519893899204,
+    "share_covered_in_the_raw_output": 0.0030527692978630614,
+    "smallest_ratio_of_other_to_forged": 1.0
+   },
+   "ZM1": {
+    "attributes": "ZT",
+    "status": "not feasible",
+    "cells": 17,
+    "cells_too_small": 14,
+    "small_cells": [
+     {
+      "forged": 69,
+      "other": 6,
+      "stratum": 0
+     },
+     {
+      "forged": 1101,
+      "other": 11,
+      "stratum": 0
+     },
+     {
+      "forged": 16,
+      "other": 1,
+      "stratum": 1
+     },
+     {
+      "forged": 116,
+      "other": 3,
+      "stratum": 1
+     },
+     {
+      "forged": 49,
+      "other": 23,
+      "stratum": 2
+     },
+     {
+      "forged": 12,
+      "other": 0,
+      "stratum": 2
+     },
+     {
+      "forged": 91,
+      "other": 26,
+      "stratum": 2
+     },
+     {
+      "forged": 54,
+      "other": 0,
+      "stratum": 3
+     },
+     {
+      "forged": 858,
+      "other": 9,
+      "stratum": 3
+     },
+     {
+      "forged": 7,
+      "other": 0,
+      "stratum": 4
+     },
+     {
+      "forged": 65,
+      "other": 1,
+      "stratum": 4
+     },
+     {
+      "forged": 7,
+      "other": 0,
+      "stratum": 5
+     },
+     {
+      "forged": 185,
+      "other": 11,
+      "stratum": 6
+     },
+     {
+      "forged": 2,
+      "other": 0,
+      "stratum": 7
+     }
+    ],
+    "forged_pairs": 2639,
+    "forged_pairs_covered": 7,
+    "forged_pairs_in_the_raw_output": 2293,
+    "forged_pairs_in_the_raw_output_covered": 7,
+    "share_covered": 0.002652519893899204,
+    "share_covered_in_the_raw_output": 0.0030527692978630614,
+    "smallest_ratio_of_other_to_forged": 1.0
+   },
+   "ZM3": {
+    "attributes": "ZTS",
+    "status": "not feasible",
+    "cells": 17,
+    "cells_too_small": 15,
+    "small_cells": [
+     {
+      "forged": 69,
+      "other": 5,
+      "stratum": 0
+     },
+     {
+      "forged": 1101,
+      "other": 3,
+      "stratum": 0
+     },
+     {
+      "forged": 16,
+      "other": 1,
+      "stratum": 1
+     },
+     {
+      "forged": 116,
+      "other": 0,
+      "stratum": 1
+     },
+     {
+      "forged": 49,
+      "other": 15,
+      "stratum": 2
+     },
+     {
+      "forged": 12,
+      "other": 0,
+      "stratum": 2
+     },
+     {
+      "forged": 91,
+      "other": 17,
+      "stratum": 2
+     },
+     {
+      "forged": 54,
+      "other": 0,
+      "stratum": 3
+     },
+     {
+      "forged": 858,
+      "other": 1,
+      "stratum": 3
+     },
+     {
+      "forged": 1,
+      "other": 0,
+      "stratum": 4
+     },
+     {
+      "forged": 7,
+      "other": 0,
+      "stratum": 4
+     },
+     {
+      "forged": 65,
+      "other": 1,
+      "stratum": 4
+     },
+     {
+      "forged": 7,
+      "other": 0,
+      "stratum": 5
+     },
+     {
+      "forged": 185,
+      "other": 3,
+      "stratum": 6
+     },
+     {
+      "forged": 2,
+      "other": 0,
+      "stratum": 7
+     }
+    ],
+    "forged_pairs": 2639,
+    "forged_pairs_covered": 6,
+    "forged_pairs_in_the_raw_output": 2293,
+    "forged_pairs_in_the_raw_output_covered": 6,
+    "share_covered": 0.0022735884804850324,
+    "share_covered_in_the_raw_output": 0.0026166593981683385,
+    "smallest_ratio_of_other_to_forged": 1.0
+   }
+  },
+  "readings_that_differ": []
+ },
+ "manifest": {
+  "lists": {
+   "pairs_base.csv.gz": "7bd2cbbbd2e398a45c49c8fffd3f2e478920a6ad22b2d1ec8193b397bf47cb49",
+   "pairs_base_records.csv.gz": "21ad9d29947d111328b7443bb8dc9f8ee9a62f8863a23b4b68860e926ac6ef25"
+  },
+  "inputs": {
+   "matched_controls_base_w0-49743280.json": "3e3b9df185fc9c3b2ae9377fe5dfdc4c31119defd06b4308f03791c8450fc83d"
+  },
+  "code_sha256": {
+   "control_checks.py": "d6c83165b0ab9b2f87c214af32b79276ca210fb208f8bcbb124794737130992a",
+   "matched_controls.py": "7d15327f8616fb56dac2ae80d7e912f7b7f2c4d9b0f063f6b5625e4a3cf99402",
+   "reference_checks.py": "165c6510bee5eef75b6501a871ab4ebdb70bdab93f58f2b12da843ca21ad4385",
+   "self_authorization.py": "39a4107f63d43caa8bd964923b181403809305d277a612b124cb138575a47e25"
+  },
+  "generated_utc": "2026-12-17T06:50:56Z"
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "design": "docs/EXPERIMENT_ROUND5_CHECKS.md",
+ "beacons": {
+  "arbitrum-one": {
+   "block": 491701806,
+   "implementation_of_beacon": {
+    "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333": "0x3f770ac673856f105b586bb393d122721265ad46"
+   }
+  },
+  "optimism": {
+   "block": 155265270,
+   "implementation_of_beacon": {}
+  },
+  "base": {
+   "block": 49743280,
+   "implementation_of_beacon": {}
+  }
+ },
+ "summary": {
+  "arbitrum-one": {
+   "tokens": 8,
+   "kinds": {
+    "eip1967": 4,
+    "zos": 1,
+    "beacon": 2,
+    "not_a_proxy": 1
+   },
+   "proxies": 7,
+   "tokens_with_upgrade_events": 3,
+   "upgrade_events": 5,
+   "admin_changed_events": 7
+  },
+  "optimism": {
+   "tokens": 8,
+   "kinds": {
+    "eip1967": 1,
+    "zos": 1,
+    "beacon": 0,
+    "not_a_proxy": 6
+   },
+   "proxies": 2,
+   "tokens_with_upgrade_events": 2,
+   "upgrade_events": 2,
+   "admin_changed_events": 7
+  },
+  "base": {
+   "tokens": 6,
+   "kinds": {
+    "eip1967": 1,
+    "zos": 2,
+    "beacon": 0,
+    "not_a_proxy": 3
+   },
+   "proxies": 3,
+   "tokens_with_upgrade_events": 2,
+   "upgrade_events": 2,
+   "admin_changed_events": 8
+  }
+ },
+ "units": [
+  {
+   "chain": "arbitrum-one",
+   "address": "0x1efb3f88bc88f03fd1804a5c53b7141bbef5ded8",
+   "tokens": [
+    "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "blockscout": "https://arbitrum.blockscout.com"
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0x3263cd783823d04a6b9819517e0e6840d37ca3f4",
+   "tokens": [
+    "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "blockscout": "https://arbitrum.blockscout.com"
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0x3f770ac673856f105b586bb393d122721265ad46",
+   "tokens": [
+    "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+    "0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+   ],
+   "via": [
+    "beacon 0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+    "beacon 0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333"
+   ],
+   "blockscout": "https://arbitrum.blockscout.com"
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0x86e721b43d4ecfa71119dd38c0f938a75fdb57b3",
+   "tokens": [
+    "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+   ],
+   "via": [
+    "zos"
+   ],
+   "blockscout": "https://arbitrum.blockscout.com"
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0x8b194beae1d3e0788a1a35173978001acdfba668",
+   "tokens": [
+    "0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "blockscout": "https://arbitrum.blockscout.com"
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0xd47d14a315394ddf063174f2286ab4eb7c507fa0",
+   "tokens": [
+    "0x912ce59144191c1204e64559fe8253a0e49e6548"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "blockscout": "https://arbitrum.blockscout.com"
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
+   "tokens": [
+    "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://arbitrum.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0x4200000000000000000000000000000000000006",
+   "tokens": [
+    "0x4200000000000000000000000000000000000006"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0x4200000000000000000000000000000000000042",
+   "tokens": [
+    "0x4200000000000000000000000000000000000042"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+   "tokens": [
+    "0x68f180fcce6836688e9084f035309e29bf0a2095"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0x7f5c764cbc14f9669b88837ca1490cca17c31607",
+   "tokens": [
+    "0x7f5c764cbc14f9669b88837ca1490cca17c31607"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+   "tokens": [
+    "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+   "tokens": [
+    "0x01bff41798a0bcf287b996046ca68b395dbc1071"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
+   "tokens": [
+    "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "optimism",
+   "address": "0xded3b9a8dbedc2f9cb725b55d0e686a81e6d06dc",
+   "tokens": [
+    "0x0b2c639c533813f4aa9d7837caf62653d097ff85"
+   ],
+   "via": [
+    "zos"
+   ],
+   "blockscout": "https://optimism.blockscout.com"
+  },
+  {
+   "chain": "base",
+   "address": "0x1833c6171e0a3389b156eaedb301cffbf328b463",
+   "tokens": [
+    "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "blockscout": "https://base.blockscout.com"
+  },
+  {
+   "chain": "base",
+   "address": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+   "tokens": [
+    "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+   ],
+   "via": [
+    "zos"
+   ],
+   "blockscout": "https://base.blockscout.com"
+  },
+  {
+   "chain": "base",
+   "address": "0x4200000000000000000000000000000000000006",
+   "tokens": [
+    "0x4200000000000000000000000000000000000006"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://base.blockscout.com"
+  },
+  {
+   "chain": "base",
+   "address": "0x50c5725949a6f0c72e6c4a641f24049a917db0cb",
+   "tokens": [
+    "0x50c5725949a6f0c72e6c4a641f24049a917db0cb"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://base.blockscout.com"
+  },
+  {
+   "chain": "base",
+   "address": "0x7458bfdc30034eb860b265e6068121d18fa5aa72",
+   "tokens": [
+    "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+   ],
+   "via": [
+    "zos"
+   ],
+   "blockscout": "https://base.blockscout.com"
+  },
+  {
+   "chain": "base",
+   "address": "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2",
+   "tokens": [
+    "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2"
+   ],
+   "via": [
+    "not a proxy"
+   ],
+   "blockscout": "https://base.blockscout.com"
+  }
+ ],
+ "count": 21
+}

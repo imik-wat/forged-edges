@@ -1,0 +1,221 @@
+{
+ "chain": "optimism",
+ "condition": "ignore_trailing_input",
+ "limit": 10,
+ "last_block": 155265270,
+ "logs": {
+  "rows": 622714,
+  "transfer_shaped": 437147,
+  "transactions_with_logs": 437147
+ },
+ "section3": {
+  "transactions": 437147,
+  "first_failing": {
+   "status": 0,
+   "input_longer_than_100_bytes": 0,
+   "input_malformed": 0,
+   "zero_amount": 99351,
+   "self": 2234,
+   "logs_missing": 0,
+   "no_matching_transfer": 0
+  },
+  "draws": 335562,
+  "drawing_transactions": 335562,
+  "drawing_pairs": 89588,
+  "diagnostics": {
+   "input_exactly_100_bytes": 437147,
+   "input_shorter_than_100_bytes": 0,
+   "input_100_bytes_other_selector": 0,
+   "input_100_bytes_high_bytes_not_zero": 0,
+   "input_longer_than_100_bytes": 0,
+   "input_longer_other_selector": 0,
+   "input_longer_high_bytes_not_zero": 0,
+   "input_decoded": 437147,
+   "status_1_without_any_log": 0,
+   "with_any_log": 437147,
+   "decoded_with_matching_transfer_log": 437147
+  },
+  "kinds": {
+   "0": 119658,
+   "2": 317489
+  },
+  "block_min": 4884263,
+  "block_max": 155265255,
+  "inputs_cut_to_the_call": 0
+ },
+ "arms": {
+  "two_sided": {
+   "pairs": 55849,
+   "output": {
+    "pairs_kept": 1665,
+    "addresses": 2392,
+    "entities": 735
+   }
+  },
+  "no_forged": {
+   "pairs": 107928,
+   "output": {
+    "pairs_kept": 2714,
+    "addresses": 3912,
+    "entities": 1243
+   }
+  },
+  "E_minus": {
+   "pairs": 106824,
+   "output": {
+    "pairs_kept": 2701,
+    "addresses": 3899,
+    "entities": 1240
+   }
+  }
+ },
+ "section4": {
+  "drawing_pairs": 89588,
+  "drawing_pairs_both_addresses_nodes": 56097,
+  "drawing_pairs_candidate": 55849,
+  "two_sided_arm_pairs": 55849,
+  "two_sided_output": {
+   "pairs_kept": 1665,
+   "addresses": 2392,
+   "entities": 735
+  },
+  "comparisons": {
+   "no_forged_vs_two_sided": {
+    "shares": {
+     "pairs": 0.48686938493434695,
+     "addresses": 0.46618004866180046,
+     "entities": 0.6452054794520548
+    },
+    "reading": "moves",
+    "identical_entities": 518,
+    "reference_kept_pairs": 2714,
+    "reference_kept_in_two_sided_arm": 1485,
+    "reference_kept_in_two_sided_arm_share": 0.547162859248342,
+    "reference_kept_in_two_sided_output": 1485
+   },
+   "E_minus_vs_two_sided": {
+    "shares": {
+     "pairs": 0.48455397431447417,
+     "addresses": 0.46448620942152796,
+     "entities": 0.6435439560439561
+    },
+    "reading": "moves",
+    "identical_entities": 519,
+    "reference_kept_pairs": 2701,
+    "reference_kept_in_two_sided_arm": 1485,
+    "reference_kept_in_two_sided_arm_share": 0.5497963717141799,
+    "reference_kept_in_two_sided_output": 1485
+   }
+  },
+  "e_minus": "computed"
+ },
+ "section6": {
+  "forged": {
+   "two_sided_pairs": 0,
+   "kept": 0
+  },
+  "owner_caused": {
+   "two_sided_pairs": 55849,
+   "kept": 1665
+  },
+  "unresolved": {
+   "two_sided_pairs": 0,
+   "kept": 0
+  }
+ },
+ "section5": {
+  "drawing_pairs_not_candidate": 33739,
+  "excluded_known_other_kind": 2475,
+  "excluded_spender_exchange": 31264,
+  "N": 0,
+  "N_both_active_in_cache": 0,
+  "N_empty": true
+ },
+ "against_exact": {
+  "exact_condition": "exact_input",
+  "exact_drawing_transactions": 335562,
+  "exact_drawing_pairs": 89588,
+  "exact_two_sided_arm_pairs": 55849,
+  "variant_two_sided_arm_pairs": 55849,
+  "drawing_transactions_added": 0,
+  "drawing_pairs_added": 0,
+  "drawing_pairs_lost": 0,
+  "pairs_added": 0,
+  "pairs_lost": 0,
+  "pairs_added_by_class": {
+   "forged": 0,
+   "owner_caused": 0,
+   "unresolved": 0
+  },
+  "exact_output": {
+   "pairs_kept": 1665,
+   "addresses": 2392,
+   "entities": 735
+  },
+  "kept_pairs_added": 0,
+  "kept_pairs_lost": 0,
+  "exact_output_vs_variant_output": {
+   "shares": {
+    "pairs": 0.0,
+    "addresses": 0.0,
+    "entities": 0.0
+   },
+   "reading": "barely",
+   "identical_entities": 735
+  }
+ },
+ "inputs": {
+  "transactions": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/optimism/transactions.parquet",
+   "sha256": "78424ca168d8ddbc7fb286e9259a63084e5e75220e0524e13298b1fbd785bf66"
+  },
+  "logs": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/optimism/logs.parquet",
+   "sha256": "21278966f4b22b0775c99f43e324d66e3ff0a026df75f4171600a93de1847c72"
+  },
+  "manifest": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/optimism/manifest.json",
+   "sha256": "6f313cf666f5db49e5a5903a82c969b7e4776b46643cb91a93a95f502346b4f6"
+  },
+  "frame": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/frames/optimism_e11.pkl",
+   "sha256": "38ce7db4900890417f4f3f92b5dbfb32e8da5b58ae33be5a9af5a1d7e8175578",
+   "sidecar_matches": true
+  },
+  "account_status": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/data/account_status/optimism.json",
+   "sha256": "6acadc8a54653f51c51fd2cff1404351d40d83a459eb802a8b29175b5b1da894"
+  },
+  "exchanges": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/data/labels/dune-spellbook/cex_evms_addresses.sql",
+   "sha256": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+   "source_json_pin_checked": true
+  },
+  "registry": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/results/reference_optimism_w0-155265270.json",
+   "sha256": "3f6e92a9cce3792b0a12dfcd2b1d7f24ea3c44d91fce290d93e82d78c364ecd8"
+  }
+ },
+ "manifest_check": {
+  "transactions.parquet": {
+   "sha256": "78424ca168d8ddbc7fb286e9259a63084e5e75220e0524e13298b1fbd785bf66",
+   "rows": 437147,
+   "manifest_agrees": true
+  },
+  "logs.parquet": {
+   "sha256": "21278966f4b22b0775c99f43e324d66e3ff0a026df75f4171600a93de1847c72",
+   "rows": 622714,
+   "manifest_agrees": true
+  },
+  "block_reached": 155265271,
+  "block_reached_stated": true
+ },
+ "side_inputs": {
+  "exchange_addresses": 4957,
+  "account_codes": 1267196,
+  "registry_contracts": 8
+ },
+ "code_sha256": "71d29896793786fbefb8befb27b0f4858800926c5bec2779766918801cdc5c51",
+ "seconds": 5.4,
+ "status": "ok"
+}

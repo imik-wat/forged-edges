@@ -1,0 +1,223 @@
+{
+ "chain": "arbitrum-one",
+ "condition": "ignore_trailing_input",
+ "limit": 10,
+ "last_block": 491701806,
+ "logs": {
+  "rows": 4854137,
+  "transfer_shaped": 4552796,
+  "transactions_with_logs": 4552796
+ },
+ "section3": {
+  "transactions": 4552796,
+  "first_failing": {
+   "status": 0,
+   "input_longer_than_100_bytes": 0,
+   "input_malformed": 0,
+   "zero_amount": 26790,
+   "self": 6023,
+   "logs_missing": 0,
+   "no_matching_transfer": 0
+  },
+  "draws": 4519983,
+  "drawing_transactions": 4519983,
+  "drawing_pairs": 477344,
+  "diagnostics": {
+   "input_exactly_100_bytes": 4552638,
+   "input_shorter_than_100_bytes": 0,
+   "input_100_bytes_other_selector": 0,
+   "input_100_bytes_high_bytes_not_zero": 0,
+   "input_longer_than_100_bytes": 158,
+   "input_longer_other_selector": 0,
+   "input_longer_high_bytes_not_zero": 0,
+   "input_decoded": 4552796,
+   "status_1_without_any_log": 0,
+   "with_any_log": 4552796,
+   "decoded_with_matching_transfer_log": 4552796
+  },
+  "kinds": {
+   "0": 271114,
+   "1": 1,
+   "120": 40,
+   "2": 4281641
+  },
+  "block_min": 3290718,
+  "block_max": 491701772,
+  "inputs_cut_to_the_call": 158
+ },
+ "arms": {
+  "two_sided": {
+   "pairs": 365051,
+   "output": {
+    "pairs_kept": 3347,
+    "addresses": 4930,
+    "entities": 1603
+   }
+  },
+  "no_forged": {
+   "pairs": 470739,
+   "output": {
+    "pairs_kept": 10357,
+    "addresses": 14729,
+    "entities": 4530
+   }
+  },
+  "E_minus": {
+   "pairs": 465470,
+   "output": {
+    "pairs_kept": 10299,
+    "addresses": 14652,
+    "entities": 4509
+   }
+  }
+ },
+ "section4": {
+  "drawing_pairs": 477344,
+  "drawing_pairs_both_addresses_nodes": 365832,
+  "drawing_pairs_candidate": 365051,
+  "two_sided_arm_pairs": 365051,
+  "two_sided_output": {
+   "pairs_kept": 3347,
+   "addresses": 4930,
+   "entities": 1603
+  },
+  "comparisons": {
+   "no_forged_vs_two_sided": {
+    "shares": {
+     "pairs": 0.7516851885589361,
+     "addresses": 0.7261711916024104,
+     "entities": 0.7799880644519595
+    },
+    "reading": "moves",
+    "identical_entities": 1106,
+    "reference_kept_pairs": 10357,
+    "reference_kept_in_two_sided_arm": 2726,
+    "reference_kept_in_two_sided_arm_share": 0.263203630394902,
+    "reference_kept_in_two_sided_output": 2726
+   },
+   "E_minus_vs_two_sided": {
+    "shares": {
+     "pairs": 0.7499083913521436,
+     "addresses": 0.7243827763663605,
+     "entities": 0.7788211788211788
+    },
+    "reading": "moves",
+    "identical_entities": 1107,
+    "reference_kept_pairs": 10299,
+    "reference_kept_in_two_sided_arm": 2730,
+    "reference_kept_in_two_sided_arm_share": 0.26507427905621905,
+    "reference_kept_in_two_sided_output": 2730
+   }
+  },
+  "e_minus": "computed"
+ },
+ "section6": {
+  "forged": {
+   "two_sided_pairs": 0,
+   "kept": 0
+  },
+  "owner_caused": {
+   "two_sided_pairs": 365051,
+   "kept": 3347
+  },
+  "unresolved": {
+   "two_sided_pairs": 0,
+   "kept": 0
+  }
+ },
+ "section5": {
+  "drawing_pairs_not_candidate": 112293,
+  "excluded_known_other_kind": 23484,
+  "excluded_spender_exchange": 88809,
+  "N": 0,
+  "N_both_active_in_cache": 0,
+  "N_empty": true
+ },
+ "against_exact": {
+  "exact_condition": "exact_input",
+  "exact_drawing_transactions": 4519830,
+  "exact_drawing_pairs": 477327,
+  "exact_two_sided_arm_pairs": 365034,
+  "variant_two_sided_arm_pairs": 365051,
+  "drawing_transactions_added": 153,
+  "drawing_pairs_added": 17,
+  "drawing_pairs_lost": 0,
+  "pairs_added": 17,
+  "pairs_lost": 0,
+  "pairs_added_by_class": {
+   "forged": 0,
+   "owner_caused": 17,
+   "unresolved": 0
+  },
+  "exact_output": {
+   "pairs_kept": 3330,
+   "addresses": 4907,
+   "entities": 1597
+  },
+  "kept_pairs_added": 17,
+  "kept_pairs_lost": 0,
+  "exact_output_vs_variant_output": {
+   "shares": {
+    "pairs": 0.005079175380938153,
+    "addresses": 0.004665314401622718,
+    "entities": 0.0037429819089207735
+   },
+   "reading": "small",
+   "identical_entities": 1597
+  }
+ },
+ "inputs": {
+  "transactions": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/arbitrum-one/transactions.parquet",
+   "sha256": "5e9c97a9ea1caaa6e755df234948c29243cdb94fe6e186a9a15f41a5218ca2f2"
+  },
+  "logs": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/arbitrum-one/logs.parquet",
+   "sha256": "d7781e607d626adfbaa1888ced6330de223e6834bb7c01f2c3d013694df22c2d"
+  },
+  "manifest": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/e15/arbitrum-one/manifest.json",
+   "sha256": "65717da2b5c6c35941cf6f25ccf7fb4175dbd5b70a1fe5875a2275b047dd31f3"
+  },
+  "frame": {
+   "path": "/Volumes/Crucial X9/forged_edges_runs/frames/arbitrum-one_e11.pkl",
+   "sha256": "089bbe1eafa86e671331128eade8841f4b21ffbf4fe9b650ec5374b8f56a9107",
+   "sidecar_matches": true
+  },
+  "account_status": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/data/account_status/arbitrum-one.json",
+   "sha256": "af2489910b79c01ad38125e002e3d4c33cdb20ee83a288e3332b8b1323d75686"
+  },
+  "exchanges": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/data/labels/dune-spellbook/cex_evms_addresses.sql",
+   "sha256": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+   "source_json_pin_checked": true
+  },
+  "registry": {
+   "path": "/Volumes/Crucial X9/Rollups_paper/papers/forged-edges/results/reference_arbitrum-one_w0-491701806.json",
+   "sha256": "7d7250b40d1217dab805c4c335f03134353d8dbb6fb7efea9d1ae748485dbbad"
+  }
+ },
+ "manifest_check": {
+  "transactions.parquet": {
+   "sha256": "5e9c97a9ea1caaa6e755df234948c29243cdb94fe6e186a9a15f41a5218ca2f2",
+   "rows": 4552796,
+   "manifest_agrees": true
+  },
+  "logs.parquet": {
+   "sha256": "d7781e607d626adfbaa1888ced6330de223e6834bb7c01f2c3d013694df22c2d",
+   "rows": 4854137,
+   "manifest_agrees": true
+  },
+  "block_reached": 491701807,
+  "block_reached_stated": true
+ },
+ "side_inputs": {
+  "exchange_addresses": 4957,
+  "account_codes": 3852451,
+  "registry_contracts": 8
+ },
+ "code_sha256": "71d29896793786fbefb8befb27b0f4858800926c5bec2779766918801cdc5c51",
+ "seconds": 63.7,
+ "status": "ok"
+}

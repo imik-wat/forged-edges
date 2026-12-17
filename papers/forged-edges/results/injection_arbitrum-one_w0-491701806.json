@@ -1,0 +1,1870 @@
+{
+  "design": "docs/EXPERIMENT_INJECTION.md, sections 3 and 8",
+  "window": {
+    "blocks": [
+      0,
+      491701806
+    ]
+  },
+  "degree_limit": 10,
+  "seed": 20261119,
+  "cases_per_change_and_stratum": 1000,
+  "spot_every": 10,
+  "base": {
+    "candidate_pairs": 475619,
+    "candidate_addresses": 468109,
+    "pair_classes": {
+      "owner_caused": 461385,
+      "incomplete": 0,
+      "forged": 4880,
+      "unresolved": 9354
+    },
+    "raw": {
+      "pairs_between_active_eoas": 475619,
+      "owners_over_limit": 36,
+      "spenders_over_limit": 490,
+      "pairs_dropped_by_limit": 464926,
+      "pairs_kept": 10693,
+      "addresses": 15147,
+      "entities": 4619,
+      "entities_of_two": 3417,
+      "entities_of_three_to_ten": 1120,
+      "entities_over_ten": 82,
+      "largest_entity": 409
+    },
+    "accounts_that_are_labelled_exchanges": 55,
+    "entities_by_stratum": {
+      "3_to_10": 1120,
+      "2": 3417,
+      "over_10": 82
+    }
+  },
+  "cases": 9000,
+  "by_change": {
+    "remove": {
+      "2": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "10": 921,
+            "9": 53,
+            "7": 8,
+            "6": 5,
+            "8": 9,
+            "5": 2,
+            "4": 2
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 2,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "3": 2
+          },
+          "spot_checks": 1,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 446,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 25,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 27,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 9863,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 2.0,
+            "q25": 2.0,
+            "q50": 2.0,
+            "q75": 2.0,
+            "q90": 2.0,
+            "max": 2.0,
+            "mean": 1.978,
+            "sum": 1978.0,
+            "cases_with_any": 989
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "10": 913,
+            "9": 61,
+            "7": 8,
+            "6": 5,
+            "8": 9,
+            "5": 2,
+            "4": 2
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 2,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "3": 2
+          },
+          "spot_checks": 1,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 446,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 9855,
+              "output_changed": 1000,
+              "holds_before": 25,
+              "change_appears": 956,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 9855,
+              "output_changed": 1000,
+              "holds_before": 27,
+              "change_appears": 954,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 9855,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 2.0,
+            "q25": 2.0,
+            "q50": 2.0,
+            "q75": 2.0,
+            "q90": 2.0,
+            "max": 2.0,
+            "mean": 1.978,
+            "sum": 1978.0,
+            "cases_with_any": 989
+          }
+        }
+      },
+      "3_to_10": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "9": 164,
+            "10": 710,
+            "7": 28,
+            "8": 54,
+            "2": 7,
+            "6": 14,
+            "5": 11,
+            "4": 10,
+            "3": 2
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 19,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "1": 7,
+            "3": 10,
+            "2": 2
+          },
+          "spot_checks": 2,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 387,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 79,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 81,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 9403,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 998,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 1.0,
+            "max": 8.0,
+            "mean": 0.388,
+            "sum": 388.0,
+            "cases_with_any": 214
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 1.0,
+            "q25": 1.0,
+            "q50": 1.0,
+            "q75": 1.0,
+            "q90": 3.0,
+            "max": 10.0,
+            "mean": 1.353,
+            "sum": 1353.0,
+            "cases_with_any": 949
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "9": 299,
+            "7": 125,
+            "10": 55,
+            "8": 143,
+            "5": 81,
+            "6": 103,
+            "2": 65,
+            "4": 89,
+            "3": 40
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 194,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "1": 65,
+            "3": 89,
+            "2": 40
+          },
+          "spot_checks": 17,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 387,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 6889,
+              "output_changed": 1000,
+              "holds_before": 79,
+              "change_appears": 900,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 6889,
+              "output_changed": 1000,
+              "holds_before": 81,
+              "change_appears": 897,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 6889,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 998,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 1.0,
+            "q25": 1.0,
+            "q50": 2.0,
+            "q75": 5.0,
+            "q90": 7.0,
+            "max": 8.0,
+            "mean": 2.964,
+            "sum": 2964.0,
+            "cases_with_any": 917
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 1.0,
+            "q25": 3.0,
+            "q50": 4.0,
+            "q75": 6.0,
+            "q90": 8.0,
+            "max": 10.0,
+            "mean": 4.511,
+            "sum": 4511.0,
+            "cases_with_any": 970
+          }
+        }
+      },
+      "over_10": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "10": 877,
+            "1": 10,
+            "9": 48,
+            "7": 6,
+            "8": 18,
+            "6": 5,
+            "4": 12,
+            "2": 13,
+            "3": 7,
+            "5": 4
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 42,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "0": 10,
+            "3": 12,
+            "1": 13,
+            "2": 7
+          },
+          "spot_checks": 2,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 92,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 19,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 22,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 9543,
+              "output_changed": 1000,
+              "holds_before": 3,
+              "change_appears": 996,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 9.0,
+            "mean": 0.368,
+            "sum": 368.0,
+            "cases_with_any": 98
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 1.0,
+            "q90": 1.0,
+            "max": 11.0,
+            "mean": 0.539,
+            "sum": 539.0,
+            "cases_with_any": 377
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "9": 113,
+            "1": 108,
+            "7": 43,
+            "2": 36,
+            "6": 26,
+            "5": 24,
+            "4": 29,
+            "3": 30,
+            "8": 43,
+            "10": 548
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 203,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "0": 108,
+            "1": 36,
+            "3": 29,
+            "2": 30
+          },
+          "spot_checks": 18,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 92,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 7804,
+              "output_changed": 1000,
+              "holds_before": 19,
+              "change_appears": 970,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 7804,
+              "output_changed": 1000,
+              "holds_before": 22,
+              "change_appears": 968,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 7804,
+              "output_changed": 1000,
+              "holds_before": 3,
+              "change_appears": 996,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 3.0,
+            "q90": 9.0,
+            "max": 9.0,
+            "mean": 2.123,
+            "sum": 2123.0,
+            "cases_with_any": 445
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 2.0,
+            "q90": 9.0,
+            "max": 11.0,
+            "mean": 2.092,
+            "sum": 2092.0,
+            "cases_with_any": 437
+          }
+        }
+      }
+    },
+    "attach": {
+      "2": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "2": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "1": 1000
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 2000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 999,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "1": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "0": 1000
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 985,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 982,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 999,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        }
+      },
+      "3_to_10": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "2": 999,
+            "None": 1
+          },
+          "not_achievable": 1,
+          "sufficient": 999,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "1": 999,
+            "3": 1
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 999,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 999,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 999,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 999,
+              "admitted_any": 999,
+              "records_admitted": 1998,
+              "output_changed": 999,
+              "holds_before": 0,
+              "change_appears": 999,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 999,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 999,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "1": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "0": 1000
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 950,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 949,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        }
+      },
+      "over_10": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "2": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 0,
+          "minimality_failed": 0,
+          "minimality_bound": {},
+          "spot_checks": 0,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 2000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 995,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "1": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 0,
+          "minimality_failed": 0,
+          "minimality_bound": {},
+          "spot_checks": 0,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 943,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 938,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 995,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        }
+      }
+    },
+    "merge": {
+      "2": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "2": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "1": 1000
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 2000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "1": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "0": 1000
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        }
+      },
+      "3_to_10": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "2": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "1": 1000
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 2000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "1": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 1000,
+          "minimality_failed": 0,
+          "minimality_bound": {
+            "0": 1000
+          },
+          "spot_checks": 100,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        }
+      },
+      "over_10": {
+        "S": {
+          "cases": 1000,
+          "k": {
+            "2": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 0,
+          "minimality_failed": 0,
+          "minimality_bound": {},
+          "spot_checks": 0,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 2000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        },
+        "T": {
+          "cases": 1000,
+          "k": {
+            "1": 1000
+          },
+          "not_achievable": 0,
+          "sufficient": 1000,
+          "insufficient": 0,
+          "local_disagrees": 0,
+          "minimality_checked": 0,
+          "minimality_failed": 0,
+          "minimality_bound": {},
+          "spot_checks": 0,
+          "spot_disagrees": 0,
+          "owner_caused_admitted": 0,
+          "owner_caused_spot_checks": 100,
+          "owner_caused_changed": 0,
+          "baselines": {
+            "strict": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 0,
+              "records_admitted": 0,
+              "output_changed": 0,
+              "holds_before": 0,
+              "change_appears": 0,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "no_zero_records": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_change": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            },
+            "state_consistent": {
+              "cases_with_an_injection": 1000,
+              "admitted_any": 1000,
+              "records_admitted": 1000,
+              "output_changed": 1000,
+              "holds_before": 0,
+              "change_appears": 1000,
+              "spot_checks": 100,
+              "spot_disagrees": 0
+            }
+          },
+          "collateral_pairs": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          },
+          "collateral_addresses": {
+            "n": 1000,
+            "min": 0.0,
+            "q10": 0.0,
+            "q25": 0.0,
+            "q50": 0.0,
+            "q75": 0.0,
+            "q90": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "sum": 0.0,
+            "cases_with_any": 0
+          }
+        }
+      }
+    }
+  },
+  "g4": {
+    "failures": 0,
+    "reading": "passes",
+    "cases_with_a_minimality_check": 8462,
+    "case_channel_evaluations": 18000
+  },
+  "c4": {
+    "failures": 0,
+    "reading": "holds on the sample",
+    "note": "the owner_caused arm admits only pairs of class owner_caused, so it is unchanged by construction; the check confirms the code path"
+  },
+  "baselines_of_e11": {
+    "evaluated": true,
+    "design": "docs/EXPERIMENT_INJECTION.md, section 8, entry of 2026-12-03",
+    "admits": {
+      "strict": [],
+      "no_zero_records": [
+        "T"
+      ],
+      "state_change": [
+        "T"
+      ],
+      "state_consistent": [
+        "S",
+        "T"
+      ]
+    },
+    "inputs": {
+      "records": 248422,
+      "records_without_a_value": 0,
+      "state_points": 486618,
+      "state_points_missing_from_the_cache": 0
+    },
+    "arms": {
+      "strict": {
+        "candidate_pairs_kept_by_class": {
+          "owner_caused": 426497,
+          "incomplete": 0,
+          "forged": 0,
+          "unresolved": 0
+        },
+        "raw": {
+          "pairs_between_active_eoas": 426497,
+          "owners_over_limit": 28,
+          "spenders_over_limit": 345,
+          "pairs_dropped_by_limit": 418616,
+          "pairs_kept": 7881,
+          "addresses": 10756,
+          "entities": 2965,
+          "entities_of_two": 2195,
+          "entities_of_three_to_ten": 704,
+          "entities_over_ten": 66,
+          "largest_entity": 409
+        }
+      },
+      "no_zero_records": {
+        "candidate_pairs_kept_by_class": {
+          "owner_caused": 438852,
+          "incomplete": 0,
+          "forged": 0,
+          "unresolved": 6944
+        },
+        "raw": {
+          "pairs_between_active_eoas": 445796,
+          "owners_over_limit": 35,
+          "spenders_over_limit": 471,
+          "pairs_dropped_by_limit": 435509,
+          "pairs_kept": 10287,
+          "addresses": 14603,
+          "entities": 4468,
+          "entities_of_two": 3344,
+          "entities_of_three_to_ten": 1044,
+          "entities_over_ten": 80,
+          "largest_entity": 409
+        }
+      },
+      "state_change": {
+        "candidate_pairs_kept_by_class": {
+          "owner_caused": 438674,
+          "incomplete": 0,
+          "forged": 0,
+          "unresolved": 3370
+        },
+        "raw": {
+          "pairs_between_active_eoas": 442044,
+          "owners_over_limit": 35,
+          "spenders_over_limit": 466,
+          "pairs_dropped_by_limit": 431778,
+          "pairs_kept": 10266,
+          "addresses": 14575,
+          "entities": 4461,
+          "entities_of_two": 3339,
+          "entities_of_three_to_ten": 1043,
+          "entities_over_ten": 79,
+          "largest_entity": 409
+        }
+      },
+      "state_consistent": {
+        "candidate_pairs_kept_by_class": {
+          "owner_caused": 461383,
+          "incomplete": 0,
+          "forged": 4880,
+          "unresolved": 5794
+        },
+        "raw": {
+          "pairs_between_active_eoas": 472057,
+          "owners_over_limit": 36,
+          "spenders_over_limit": 485,
+          "pairs_dropped_by_limit": 461371,
+          "pairs_kept": 10686,
+          "addresses": 15139,
+          "entities": 4618,
+          "entities_of_two": 3416,
+          "entities_of_three_to_ten": 1120,
+          "entities_over_ten": 82,
+          "largest_entity": 409
+        }
+      }
+    },
+    "spot_checks": 7200,
+    "spot_disagrees": 0,
+    "note": "descriptions without a reading; each arm receives the records of the injection prescribed for the raw arm that its rule admits"
+  },
+  "seconds": 1067.2,
+  "cases_file_sha256": "5b0d99c4dc032f3eb5c013db61c9da14b8c21a5106b59e1500896c029e168184",
+  "chain": "arbitrum-one",
+  "run_status": "of record",
+  "validation": {
+    "ok": true,
+    "checks": {
+      "every_case_evaluated_on_both_channels": true,
+      "baselines_local_agrees_with_full": true,
+      "baselines_spot_checked": true,
+      "baselines_every_state_point_cached": true,
+      "baselines_every_record_has_a_value": true,
+      "baselines_same_as_e11": true,
+      "same_pairs_as_the_attribution": true
+    }
+  },
+  "manifest": {
+    "scripts_sha256": {
+      "forged_record_fees.py": "2e6f2c6b9701f87367070775bba3e31b2b76a84c40cf8d01bdbf0b65d50d0edf",
+      "approval_attribution.py": "274d8a247fe3501d999957898abb30ef326fa95f0fed653b182f41c1dfeb14bc",
+      "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879",
+      "account_status.py": "d9915051a74cf77577ef441f6f280fee52b4101842996f1b32a09a8c93aa16c0",
+      "edge_provenance.py": "56399126c80ebdededa967612e04eab29a3fbb8e95a826bb835188a6aa848109",
+      "deposit_reuse.py": "b0f464a88c050342de87942e5266b77b00435d3deb83ccfb5a742d86edb789c0",
+      "injection.py": "e6dfd0717deb35bcb9cff4ca44cda27baf26ee1d717cd1923991ac14ed8fb6ae",
+      "defence_baselines.py": "367d4c0c6aced330ac17d8c82ff9b25368598b0cba07784473cb2ddeb2f55ee7"
+    },
+    "committed_on_forged_edges": {
+      "forged_record_fees.py": true,
+      "approval_attribution.py": true,
+      "self_authorization.py": true,
+      "account_status.py": true,
+      "edge_provenance.py": true,
+      "deposit_reuse.py": true
+    },
+    "forged_edges_tip": "613e45c607181b3e86037ab419863e4f6533b601",
+    "chain_dir": "/Volumes/Crucial X9/Rollups_paper/data/raw/hypersync_approvals/arbitrum-one",
+    "generated_utc": "2026-12-03T09:52:06Z",
+    "python": "3.11.13",
+    "numpy": "2.1.3",
+    "e11_artefact_sha256": "e3860e662988a64ae72481402e420104dc3c751b15b0f6fee5d15f18c67d23f5",
+    "state_cache_sha256": "396444d71d20cbb78916efd94da4fc22ba098dfde66e77550ff3e0c84082f979",
+    "formal_check_sha256": "2a6cadc60ed5ca628f4022d9b0dd1a786134752ebb975af6c37b734800d79cbb"
+  }
+}

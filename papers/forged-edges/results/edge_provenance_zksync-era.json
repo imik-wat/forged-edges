@@ -1,0 +1,199 @@
+{
+  "chain": "zksync-era",
+  "purpose": "share of the ERC-20 counterparty graph supported only by records that anyone could have written (theory_test.tex v3, prediction P3)",
+  "definitions": {
+    "bits": {
+      "1": "A_authored",
+      "2": "Z_zero",
+      "4": "C_counterfeit_exact",
+      "8": "D_counterfeit_decorated",
+      "16": "O_other",
+      "32": "OZ_other_zero"
+    },
+    "forged_only": "pair with a Z or C bit and no A bit",
+    "systemic": "first 3 address bytes zero",
+    "active_sender": "sender with >= 1 authored recipient"
+  },
+  "readings_fixed_in_advance": {
+    "fixed_on": "2026-11-16, before the first full run",
+    "large": "symbol-view forged-only pair share >= 0.05 OR share of active senders with a forged-only recipient >= 0.10",
+    "negligible": "symbol-view forged-only pair share < 0.01 AND share of active senders with a forged-only recipient < 0.02",
+    "intermediate": "otherwise"
+  },
+  "rows": {
+    "log_rows": 2222701031,
+    "nonempty_data": 2175681014,
+    "erc20": 2175681014,
+    "dirty_topics": 0,
+    "by_class": {
+      "A_authored": 435142582,
+      "Z_zero": 1540265,
+      "C_counterfeit_exact": 2128058,
+      "D_counterfeit_decorated": 40399848,
+      "O_other": 1695676163,
+      "OZ_other_zero": 794098
+    },
+    "dropped_systemic_by_class": {
+      "A_authored": 95565865,
+      "Z_zero": 285302,
+      "C_counterfeit_exact": 193352,
+      "D_counterfeit_decorated": 20295272,
+      "O_other": 1221902420,
+      "OZ_other_zero": 92868
+    },
+    "dropped_self_pair_by_class": {
+      "A_authored": 341140,
+      "Z_zero": 13511,
+      "C_counterfeit_exact": 68,
+      "D_counterfeit_decorated": 14513,
+      "O_other": 4702072,
+      "OZ_other_zero": 118027
+    },
+    "zero_registry_nonsystemic": 1254963,
+    "pair_records_written": 324436671
+  },
+  "pair_mask_histogram": {
+    "1": 44754570,
+    "2": 75482,
+    "3": 152888,
+    "4": 158510,
+    "5": 746,
+    "6": 126,
+    "7": 742,
+    "8": 6340480,
+    "9": 1144177,
+    "10": 280,
+    "11": 3296,
+    "12": 390956,
+    "13": 105,
+    "16": 103977486,
+    "17": 13318577,
+    "18": 12328,
+    "19": 120555,
+    "20": 61365,
+    "21": 1613,
+    "23": 83,
+    "24": 537988,
+    "25": 125537,
+    "26": 605,
+    "27": 3941,
+    "28": 35,
+    "29": 47,
+    "31": 1,
+    "32": 165586,
+    "33": 6422,
+    "34": 1283,
+    "35": 4029,
+    "37": 2,
+    "39": 3,
+    "40": 37,
+    "41": 13,
+    "43": 8,
+    "48": 39317,
+    "49": 17856,
+    "50": 722,
+    "51": 18231,
+    "53": 2,
+    "55": 7,
+    "56": 99,
+    "57": 459,
+    "58": 13,
+    "59": 471
+  },
+  "pairs": {
+    "distinct_directed_pairs": 171437079,
+    "with_authored_record": 59674381,
+    "zero_only": 90839,
+    "counterfeit_only_no_zero": 610866,
+    "forged_only": 701705,
+    "decorated_only": 6878604,
+    "long_tail_only": 104182389,
+    "allowlist_view": {
+      "pairs": 59765220,
+      "forged_only": 90839,
+      "forged_only_share": 0.0015199308226423328
+    },
+    "symbol_view": {
+      "pairs": 60376086,
+      "forged_only": 701705,
+      "forged_only_share": 0.011622234008345621
+    },
+    "raw_view": {
+      "pairs": 171437079,
+      "forged_only": 701705,
+      "forged_only_share": 0.004093076037535614
+    }
+  },
+  "senders": {
+    "senders_with_any_pair": 9806104,
+    "active_senders": 4826145,
+    "active_with_forged_only_recipient": 82226,
+    "active_with_zero_only_recipient": 53706,
+    "active_forged_at_least_authored": 9824,
+    "inactive_with_forged_only_recipient": 10049,
+    "share_active_with_forged_only_recipient": 0.017037614907964845,
+    "share_active_with_zero_only_recipient": 0.011128136431872644,
+    "share_active_forged_at_least_authored": 0.002035579121638492,
+    "forged_fraction_of_recipients_quantiles": {
+      "among": "active senders with a forged-only recipient",
+      "p10": 0.0625,
+      "p25": 0.1,
+      "p50": 0.16666666666666666,
+      "p75": 0.25,
+      "p90": 0.5
+    }
+  },
+  "reading": "intermediate",
+  "token_sets": {
+    "registry": [
+      "0x1d17cbcf0d6d143135ae902365d2e5e2a16538d4",
+      "0x3355df6d4c9c3035724fd0e3914de96a5a83aaf4",
+      "0x493257fd37edb34451f62edf8d2a0c418852ba4c",
+      "0x4b9eb6c0b6ea15176bbf62841c6b2a8a398cb656",
+      "0x5a7d6b2f92c77fad6ccabd7ee0624e64907eaf3e",
+      "0x5aea5775959fbc2557cc8789bc1bf90a239d9a91",
+      "0xbbeb516fb02a01611cbbe0453fe3c580d7281011"
+    ],
+    "exact_impersonators": 31,
+    "decorated_impersonators": 624
+  },
+  "scope": {
+    "chunks_scanned": 15,
+    "chunks_skipped_incomplete": [],
+    "limit_chunks": null,
+    "partitions": 128,
+    "batch_rows": 1000000,
+    "workers": 4,
+    "systemic_bytes": 3
+  },
+  "wall_seconds": {
+    "pass1": 686.0,
+    "pass2": 35.3,
+    "total": 721.3
+  },
+  "manifest": {
+    "script": "papers/forged-edges/scripts/edge_provenance.py",
+    "script_sha256": "56399126c80ebdededa967612e04eab29a3fbb8e95a826bb835188a6aa848109",
+    "git_head": "becca2af25751074fd34d97aa545505e557a0c22",
+    "git_note": "the script itself is untracked at the time of the run",
+    "chain_dir": "/Volumes/Crucial X9/Rollups_paper/data/raw/hypersync/zksync-era",
+    "logs_files": 15,
+    "generated_utc": "2026-11-16T13:22:36Z",
+    "python": "3.11.13",
+    "numpy": "2.1.3"
+  },
+  "validation": {
+    "against": "zksync-era_detection.json",
+    "V1_total_erc20": {
+      "this_run": 2175681014,
+      "published": 2175681014,
+      "match": true
+    },
+    "V2_zero_registry_nonsystemic": {
+      "this_run": 1254963,
+      "published": 1254963,
+      "match": true
+    },
+    "ok": true
+  }
+}

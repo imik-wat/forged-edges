@@ -1,0 +1,116 @@
+{
+ "post_hoc": true,
+ "note": "description added after the results of record were read; no reading",
+ "tokens": [
+  {
+   "token": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+   "symbol": "USDT",
+   "forged_records": 34028,
+   "pairs_returned": 14995,
+   "reading": "small",
+   "shares": {
+    "pairs": 0.004758418740849195,
+    "addresses": 0.0053285968028419185,
+    "entities": 0.009554140127388535
+   }
+  },
+  {
+   "token": "0x7f5c764cbc14f9669b88837ca1490cca17c31607",
+   "symbol": "USDC.E",
+   "forged_records": 16127,
+   "pairs_returned": 13838,
+   "reading": "small",
+   "shares": {
+    "pairs": 0.002562225475841874,
+    "addresses": 0.002537427048972342,
+    "entities": 0.0023923444976076554
+   }
+  },
+  {
+   "token": "0x4200000000000000000000000000000000000042",
+   "symbol": "OP",
+   "forged_records": 6859,
+   "pairs_returned": 1907,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.005856515373352855,
+    "addresses": 0.0065973103273280894,
+    "entities": 0.011146496815286623
+   }
+  },
+  {
+   "token": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+   "symbol": "WBTC",
+   "forged_records": 246,
+   "pairs_returned": 137,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.006588579795021962,
+    "addresses": 0.007358538442019792,
+    "entities": 0.010358565737051793
+   }
+  },
+  {
+   "token": "0x01bff41798a0bcf287b996046ca68b395dbc1071",
+   "symbol": "USDT0",
+   "forged_records": 202,
+   "pairs_returned": 119,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.006588579795021962,
+    "addresses": 0.007358538442019792,
+    "entities": 0.010358565737051793
+   }
+  }
+ ],
+ "accounts_changing_the_reading": {
+  "count": 10,
+  "of": 18,
+  "pairs_returned": [
+   4,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "readings": [
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small",
+   "small"
+  ]
+ },
+ "forged_pairs": 30797,
+ "chain": "optimism",
+ "window": {
+  "blocks": [
+   0,
+   155265270
+  ]
+ },
+ "validation": {
+  "ok": true,
+  "reproduces": "reference_optimism_w0-155265270.json"
+ },
+ "manifest": {
+  "frame_sha256": "38ce7db4900890417f4f3f92b5dbfb32e8da5b58ae33be5a9af5a1d7e8175578",
+  "record_sha256": "3f6e92a9cce3792b0a12dfcd2b1d7f24ea3c44d91fce290d93e82d78c364ecd8",
+  "code_sha256": {
+   "reference_groups.py": "ecc4948fcb055f16295c5bb31107b78cfaaf04d7ed7d4e22a41e71541329b178",
+   "reference_checks.py": "63e433f61d99ac68ab43a03f467fd0b79c98db889f8e8f5cc1fb547a7a460305"
+  },
+  "generated_utc": "2026-12-04T18:46:50Z"
+ },
+ "seconds": 0.7
+}

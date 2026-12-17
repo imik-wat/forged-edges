@@ -1,0 +1,120 @@
+{
+ "units": 7,
+ "answers_each": 42,
+ "answers_agreeing": 42,
+ "disagreements": [],
+ "by_question": {
+  "Q1": {
+   "A": {
+    "yes": 4,
+    "no": 1,
+    "unclear": 2
+   },
+   "B": {
+    "yes": 4,
+    "no": 1,
+    "unclear": 2
+   },
+   "units_agreeing": 7,
+   "agreed": {
+    "yes": 4,
+    "no": 1,
+    "unclear": 2
+   }
+  },
+  "Q2": {
+   "A": {
+    "yes": 0,
+    "no": 5,
+    "unclear": 2
+   },
+   "B": {
+    "yes": 0,
+    "no": 5,
+    "unclear": 2
+   },
+   "units_agreeing": 7,
+   "agreed": {
+    "yes": 0,
+    "no": 5,
+    "unclear": 2
+   }
+  },
+  "Q3": {
+   "A": {
+    "yes": 4,
+    "no": 1,
+    "unclear": 2
+   },
+   "B": {
+    "yes": 4,
+    "no": 1,
+    "unclear": 2
+   },
+   "units_agreeing": 7,
+   "agreed": {
+    "yes": 4,
+    "no": 1,
+    "unclear": 2
+   }
+  },
+  "Q4": {
+   "A": {
+    "yes": 2,
+    "no": 3,
+    "unclear": 2
+   },
+   "B": {
+    "yes": 2,
+    "no": 3,
+    "unclear": 2
+   },
+   "units_agreeing": 7,
+   "agreed": {
+    "yes": 2,
+    "no": 3,
+    "unclear": 2
+   }
+  },
+  "Q5": {
+   "A": {
+    "yes": 1,
+    "no": 4,
+    "unclear": 2
+   },
+   "B": {
+    "yes": 1,
+    "no": 4,
+    "unclear": 2
+   },
+   "units_agreeing": 7,
+   "agreed": {
+    "yes": 1,
+    "no": 4,
+    "unclear": 2
+   }
+  },
+  "Q6": {
+   "A": {
+    "yes": 5,
+    "no": 0,
+    "unclear": 2
+   },
+   "B": {
+    "yes": 5,
+    "no": 0,
+    "unclear": 2
+   },
+   "units_agreeing": 7,
+   "agreed": {
+    "yes": 5,
+    "no": 0,
+    "unclear": 2
+   }
+  }
+ },
+ "units_from_sourcify": {
+  "A": 4,
+  "B": 4
+ }
+}

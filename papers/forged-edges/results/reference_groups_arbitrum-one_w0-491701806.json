@@ -1,0 +1,106 @@
+{
+ "post_hoc": true,
+ "note": "description added after the results of record were read; no reading",
+ "tokens": [
+  {
+   "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+   "symbol": "ARB",
+   "forged_records": 2737,
+   "pairs_returned": 2342,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.03177570093457944,
+    "addresses": 0.02771362586605081,
+    "entities": 0.023537033038220686
+   }
+  },
+  {
+   "token": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+   "symbol": "USDT0",
+   "forged_records": 3855,
+   "pairs_returned": 2327,
+   "reading": "small",
+   "shares": {
+    "pairs": 0.0023377594913035348,
+    "addresses": 0.0023763944814839265,
+    "entities": 0.006264852019874703
+   }
+  },
+  {
+   "token": "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8",
+   "symbol": "USDC.E",
+   "forged_records": 217,
+   "pairs_returned": 180,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.033706816059757234,
+    "addresses": 0.029405947122041275,
+    "entities": 0.025884383088869714
+   }
+  },
+  {
+   "token": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+   "symbol": "WBTC",
+   "forged_records": 38,
+   "pairs_returned": 31,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.032903346419891566,
+    "addresses": 0.028903259865382076,
+    "entities": 0.026957084321759757
+   }
+  },
+  {
+   "token": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+   "symbol": "WETH",
+   "forged_records": 14,
+   "pairs_returned": 13,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.033809657233585505,
+    "addresses": 0.029675547348984435,
+    "entities": 0.026957084321759757
+   }
+  },
+  {
+   "token": "0xf97f4df75117a78c1a5a0dbb814af92458539fb4",
+   "symbol": "LINK",
+   "forged_records": 2,
+   "pairs_returned": 2,
+   "reading": "moves",
+   "shares": {
+    "pairs": 0.03381281524378853,
+    "addresses": 0.029677504451625668,
+    "entities": 0.02738249245364381
+   }
+  }
+ ],
+ "accounts_changing_the_reading": {
+  "count": 0,
+  "of": 140,
+  "pairs_returned": [],
+  "readings": []
+ },
+ "forged_pairs": 4880,
+ "chain": "arbitrum-one",
+ "window": {
+  "blocks": [
+   0,
+   491701806
+  ]
+ },
+ "validation": {
+  "ok": true,
+  "reproduces": "reference_arbitrum-one_w0-491701806.json"
+ },
+ "manifest": {
+  "frame_sha256": "089bbe1eafa86e671331128eade8841f4b21ffbf4fe9b650ec5374b8f56a9107",
+  "record_sha256": "7d7250b40d1217dab805c4c335f03134353d8dbb6fb7efea9d1ae748485dbbad",
+  "code_sha256": {
+   "reference_groups.py": "ecc4948fcb055f16295c5bb31107b78cfaaf04d7ed7d4e22a41e71541329b178",
+   "reference_checks.py": "63e433f61d99ac68ab43a03f467fd0b79c98db889f8e8f5cc1fb547a7a460305"
+  },
+  "generated_utc": "2026-12-04T18:46:49Z"
+ },
+ "seconds": 4.9
+}

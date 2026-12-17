@@ -1,0 +1,543 @@
+{
+  "chain": "optimism",
+  "question": "how do the attribution's findings change when the degree limit of the self-authorization heuristic is 5, 20 or 50 instead of 10",
+  "readings": {
+    "at_each_limit": "as approval_attribution.py: lower bound raw_vs_no_forged, upper bound raw_vs_owner_caused, the comparison rule of self_authorization.py, its verdict",
+    "across_limits": {
+      "does not depend on the limit": "the verdict is the same at L = 5, 10, 20 and 50",
+      "depends on the limit": "otherwise; the limits at which the lower bound reads moves are named"
+    },
+    "gate_g1": "fixed at L = 10 and not read again here",
+    "fixed": "2026-11-23, after the attribution artefacts of record at L = 10 had been read, before any count at another limit was computed",
+    "not_independent_of_the_data": "fixed after the attribution of record at the limit of ten had been read on both chains"
+  },
+  "limits": [
+    5,
+    10,
+    20,
+    50
+  ],
+  "limit_of_record": 10,
+  "window": {
+    "blocks": [
+      0,
+      155265270
+    ],
+    "chunks_used": 156,
+    "chunks_completed_on_disk": 156,
+    "corpus_complete": true,
+    "limited_to_chunks": null
+  },
+  "labels": {
+    "exchanges": 328,
+    "source": "dune",
+    "addresses": 4957,
+    "pinned": {
+      "source": "https://github.com/duneanalytics/spellbook",
+      "commit": "e5f9ff909fb2ca8d0e33f3f0b7035d4d567e7901",
+      "fetched_utc": "2026-11-16T15:18:40Z",
+      "sha256": {
+        "cex_evms_addresses.sql": "9e93064f65b368edf3a7c94faa54bb05dc5a2b0210093bbd27773b4dc5fe551f",
+        "cex_deposit_addresses.sql": "23aa83119d3e97c2f3ba6c347b680a9b3fc6e6c177d5826ab808491960e96509"
+      }
+    }
+  },
+  "candidates": {
+    "pairs": 138725,
+    "addresses": 138207,
+    "with_a_positive_registry_record": 58985,
+    "without": 79740,
+    "without_and_no_record_found": 0
+  },
+  "records": {
+    "rows": 118645,
+    "receipt_does_not_contain_the_record": 0,
+    "by_class": {
+      "registry_positive": 0,
+      "owner_sent": 48466,
+      "allowance_spent": 0,
+      "stranger_zero_transfer": 60866,
+      "emitter_controlled": 9272,
+      "unexplained": 41,
+      "no_receipt": 0
+    }
+  },
+  "receipts": {
+    "transactions": 118533,
+    "from_cache": 118533,
+    "fetched": 0,
+    "by_endpoint": {},
+    "missing": 0
+  },
+  "pairs": {
+    "owner_caused": 106278,
+    "incomplete": 0,
+    "forged": 30797,
+    "unresolved": 1650
+  },
+  "at_limit": {
+    "5": {
+      "limit": 5,
+      "arms": {
+        "raw": {
+          "pairs_between_active_eoas": 138725,
+          "owners_over_limit": 42,
+          "spenders_over_limit": 254,
+          "pairs_dropped_by_limit": 136734,
+          "pairs_kept": 1991,
+          "addresses": 3140,
+          "entities": 1183,
+          "entities_of_two": 822,
+          "entities_of_three_to_ten": 358,
+          "entities_over_ten": 3,
+          "largest_entity": 37
+        },
+        "no_forged": {
+          "pairs_between_active_eoas": 107928,
+          "owners_over_limit": 41,
+          "spenders_over_limit": 252,
+          "pairs_dropped_by_limit": 105950,
+          "pairs_kept": 1978,
+          "addresses": 3117,
+          "entities": 1173,
+          "entities_of_two": 815,
+          "entities_of_three_to_ten": 355,
+          "entities_over_ten": 3,
+          "largest_entity": 37
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106278,
+          "owners_over_limit": 22,
+          "spenders_over_limit": 237,
+          "pairs_dropped_by_limit": 104397,
+          "pairs_kept": 1881,
+          "addresses": 2989,
+          "entities": 1132,
+          "entities_of_two": 791,
+          "entities_of_three_to_ten": 338,
+          "entities_over_ten": 3,
+          "largest_entity": 37
+        }
+      },
+      "comparisons": {
+        "raw_vs_no_forged": {
+          "pairs_only_in_first": 18,
+          "pairs_only_in_second": 5,
+          "pairs_in_both": 1973,
+          "pairs_differing_share": 0.011523046092184368,
+          "addresses_only_in_first": 29,
+          "addresses_only_in_second": 6,
+          "addresses_in_both": 3111,
+          "addresses_differing_share": 0.01112523839796567,
+          "entities_first": 1183,
+          "entities_second": 1173,
+          "entities_identical": 1171,
+          "entities_differing_share": 0.01181434599156118,
+          "common_addresses_changing_entity": 0,
+          "common_addresses_changing_entity_share": 0.0,
+          "first_entities_joining_several_second_entities": 0,
+          "second_entities_joining_several_first_entities": 0,
+          "reading": "moves"
+        },
+        "raw_vs_owner_caused": {
+          "pairs_only_in_first": 130,
+          "pairs_only_in_second": 20,
+          "pairs_in_both": 1861,
+          "pairs_differing_share": 0.07458975634012929,
+          "addresses_only_in_first": 172,
+          "addresses_only_in_second": 21,
+          "addresses_in_both": 2968,
+          "addresses_differing_share": 0.061056627649478015,
+          "entities_first": 1183,
+          "entities_second": 1132,
+          "entities_identical": 1105,
+          "entities_differing_share": 0.08677685950413223,
+          "common_addresses_changing_entity": 5,
+          "common_addresses_changing_entity_share": 0.0016846361185983828,
+          "first_entities_joining_several_second_entities": 1,
+          "second_entities_joining_several_first_entities": 0,
+          "reading": "moves"
+        }
+      },
+      "forged_pairs": {
+        "pairs": 30797,
+        "kept_in_raw": 18,
+        "removed_because_the_spender_is_over_the_limit": 30779,
+        "removed_because_only_the_owner_is_over_the_limit": 0
+      },
+      "effects": {
+        "pairs_removed_from_the_output_by_forged_pairs": 5,
+        "of_which_owner_caused": 5,
+        "raw_entities_holding_several_no_forged_entities": 0,
+        "forged_pairs_in_the_raw_output": 18
+      },
+      "unresolved_pairs": {
+        "pairs": 1650,
+        "in_the_raw_output": 112
+      },
+      "reading_lower_bound": "moves",
+      "reading_upper_bound": "moves",
+      "verdict": "moves"
+    },
+    "10": {
+      "limit": 10,
+      "arms": {
+        "raw": {
+          "pairs_between_active_eoas": 138725,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 165,
+          "pairs_dropped_by_limit": 135993,
+          "pairs_kept": 2732,
+          "addresses": 3941,
+          "entities": 1254,
+          "entities_of_two": 812,
+          "entities_of_three_to_ten": 419,
+          "entities_over_ten": 23,
+          "largest_entity": 37
+        },
+        "no_forged": {
+          "pairs_between_active_eoas": 107928,
+          "owners_over_limit": 13,
+          "spenders_over_limit": 163,
+          "pairs_dropped_by_limit": 105214,
+          "pairs_kept": 2714,
+          "addresses": 3912,
+          "entities": 1243,
+          "entities_of_two": 805,
+          "entities_of_three_to_ten": 415,
+          "entities_over_ten": 23,
+          "largest_entity": 37
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106278,
+          "owners_over_limit": 10,
+          "spenders_over_limit": 148,
+          "pairs_dropped_by_limit": 103685,
+          "pairs_kept": 2593,
+          "addresses": 3769,
+          "entities": 1201,
+          "entities_of_two": 780,
+          "entities_of_three_to_ten": 399,
+          "entities_over_ten": 22,
+          "largest_entity": 37
+        }
+      },
+      "comparisons": {
+        "raw_vs_no_forged": {
+          "pairs_only_in_first": 18,
+          "pairs_only_in_second": 0,
+          "pairs_in_both": 2714,
+          "pairs_differing_share": 0.006588579795021962,
+          "addresses_only_in_first": 29,
+          "addresses_only_in_second": 0,
+          "addresses_in_both": 3912,
+          "addresses_differing_share": 0.007358538442019792,
+          "entities_first": 1254,
+          "entities_second": 1243,
+          "entities_identical": 1242,
+          "entities_differing_share": 0.010358565737051793,
+          "common_addresses_changing_entity": 0,
+          "common_addresses_changing_entity_share": 0.0,
+          "first_entities_joining_several_second_entities": 0,
+          "second_entities_joining_several_first_entities": 0,
+          "reading": "moves"
+        },
+        "raw_vs_owner_caused": {
+          "pairs_only_in_first": 199,
+          "pairs_only_in_second": 60,
+          "pairs_in_both": 2533,
+          "pairs_differing_share": 0.09276504297994269,
+          "addresses_only_in_first": 231,
+          "addresses_only_in_second": 59,
+          "addresses_in_both": 3710,
+          "addresses_differing_share": 0.0725,
+          "entities_first": 1254,
+          "entities_second": 1201,
+          "entities_identical": 1159,
+          "entities_differing_share": 0.10570987654320987,
+          "common_addresses_changing_entity": 36,
+          "common_addresses_changing_entity_share": 0.009703504043126684,
+          "first_entities_joining_several_second_entities": 2,
+          "second_entities_joining_several_first_entities": 0,
+          "reading": "moves"
+        }
+      },
+      "forged_pairs": {
+        "pairs": 30797,
+        "kept_in_raw": 18,
+        "removed_because_the_spender_is_over_the_limit": 30779,
+        "removed_because_only_the_owner_is_over_the_limit": 0
+      },
+      "effects": {
+        "pairs_removed_from_the_output_by_forged_pairs": 0,
+        "of_which_owner_caused": 0,
+        "raw_entities_holding_several_no_forged_entities": 0,
+        "forged_pairs_in_the_raw_output": 18
+      },
+      "unresolved_pairs": {
+        "pairs": 1650,
+        "in_the_raw_output": 181
+      },
+      "reading_lower_bound": "moves",
+      "reading_upper_bound": "moves",
+      "verdict": "moves"
+    },
+    "20": {
+      "limit": 20,
+      "arms": {
+        "raw": {
+          "pairs_between_active_eoas": 138725,
+          "owners_over_limit": 7,
+          "spenders_over_limit": 109,
+          "pairs_dropped_by_limit": 135070,
+          "pairs_kept": 3655,
+          "addresses": 4818,
+          "entities": 1288,
+          "entities_of_two": 808,
+          "entities_of_three_to_ten": 408,
+          "entities_over_ten": 72,
+          "largest_entity": 47
+        },
+        "no_forged": {
+          "pairs_between_active_eoas": 107928,
+          "owners_over_limit": 7,
+          "spenders_over_limit": 107,
+          "pairs_dropped_by_limit": 104291,
+          "pairs_kept": 3637,
+          "addresses": 4789,
+          "entities": 1277,
+          "entities_of_two": 801,
+          "entities_of_three_to_ten": 404,
+          "entities_over_ten": 72,
+          "largest_entity": 47
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106278,
+          "owners_over_limit": 5,
+          "spenders_over_limit": 98,
+          "pairs_dropped_by_limit": 102859,
+          "pairs_kept": 3419,
+          "addresses": 4617,
+          "entities": 1238,
+          "entities_of_two": 777,
+          "entities_of_three_to_ten": 391,
+          "entities_over_ten": 70,
+          "largest_entity": 41
+        }
+      },
+      "comparisons": {
+        "raw_vs_no_forged": {
+          "pairs_only_in_first": 18,
+          "pairs_only_in_second": 0,
+          "pairs_in_both": 3637,
+          "pairs_differing_share": 0.004924760601915185,
+          "addresses_only_in_first": 29,
+          "addresses_only_in_second": 0,
+          "addresses_in_both": 4789,
+          "addresses_differing_share": 0.006019095060190951,
+          "entities_first": 1288,
+          "entities_second": 1277,
+          "entities_identical": 1276,
+          "entities_differing_share": 0.01008533747090768,
+          "common_addresses_changing_entity": 0,
+          "common_addresses_changing_entity_share": 0.0,
+          "first_entities_joining_several_second_entities": 0,
+          "second_entities_joining_several_first_entities": 0,
+          "reading": "moves"
+        },
+        "raw_vs_owner_caused": {
+          "pairs_only_in_first": 326,
+          "pairs_only_in_second": 90,
+          "pairs_in_both": 3329,
+          "pairs_differing_share": 0.11108144192256342,
+          "addresses_only_in_first": 294,
+          "addresses_only_in_second": 93,
+          "addresses_in_both": 4524,
+          "addresses_differing_share": 0.07880268784361637,
+          "entities_first": 1288,
+          "entities_second": 1238,
+          "entities_identical": 1180,
+          "entities_differing_share": 0.12332838038632987,
+          "common_addresses_changing_entity": 62,
+          "common_addresses_changing_entity_share": 0.013704686118479222,
+          "first_entities_joining_several_second_entities": 2,
+          "second_entities_joining_several_first_entities": 1,
+          "reading": "moves"
+        }
+      },
+      "forged_pairs": {
+        "pairs": 30797,
+        "kept_in_raw": 18,
+        "removed_because_the_spender_is_over_the_limit": 30779,
+        "removed_because_only_the_owner_is_over_the_limit": 0
+      },
+      "effects": {
+        "pairs_removed_from_the_output_by_forged_pairs": 0,
+        "of_which_owner_caused": 0,
+        "raw_entities_holding_several_no_forged_entities": 0,
+        "forged_pairs_in_the_raw_output": 18
+      },
+      "unresolved_pairs": {
+        "pairs": 1650,
+        "in_the_raw_output": 308
+      },
+      "reading_lower_bound": "moves",
+      "reading_upper_bound": "moves",
+      "verdict": "moves"
+    },
+    "50": {
+      "limit": 50,
+      "arms": {
+        "raw": {
+          "pairs_between_active_eoas": 138725,
+          "owners_over_limit": 5,
+          "spenders_over_limit": 55,
+          "pairs_dropped_by_limit": 133398,
+          "pairs_kept": 5327,
+          "addresses": 6450,
+          "entities": 1289,
+          "entities_of_two": 800,
+          "entities_of_three_to_ten": 392,
+          "entities_over_ten": 97,
+          "largest_entity": 184
+        },
+        "no_forged": {
+          "pairs_between_active_eoas": 107928,
+          "owners_over_limit": 5,
+          "spenders_over_limit": 53,
+          "pairs_dropped_by_limit": 102619,
+          "pairs_kept": 5309,
+          "addresses": 6421,
+          "entities": 1278,
+          "entities_of_two": 793,
+          "entities_of_three_to_ten": 388,
+          "entities_over_ten": 97,
+          "largest_entity": 184
+        },
+        "owner_caused": {
+          "pairs_between_active_eoas": 106278,
+          "owners_over_limit": 4,
+          "spenders_over_limit": 50,
+          "pairs_dropped_by_limit": 101381,
+          "pairs_kept": 4897,
+          "addresses": 6102,
+          "entities": 1246,
+          "entities_of_two": 775,
+          "entities_of_three_to_ten": 379,
+          "entities_over_ten": 92,
+          "largest_entity": 175
+        }
+      },
+      "comparisons": {
+        "raw_vs_no_forged": {
+          "pairs_only_in_first": 18,
+          "pairs_only_in_second": 0,
+          "pairs_in_both": 5309,
+          "pairs_differing_share": 0.003379012577435705,
+          "addresses_only_in_first": 29,
+          "addresses_only_in_second": 0,
+          "addresses_in_both": 6421,
+          "addresses_differing_share": 0.004496124031007752,
+          "entities_first": 1289,
+          "entities_second": 1278,
+          "entities_identical": 1277,
+          "entities_differing_share": 0.010077519379844961,
+          "common_addresses_changing_entity": 0,
+          "common_addresses_changing_entity_share": 0.0,
+          "first_entities_joining_several_second_entities": 0,
+          "second_entities_joining_several_first_entities": 0,
+          "reading": "moves"
+        },
+        "raw_vs_owner_caused": {
+          "pairs_only_in_first": 479,
+          "pairs_only_in_second": 49,
+          "pairs_in_both": 4848,
+          "pairs_differing_share": 0.09821428571428571,
+          "addresses_only_in_first": 396,
+          "addresses_only_in_second": 48,
+          "addresses_in_both": 6054,
+          "addresses_differing_share": 0.06832871652816251,
+          "entities_first": 1289,
+          "entities_second": 1246,
+          "entities_identical": 1181,
+          "entities_differing_share": 0.1277695716395864,
+          "common_addresses_changing_entity": 302,
+          "common_addresses_changing_entity_share": 0.04988437396762471,
+          "first_entities_joining_several_second_entities": 3,
+          "second_entities_joining_several_first_entities": 0,
+          "reading": "moves"
+        }
+      },
+      "forged_pairs": {
+        "pairs": 30797,
+        "kept_in_raw": 18,
+        "removed_because_the_spender_is_over_the_limit": 30779,
+        "removed_because_only_the_owner_is_over_the_limit": 0
+      },
+      "effects": {
+        "pairs_removed_from_the_output_by_forged_pairs": 0,
+        "of_which_owner_caused": 0,
+        "raw_entities_holding_several_no_forged_entities": 0,
+        "forged_pairs_in_the_raw_output": 18
+      },
+      "unresolved_pairs": {
+        "pairs": 1650,
+        "in_the_raw_output": 461
+      },
+      "reading_lower_bound": "moves",
+      "reading_upper_bound": "moves",
+      "verdict": "moves"
+    }
+  },
+  "across_limits": {
+    "verdicts": {
+      "5": "moves",
+      "10": "moves",
+      "20": "moves",
+      "50": "moves"
+    },
+    "lower_bound_moves_at": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "reading": "does not depend on the limit"
+  },
+  "seconds": 331.1,
+  "run_status": "of record",
+  "validation": {
+    "ok": true,
+    "checks": {
+      "limits_include_the_limit_of_record": true,
+      "limits_are_those_of_the_plan": true,
+      "pair_classes_add_up": true,
+      "every_pair_has_a_record": true,
+      "no_receipt_missing": true,
+      "every_receipt_contains_its_record": true,
+      "arms_nested": true,
+      "pairs_kept_within_candidates": true,
+      "forged_pairs_add_up": true,
+      "equal_to_the_attribution_at_the_limit_of_ten": true
+    },
+    "attribution": "compared with the attribution artefact of the same window"
+  },
+  "manifest": {
+    "scripts_sha256": {
+      "self_authorization.py": "2a217fd80fc1378079d122f09bc8d05841d4f3538551bf562e762b5b6737c380",
+      "account_status.py": "8aaaf0ab55c1d9312de0fff1f892df09a2a3a165756137ac655f9306a02a80a5",
+      "fetch_approvals.py": "595e4a74e1197e656e0e3957b1a222981e44841c1ed2b84a0ff72ade46ac2ec2",
+      "fetch_approvals_rpc.py": "eab4e6f7093c6fd1f9670f8404e40fb9875a3bf3786dcf7f4b0fbe8fc316ff71",
+      "edge_provenance.py": "56399126c80ebdededa967612e04eab29a3fbb8e95a826bb835188a6aa848109",
+      "deposit_reuse.py": "b0f464a88c050342de87942e5266b77b00435d3deb83ccfb5a742d86edb789c0",
+      "approval_attribution.py": "078a15575a7ef5d35126f1b6967535efc8115e1fca277ec7fc74fa420bb2d184",
+      "limit_sensitivity.py": "5f43f5d81191de1c833104a64e4a5162436589931288a4dbdef70e952999789b"
+    },
+    "git_head": "3db67d2f91b4899931e7844e59935a2bf43bf990",
+    "git_note": "the scripts are untracked at the time of the run",
+    "chain_dir": "/Volumes/Crucial X9/Rollups_paper/data/raw/hypersync_approvals/optimism",
+    "generated_utc": "2026-11-23T11:14:17Z",
+    "python": "3.11.13",
+    "numpy": "2.1.3"
+  }
+}

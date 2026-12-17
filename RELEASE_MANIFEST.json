@@ -1,0 +1,1460 @@
+{
+ "files": {
+  "analysis/config/tokens.json": {
+   "sha256": "626488b4eeb57c1c4579952fd915f6906c2e16e0d300ce5bdb5c535f75b5580f",
+   "bytes": 11449,
+   "why": "read by analysis/src/registry.py"
+  },
+  "analysis/src/__init__.py": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "why": "imported by papers/forged-edges/scripts/pair_records.py"
+  },
+  "analysis/src/dataio.py": {
+   "sha256": "36a6499ce521b46d56ee3c17450ac062f34a28ec095cb2deaf2545d7d95e24a5",
+   "bytes": 5985,
+   "why": "imported by papers/forged-edges/scripts/self_authorization.py"
+  },
+  "analysis/src/fetch_hypersync.py": {
+   "sha256": "35b57236a5dac79c6dfc644712a89c4cd6a2a2e0264bfc418104192540e7e63d",
+   "bytes": 6544,
+   "why": "imported by papers/forged-edges/scripts/fetch_approvals_rpc.py"
+  },
+  "analysis/src/fetch_hypersync_tx.py": {
+   "sha256": "e56bbf3752d8e6a2d777f2f737916dfcccaa8d9eb1e25b8d918cf9c41dfb0fe2",
+   "bytes": 20860,
+   "why": "imported by papers/forged-edges/scripts/pair_records.py"
+  },
+  "analysis/src/heuristic.py": {
+   "sha256": "7b95fb942d84b772b2aaf6c0c84e53ab0b388c66bbbbad9752c83957e1109684",
+   "bytes": 9715,
+   "why": "imported by papers/forged-edges/scripts/forged_senders.py"
+  },
+  "analysis/src/registry.py": {
+   "sha256": "76c1fceb0622b86115cf62326d7e8d6ab8540e2b7acbce5c4c2d4c8fbdc51326",
+   "bytes": 6420,
+   "why": "imported by papers/forged-edges/verification/rederive_undecided.py"
+  },
+  "analysis/src/token_meta.py": {
+   "sha256": "c0b6c28b86a31a2ba50f1631ebd16ca970f6bb8204c52f59c3ef916435d7ef3a",
+   "bytes": 13796,
+   "why": "imported by papers/forged-edges/scripts/account_status.py"
+  },
+  "papers/forged-edges/config/tokens_eth.SOURCE.json": {
+   "sha256": "342431fa4bb9c83023c6abe37420a3b04530f1b3edb6377bb71be77795b7c475",
+   "bytes": 664,
+   "why": "the Ethereum registry and its source"
+  },
+  "papers/forged-edges/config/tokens_eth.json": {
+   "sha256": "0cedef908aa6a4604d038d1cd832b31526619adac90f987d29e0ff1c3ae3b032",
+   "bytes": 2730,
+   "why": "the Ethereum registry and its source"
+  },
+  "papers/forged-edges/data/labels/dune-spellbook/SOURCE.json": {
+   "sha256": "0d16c852a4bd683ff1e55440fe659c8a2fbb1fdb35593e2263e2e047c8c67a79",
+   "bytes": 353,
+   "why": "pin of a label list (the list is not shipped)"
+  },
+  "papers/forged-edges/data/labels/eth-labels/SOURCE.json": {
+   "sha256": "434732c93bcafe74adb5ab3df2f75bc95a43cb2f42b3d576a9ee3591614eb2cf",
+   "bytes": 256,
+   "why": "pin of a label list (the list is not shipped)"
+  },
+  "papers/forged-edges/data/labels/etherscan-labels/SOURCE.json": {
+   "sha256": "d3f41ca9eb15d3fa376ea4b221fd5b9d2594747ba58da86705a0140dc2c00f4e",
+   "bytes": 601,
+   "why": "pin of a label list (the list is not shipped)"
+  },
+  "papers/forged-edges/data/labels/hop/SOURCE.json": {
+   "sha256": "b2e5f417ea679b593b0cf24428a170087f82873a31c53d4c82071d357d9ad8c3",
+   "bytes": 579,
+   "why": "pin of a label list (the list is not shipped)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_BREADTH.md": {
+   "sha256": "75b086a0ffb5383ca4b0a48fd1d03ab2ad8aa1fc11b20070b685513a186e9058",
+   "bytes": 27055,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_BREADTH.md.ots": {
+   "sha256": "a902876f7f0ae00614f8461618268c161be240faabbd4f69a941b2f8c54b6d56",
+   "bytes": 4053,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_BREADTH.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_BREADTH.md.v1.ots": {
+   "sha256": "cdb869c46c28b2b3a328b9bdc88323dfd7fdf3e05be8b249e748db75ae99cc0e",
+   "bytes": 1841,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_BREADTH.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_BREADTH.md.v2.ots": {
+   "sha256": "8794ba1b9288d76b720e5ee6d0f14e4d34919a5c3793b2542094b3c588a4f87c",
+   "bytes": 2772,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_BREADTH.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_BREADTH.md.v3.ots": {
+   "sha256": "64149807197b881b92d93eefddf94aa811420f5cab65bc5a7cbf30d7625121d6",
+   "bytes": 1807,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_BREADTH.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_CONTROLS.md": {
+   "sha256": "b5c165d96ee979d29b0bb34c504659bdc05e822e8c8c780b81207270c54087d6",
+   "bytes": 6650,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_CONTROLS.md.ots": {
+   "sha256": "c99b6dbeecacbad3a6f86ab3db0bb05215e55fef9ba4ed3d95ed0a6a09158f54",
+   "bytes": 5126,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_CONTROLS.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_CONTROLS.md.v1.ots": {
+   "sha256": "9453ea3443fa41286e57acfa1df2d87e0430d7ce5c6c53dc71b1de0b7db7f042",
+   "bytes": 5301,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_CONTROLS.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_ETHEREUM.md": {
+   "sha256": "84663cb0500d0e90dc2d4bcb245e6d88f395720fe23ed9ea29c82a5ed2af92fe",
+   "bytes": 14685,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_ETHEREUM.md.ots": {
+   "sha256": "a842a6400dd0c4327a4ada4fae250218f15e6d1a08c50b2dd956ad857c6ecf7a",
+   "bytes": 4055,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_ETHEREUM.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_ETHEREUM.md.v1.ots": {
+   "sha256": "defbea73910df3ae4000fdeed6a1b080d8764890add4032a07c49ea9ffddf227",
+   "bytes": 1946,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_ETHEREUM.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_FOLLOWUP.md": {
+   "sha256": "ef2217453d14e62e4fdd4fe242eb830efb5fab78c88b3848d965bf6cf25f6eb0",
+   "bytes": 6129,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_FOLLOWUP.md.ots": {
+   "sha256": "9b072e0201016c88a1450f91912a043bb5393d710f35b8755c3840d0caa4e5ff",
+   "bytes": 2051,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_FOLLOWUP.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md": {
+   "sha256": "a19ec9ddc91546c75e56f631ebf454be247f81dcb0b2cde621638267531a3346",
+   "bytes": 20203,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md.ots": {
+   "sha256": "c81ccb27d677fc0bccd022d0d131ad222cb0420fc67b22dbe62c3068ec168545",
+   "bytes": 2086,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_INJECTION.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md.v1.ots": {
+   "sha256": "59bb9d4be174d9986c76fc9da939c5383ee3c8dc3e5d512fbbd433bae6531313",
+   "bytes": 2736,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_INJECTION.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md.v2.ots": {
+   "sha256": "5fc40fa65ea05d60559a067167076b9116d575461ecaa73561b56c1588e7ec54",
+   "bytes": 1633,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_INJECTION.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md.v3.ots": {
+   "sha256": "004c1af7366603d173517c328a639b4b3f82bee2b1709e5e1629c138a9d3e831",
+   "bytes": 1771,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_INJECTION.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md.v4.ots": {
+   "sha256": "a0c134a5c4a7a934b93c6a009040c3e514b6464ffe1ce2b12add48399fa12b0f",
+   "bytes": 1805,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_INJECTION.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md.v5.ots": {
+   "sha256": "db0232e27f62815c212f1aaa73d81c436c36c514ede3a1572095f495bf85f256",
+   "bytes": 1946,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_INJECTION.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_OWN_ACCOUNTS.md": {
+   "sha256": "e53c51b3483da7ee70c5846f2b1f17e0f20ade5244139b8122e5243242498f66",
+   "bytes": 5630,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_OWN_ACCOUNTS.md.ots": {
+   "sha256": "336e680340bb9620f0a60e6fb32e6656a27a775dc189dbb595b92bbf7fb56387",
+   "bytes": 2121,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_OWN_ACCOUNTS.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REFERENCE.md": {
+   "sha256": "9ee8c19b0d48cb0c04c9de5cc24ecd99e850c2dc64a4541f430e0c3887723f88",
+   "bytes": 6771,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REFERENCE.md.ots": {
+   "sha256": "6510e9acb9620ce3704904cf07c7a57b82842fa7353f2dcbdb65311ab30bf99a",
+   "bytes": 4948,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_REFERENCE.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REFERENCE.md.v1.ots": {
+   "sha256": "40fd5264d0e74246b9631660ae18e0b73cb856d2ec34ede862624727b2a827e6",
+   "bytes": 2121,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_REFERENCE.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REVIEW_CHECKS.md": {
+   "sha256": "1487bc0bbcb3e487706d9b91ab3a02bb1b46b092d38ef57633b9afd1f5ccaf3f",
+   "bytes": 7536,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REVIEW_CHECKS.md.ots": {
+   "sha256": "450b96c602999424f5c1ea807cca5361cf03e5669dd130356ca919097dee116a",
+   "bytes": 1805,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_REVIEW_CHECKS.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REVIEW_CHECKS.md.v1.ots": {
+   "sha256": "d7703998011ee810d69af1f00d495710fd4d8b5cf406849fde5ff7651781d81d",
+   "bytes": 3842,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_REVIEW_CHECKS.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_ROUND5_CHECKS.md": {
+   "sha256": "55f0cd21c6c68f61503708153c44bdd2364a9fe9d0032740714ab1e03cf8e9ae",
+   "bytes": 14262,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_ROUND5_CHECKS.md.ots": {
+   "sha256": "c9973049217b419af90f3c12b4b8509f8439979a1cc33c6973eb66371cc3db8c",
+   "bytes": 1794,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_ROUND5_CHECKS.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_TWO_SIDED.md": {
+   "sha256": "8ceb5713a13c50130e8e867620a9736d4ce190fe266ba8b99ed007a599d5abba",
+   "bytes": 7635,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_TWO_SIDED.md.ots": {
+   "sha256": "76ec77d020ef1bbe58961895cc6a87e89dbdf61671d9270c752d933d17ad1b53",
+   "bytes": 1736,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_TWO_SIDED.md"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_UNDECIDED.md": {
+   "sha256": "2ecba3c796a07db410a8c4c09bfd8194337d479be06828d2d06678978471fc14",
+   "bytes": 12644,
+   "why": "design (neutral copy)"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_UNDECIDED.md.ots": {
+   "sha256": "13c118b71aae9d0d0c0c6293e9f02c50f9bb5217d98708da0596e4f2e3e7b77e",
+   "bytes": 1807,
+   "why": "OpenTimestamps proof of a version of docs/EXPERIMENT_UNDECIDED.md"
+  },
+  "papers/forged-edges/docs/formal_core.tex": {
+   "sha256": "1f3e0ee42221f972f776090e1151d2c4de3b2e6be11a5d2fc4564b02e0cb55ba",
+   "bytes": 26875,
+   "why": "formal note (neutral copy)"
+  },
+  "papers/forged-edges/docs/formal_counts.tex": {
+   "sha256": "12a8f9f7f74db18f71f112862b3ef686fcf49024c2eb9bda50057db61051e0b8",
+   "bytes": 12852,
+   "why": "formal note (neutral copy)"
+  },
+  "papers/forged-edges/results/airdrop_arbitrum-one_w0-491701806.json": {
+   "sha256": "991745a1d75d79596befb6de6d925a61d8a284f9ef9066d0b53cfb1283e88a93",
+   "bytes": 11730,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/airdrop_optimism_w0-155265270.json": {
+   "sha256": "8c4524641cc62a62a4a5df3c6b447a02989a1054b4b8dedc1826c8d8bba55fff",
+   "bytes": 14389,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/approval_attribution_arbitrum-one_w0-491701806.json": {
+   "sha256": "56c336541e009f0fa95b0bab9cf2c1d77af9cb9278324f4d84929e907dd0357d",
+   "bytes": 9011,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/approval_attribution_base_w0-49743280.json": {
+   "sha256": "e95143b886286168f92aa9faf9c9676ad6a3fe84eb443bed9e3917371929ac71",
+   "bytes": 9115,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/approval_attribution_eth_w0-26531542.json": {
+   "sha256": "72f76ef9de1b3fea872763043b66e7033b75e60c570e78f2f34685254c62a9a6",
+   "bytes": 9275,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/approval_attribution_optimism_w0-155265270.json": {
+   "sha256": "7262141c0a77c500107961a7f8baf58e052e876b0361399b6cdc6dd69b891f84",
+   "bytes": 9012,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/control_checks_arbitrum-one_w0-491701806.json": {
+   "sha256": "56bce9054b510818e3aab746f8bda9e255e0df601de0c0d4756d21754e8a5af6",
+   "bytes": 7004,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/control_checks_base_w0-49743280.json": {
+   "sha256": "b2ad189bdc30264e5b1c5da9125bbc835a580701840dfeba1fa2f811b89c6f0d",
+   "bytes": 7063,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/control_checks_optimism_w0-155265270.json": {
+   "sha256": "b8854ade3bfb59040818aa3fa24ab735538f7d1941c02bc775744f526b2b5b73",
+   "bytes": 10881,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/defence_baselines_arbitrum-one_w0-491701806.json": {
+   "sha256": "e3860e662988a64ae72481402e420104dc3c751b15b0f6fee5d15f18c67d23f5",
+   "bytes": 20278,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/defence_baselines_optimism_w0-155265270.json": {
+   "sha256": "ce167b23ff24d443b9be8e3b3c74dfad811902bea8326e37076e179bbc0b0337",
+   "bytes": 20015,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/deposit_order_arbitrum-one_w0-491701806.json": {
+   "sha256": "f81cc253ebe478240d4af4c86c41476d9ec87d788d6c74655615f613e7ba8248",
+   "bytes": 15148,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/deposit_order_base_w0-49743280.json": {
+   "sha256": "f7a87c86256c681ed841139cf94a7ebcd56568d47c57dec02d65eae34c038303",
+   "bytes": 14974,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/deposit_order_optimism_w0-155265270.json": {
+   "sha256": "8d656a9e58d94747c1ca242cf53e691ec1a2f39e3f0e98172f491a8a99148d1c",
+   "bytes": 13594,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/deposit_reuse_arbitrum-one.json": {
+   "sha256": "f46f2dd2cb1a387b664cf8a7d1373a8473d163f522471c00c8981b5dc04cfb1c",
+   "bytes": 21848,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/deposit_reuse_optimism.json": {
+   "sha256": "8cc2be49c69b71c1363838fc04e77250c7c75a593d3a79414a6d49cbed9b707b",
+   "bytes": 21581,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_designators_arbitrum-one_w0-491701806.json": {
+   "sha256": "30a7072e3a0a2d585519a59552fb03dd86cbfc15c9157c2d60ecfe15fcfc251e",
+   "bytes": 2591,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_designators_base_w0-49743280.json": {
+   "sha256": "9a8b98bba09128c8a42c847e5d161a5b31e6f9a4ff0843bbf08bb6bb22bfb4ab",
+   "bytes": 1881,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_designators_optimism_w0-155265270.json": {
+   "sha256": "f8197f34c6a1a4839f518568e718c2c87f6756f1dc8d97168b3d78bcbae2bf76",
+   "bytes": 2554,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_prefix_arbitrum-one_w0-491701806.json": {
+   "sha256": "2c253c62cb625edf63b162b10b7ebce50feb1d3d7213cd44aaa196c2c9296894",
+   "bytes": 6836,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_prefix_base_w0-49743280.json": {
+   "sha256": "ddab65ce55e60cc26edcde9fc1bdd456392d239c1b1ad423e34f7b58b1f0baab",
+   "bytes": 5082,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_prefix_optimism_w0-155265270.json": {
+   "sha256": "e35b9d14f416ebe5ef49bf767d6c831d5db0a7da5f0e0eb2b459aeb9d90e09ee",
+   "bytes": 6721,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_reading_comparison.json": {
+   "sha256": "c57e4b7f8b993a6967f88b34e0f2b48b1bd0e2c267d4725ce91b114e9735c91b",
+   "bytes": 3274,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_reading_targets.json": {
+   "sha256": "b35755068c95c6fba755f2eeb5362fbb6461eefbd1df653c67616ff4cfc3e5ee",
+   "bytes": 6463,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_registry_arbitrum-one_w0-491701806.json": {
+   "sha256": "4f174dda545aa85639a1e356615b4aa439b01448419a91906c5226a818d2ea37",
+   "bytes": 8480,
+   "why": "read by scripts/round5_reading_targets.py"
+  },
+  "papers/forged-edges/results/e16_registry_base_w0-49743280.json": {
+   "sha256": "4bca7048b0176b50c9509a57946ee7386f315a931865068b24f67c9231e8749d",
+   "bytes": 5935,
+   "why": "read by scripts/round5_reading_targets.py"
+  },
+  "papers/forged-edges/results/e16_registry_optimism_w0-155265270.json": {
+   "sha256": "b137068334533b5241aeafcfe8c488a20a90249c8ba26a1477aa7acbc5272dc9",
+   "bytes": 7569,
+   "why": "read by scripts/round5_reading_targets.py"
+  },
+  "papers/forged-edges/results/e16_rows_arbitrum-one_w0-491701806.json": {
+   "sha256": "8d575d3b7c34062f517f5a1d83fcba1c9aab01c5433ee7a528c80dbc20b075bb",
+   "bytes": 8915,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_rows_optimism_w0-155265270.json": {
+   "sha256": "2a4a82d6b7564a27d66ce08a14fde88a9b31560ca88eee8768206caf69efe838",
+   "bytes": 8842,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_types_arbitrum-one_w0-491701806.json": {
+   "sha256": "19dd0f7ce85ae8eb25c111b05c9aff57e282930154f55b7326adae1e91f26c0e",
+   "bytes": 2708,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_types_base_w0-49743280.json": {
+   "sha256": "f7f862122fdf9201b74d6e6cd0d89d43d37c3ee3ccd55d2efcebefed266f7007",
+   "bytes": 1932,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/e16_types_optimism_w0-155265270.json": {
+   "sha256": "d928fc0ecfb4c3e0e0ca020ed17c3461d40aa0572056237c03562bd5b5390887",
+   "bytes": 2593,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/edge_provenance_arbitrum-one.json": {
+   "sha256": "af5773049e4679461aeb08ecb803eaab53d8d9de91c6a0500460ed9110acd030",
+   "bytes": 5770,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/edge_provenance_zksync-era.json": {
+   "sha256": "83841bc5354011a5e685a1e11330bb4cd128abaed98018e6c31aaa9118d0303a",
+   "bytes": 5526,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/evidence_kinds_arbitrum-one_w0-491701806.json": {
+   "sha256": "f7e8081cc8b9c216d422907852ae7b98cbb6e9d7e64de1e59bd23b375fa9bb14",
+   "bytes": 4348,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/evidence_kinds_optimism_w0-155265270.json": {
+   "sha256": "6e707b8b70d12b31dce031c90e50185daa06c58d2160dd46ca0c59d3f79bc4bd",
+   "bytes": 4318,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/followup_arbitrum-one_w0-491701806.json": {
+   "sha256": "875d27c8d0c85236629ed1db8607e61270f798463216f63a70f666c5573dfea4",
+   "bytes": 490236,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/followup_base_w0-49743280.json": {
+   "sha256": "1225ea07c84d042f9f48b2531ba5a4393f058a8dc16cd3a6ab88d0a40d57135c",
+   "bytes": 505232,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/followup_optimism_w0-155265270.json": {
+   "sha256": "789f807aa8253b5761795cfa3a19aa89888e1d4c63daf8376095d05be4e6af3e",
+   "bytes": 477638,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/forged_record_fees_arbitrum-one_w0-491701806.json": {
+   "sha256": "d17d7647629ab913ef44d5d89a406a9b23214b8af62ce22a6d8bc8fc5717c593",
+   "bytes": 99995,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/forged_record_fees_optimism_w0-155265270.json": {
+   "sha256": "efa2011fbf4b2bf7fdc437b722000a544c9ca46caa9cb649e6da7b817f0d8503",
+   "bytes": 91326,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/forged_senders_arbitrum-one_w0-491701806.json": {
+   "sha256": "c515164f974899f538f66d30d6b470639dc99a8dfcf90a463aeb08b5816035ff",
+   "bytes": 8275,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/forged_senders_base_w0-49743280.json": {
+   "sha256": "bb3d372f3528a8181e9471c58e6ba0eadfd20d8585af4da356220395f3f678d1",
+   "bytes": 8231,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/forged_senders_eth_w0-26531542.json": {
+   "sha256": "cd7002f231dcd254a51322cf9920dbb90a944807bd99301bb12e58cb543c5f06",
+   "bytes": 8274,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/forged_senders_optimism_w0-155265270.json": {
+   "sha256": "50ca14c333b56ee3b7aac133e6c1a36c2362916e9c80b3b0b4f4b75f9b39cdab",
+   "bytes": 8138,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/injection_arbitrum-one_w0-491701806.json": {
+   "sha256": "b8827b9b08665888575c89b37328808015fa81330247211a2619a743439f52b1",
+   "bytes": 54425,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/injection_optimism_w0-155265270.json": {
+   "sha256": "f4e84e44ef07a67ec5fe54f01f4e82c44a085a554ab6779015b9b2b69f7bba57",
+   "bytes": 54056,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/limit_sensitivity_arbitrum-one_w0-491701806.json": {
+   "sha256": "0ad4bca63455b9b9bd1e86584ecaee80ebc0824a9e935a46f3b8dde7221e2811",
+   "bytes": 19220,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/limit_sensitivity_base_w0-49743280.json": {
+   "sha256": "1c2747d73513c4063cc4552622906767acb7613413b852af8775e17d0a087e9e",
+   "bytes": 19318,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/limit_sensitivity_eth_w0-26531542.json": {
+   "sha256": "965566c248e5ac73d5807c2cb10a4c493df4eba53827710551a92f005d8a3861",
+   "bytes": 19958,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/limit_sensitivity_optimism_w0-155265270.json": {
+   "sha256": "23a9b65067f3a226cf60625457a84236ec838cffa9c67bcb1ac679dfd9fabfda",
+   "bytes": 19031,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/matched_controls_arbitrum-one_w0-491701806.json": {
+   "sha256": "c4ba26667fb62e277199907bd5a1f4727e211d390ec8e347007f9479f1e83025",
+   "bytes": 17494,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/matched_controls_base_w0-49743280.json": {
+   "sha256": "3e3b9df185fc9c3b2ae9377fe5dfdc4c31119defd06b4308f03791c8450fc83d",
+   "bytes": 14353,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/matched_controls_optimism_w0-155265270.json": {
+   "sha256": "fde5177a1873ada31909d992034c73388aa11f357e8a28def5f4b9c0b0b3e638",
+   "bytes": 19564,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/own_accounts_arbitrum-one_w0-491701806.json": {
+   "sha256": "14889f08cadfe7458e0e62d2e27497bc5a5c93646430adc438042510a85b85cc",
+   "bytes": 31874,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/own_accounts_optimism_w0-155265270.json": {
+   "sha256": "e1f73427de237ab3f39d6ab10ca358c7372b95bd6700be9ca701c349422d86b8",
+   "bytes": 31818,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/reference_arbitrum-one_w0-491701806.json": {
+   "sha256": "7d7250b40d1217dab805c4c335f03134353d8dbb6fb7efea9d1ae748485dbbad",
+   "bytes": 20615,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/reference_base_w0-49743280.json": {
+   "sha256": "0e0e408ca16324bcc63661fe217f3e57cab6e1da0944a458c8fee6972a220059",
+   "bytes": 13266,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/reference_eth_w0-26531542.json": {
+   "sha256": "02e8cf2cadc8d3cb50ae3683b0334f9ba52fc75b8e100ad48d83c315953fad4c",
+   "bytes": 11119,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/reference_groups_arbitrum-one_w0-491701806.json": {
+   "sha256": "be6a69d0f9fbccc850482dca63b06ad1d29d010115ba123b2b38c71fe0d572a1",
+   "bytes": 2645,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/reference_groups_optimism_w0-155265270.json": {
+   "sha256": "446aa9bc36d0980e9d8f6547053473bf013ad2f3af3f1034dae38fe3adc35165",
+   "bytes": 2546,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/reference_optimism_w0-155265270.json": {
+   "sha256": "3f6e92a9cce3792b0a12dfcd2b1d7f24ea3c44d91fce290d93e82d78c364ecd8",
+   "bytes": 20343,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/review_checks_arbitrum-one_w0-491701806.json": {
+   "sha256": "c22639521e45ffd24382cb8c253ba0ffd4f21fdff2e209f4ab236ece44bef83d",
+   "bytes": 15058,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/review_checks_base_w0-49743280.json": {
+   "sha256": "670dcc1b0c67f25dc120a8b706f47d4c42d2026d262492c4542f39fe4e25ff46",
+   "bytes": 5585,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/review_checks_eth_w0-26531542.json": {
+   "sha256": "d31ad5e93cf74ec0f81a27d4800bdd4cdb661d868a9f08b2799c3f6dbb9630bc",
+   "bytes": 3616,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/review_checks_holm.json": {
+   "sha256": "95e463e53ed443ba984822f3845ae9c95c1cf669551f1e6b52996034d96646a1",
+   "bytes": 2280,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/review_checks_optimism_w0-155265270.json": {
+   "sha256": "bf6235ae36a799f70510ecaad2d9ea6ea710178aea5b659f9f5e288eee54f6ff",
+   "bytes": 14834,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/self_authorization_arbitrum-one_w0-491701806.json": {
+   "sha256": "2053168b3916fb79081793642bbb80e7c2f0c70fb697f84122b28ccec58bad18",
+   "bytes": 23967,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/self_authorization_base_w0-49743280.json": {
+   "sha256": "48a7489d76c252adbde7547d6cdc886aeb081c184a7520f8f02be65bd87757fd",
+   "bytes": 23971,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/self_authorization_eth_w0-26531542.json": {
+   "sha256": "cc2fa79335e971ecbf2cb3bb02556f10f13fe7470817c6f1d7919e11ba7b95a3",
+   "bytes": 24249,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/self_authorization_optimism_w0-155265270.json": {
+   "sha256": "00e19036e2b3b3be6c0ff1f15d405883c952feb3e40530f845e873b4f90f9467",
+   "bytes": 23948,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/special_accounts_arbitrum-one_w0-491701806.json": {
+   "sha256": "2f9cb4988d2f496555905cf9215a97d3d5f9f7b4ee22f1ff6ab198297d43f0d4",
+   "bytes": 15268,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/special_accounts_optimism_w0-155265270.json": {
+   "sha256": "7e3f165fe57d7c0a446768a656fcbb757fdc5391d352f86f2464743d21a61c8d",
+   "bytes": 14359,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/two_sided_arbitrum-one_w0-491701806.json": {
+   "sha256": "39c54bf313d1f1a73580c4c54b7ba2bc41f88403659394565560e91ed40b0b2b",
+   "bytes": 6082,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/two_sided_base_w0-49743280.json": {
+   "sha256": "e1f268e7f3ca036227effbb57d6b8601900e7a06ea418ddbfe5ddd577d62a122",
+   "bytes": 4385,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/two_sided_optimism_w0-155265270.json": {
+   "sha256": "28aa447b7fe97a37ca853741ea8603d8eaa418987bb81a0cfa18661acf339b4f",
+   "bytes": 6025,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/undecided_pairs_arbitrum-one_w0-491701806.json": {
+   "sha256": "313591bedf21f4c3103ec693e81a1c383ae363cd57d0f4042df20d2332cfbfb6",
+   "bytes": 14868,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/undecided_pairs_optimism_w0-155265270.json": {
+   "sha256": "e04f200caa34bca45a0886df795f887ee6ddc8e85f24d6bb0e923551e39803a3",
+   "bytes": 15368,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/upgrade_history_reading_comparison.json": {
+   "sha256": "3af371a05306adee70beaed7cec1e6abcce13bcd46e17558be107e9f6322024b",
+   "bytes": 1492,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/upgrade_history_targets.json": {
+   "sha256": "799783106e59bfc394af83534471e21465ff39b39ee28c9fc538eb3871aa2c3f",
+   "bytes": 22971,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/results/usdt_trusted_list.json": {
+   "sha256": "9eb62a90e59efe6c7a35e5e401d4203ec995d917683d293f8f0c3a1cbd7edad3",
+   "bytes": 1583,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/scripts/account_status.py": {
+   "sha256": "e3cadf60eebd7f4c66eda02a7643133857dd2c84772a7b9ff5408c0307f328b6",
+   "bytes": 42971,
+   "why": "input stage"
+  },
+  "papers/forged-edges/scripts/add_pair_columns.py": {
+   "sha256": "16c4e3ae7deaf340772ede4295ebf4e38c710295d5da3a4958b594dfe77e7d0d",
+   "bytes": 24735,
+   "why": "recount from the pair lists"
+  },
+  "papers/forged-edges/scripts/airdrop_multiparticipation.py": {
+   "sha256": "2da934c9037d1377018d18ad01a39a43f351d32e33699d9706f0ece22d14b6a5",
+   "bytes": 59267,
+   "why": "producer of results/airdrop_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/approval_attribution.py": {
+   "sha256": "1f415609a74f9de918ff78e68c37ec0745c0e4b17547065d5f73e2d8def7d86b",
+   "bytes": 43779,
+   "why": "producer of results/approval_attribution_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/control_checks.py": {
+   "sha256": "d6c83165b0ab9b2f87c214af32b79276ca210fb208f8bcbb124794737130992a",
+   "bytes": 8093,
+   "why": "producer of results/control_checks_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/defence_baselines.py": {
+   "sha256": "a2530718b5ddcb37daadbc0e16de15c2ada139458cdba0320ec54a913f61c98e",
+   "bytes": 40485,
+   "why": "producer of results/defence_baselines_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/deposit_order.py": {
+   "sha256": "9a940a1edfa44949f4267943bb2c21f6d51934b7956f4212a3c21e7f6e945d09",
+   "bytes": 12170,
+   "why": "producer of results/deposit_order_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/deposit_reuse.py": {
+   "sha256": "c19e4c525b6a90d6f2f2ea722d4190a1ec3e30970771b139bf0531146d666dc7",
+   "bytes": 40473,
+   "why": "producer of results/deposit_reuse_arbitrum-one.json"
+  },
+  "papers/forged-edges/scripts/dust_sweep.py": {
+   "sha256": "f75f7fe91cb4755e263f460bbc1edfdda25df50990a39383c8536cbcf77ca632",
+   "bytes": 40144,
+   "why": "imported by papers/forged-edges/scripts/deposit_reuse.py"
+  },
+  "papers/forged-edges/scripts/edge_provenance.py": {
+   "sha256": "9824cdedd817e7e7b44073b238289da65e930032a3c36fe9729abcd88ab4755e",
+   "bytes": 37365,
+   "why": "producer of results/edge_provenance_arbitrum-one.json"
+  },
+  "papers/forged-edges/scripts/evidence_kinds.py": {
+   "sha256": "b15b5d3a15d3bb84fb1b668651ba222aa1ce825946f771356d651557a505cc58",
+   "bytes": 16142,
+   "why": "producer of results/evidence_kinds_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/export_pairs.py": {
+   "sha256": "11ed1248c19205f3bb9b0a056b31c1c3804c86c6f2e9ef372d4cac49fee18f77",
+   "bytes": 47844,
+   "why": "recount from the pair lists"
+  },
+  "papers/forged-edges/scripts/fetch_approvals.py": {
+   "sha256": "595e4a74e1197e656e0e3957b1a222981e44841c1ed2b84a0ff72ade46ac2ec2",
+   "bytes": 9647,
+   "why": "input stage"
+  },
+  "papers/forged-edges/scripts/fetch_approvals_aws.py": {
+   "sha256": "ce67540696f8eef19cc51c059421b8b14330cc28db32a7a9e4cf91eef01509d5",
+   "bytes": 35577,
+   "why": "input stage"
+  },
+  "papers/forged-edges/scripts/fetch_approvals_rpc.py": {
+   "sha256": "30e1c84503e23525e56e944af3ef7a930680e108a45285ad838982fe368e91ab",
+   "bytes": 32800,
+   "why": "input stage"
+  },
+  "papers/forged-edges/scripts/fetch_lookups_aws.py": {
+   "sha256": "525c3edc633456caf17db5a2eca6d25c918b39dc263adf63b923caaa172ed791",
+   "bytes": 36780,
+   "why": "input stage"
+  },
+  "papers/forged-edges/scripts/followup_checks.py": {
+   "sha256": "01007bcc704fada3b69bd511c5314c7669031a384513405e40f9bf90bbf92663",
+   "bytes": 26026,
+   "why": "producer of results/followup_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/forged_record_fees.py": {
+   "sha256": "fdf3f32d46f0ee3ed2aa681d70ad54a1b00a6e88821e8852e6c8cad8f3b65c2b",
+   "bytes": 35437,
+   "why": "producer of results/forged_record_fees_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/forged_senders.py": {
+   "sha256": "1a1be9bce1c5ee8e93892a77484bf65bfb872b9c7e7a4a943061fabb799ca7c2",
+   "bytes": 28811,
+   "why": "producer of results/forged_senders_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/hop_clusters.py": {
+   "sha256": "de1cc8c3d3c5fb26a89ac028e96915b10b2e34a8159de4be8c092a482e9b5cd2",
+   "bytes": 8183,
+   "why": "imported by papers/forged-edges/scripts/reference_checks.py"
+  },
+  "papers/forged-edges/scripts/injection.py": {
+   "sha256": "78528473d7578936558fafc72c9548c6fb574bd300083ff23ab595b719db2521",
+   "bytes": 47231,
+   "why": "producer of results/injection_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/limit_sensitivity.py": {
+   "sha256": "a3ea222fc5145aa63ab1980a17628a9ce6e267944328c8b0b7153105e090da7d",
+   "bytes": 20675,
+   "why": "producer of results/limit_sensitivity_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/matched_controls.py": {
+   "sha256": "7d15327f8616fb56dac2ae80d7e912f7b7f2c4d9b0f063f6b5625e4a3cf99402",
+   "bytes": 17613,
+   "why": "producer of results/matched_controls_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/own_accounts.py": {
+   "sha256": "db6e8d3ab8529041188a52e32a1a6f753699957d88b01cb7c5e4d8153e891019",
+   "bytes": 20476,
+   "why": "producer of results/own_accounts_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/pair_frame.py": {
+   "sha256": "90a93f47f68b2629ea9c09e496a470a520140efbc69f70350f973100a730075c",
+   "bytes": 8440,
+   "why": "imported by papers/forged-edges/scripts/pair_records.py"
+  },
+  "papers/forged-edges/scripts/pair_records.py": {
+   "sha256": "97ce54ea00f0c2a44a9a8c3e8fb7a3dbdc401cb9c7388c5912c1eacab3d1bf6e",
+   "bytes": 25599,
+   "why": "recount from the pair lists"
+  },
+  "papers/forged-edges/scripts/prefetch_airdrop_receipts.py": {
+   "sha256": "90fecf392b22d05d906fec49cdd520a552f1c87ab0b4bd46239bbefca6c3da14",
+   "bytes": 16590,
+   "why": "input stage"
+  },
+  "papers/forged-edges/scripts/reference_checks.py": {
+   "sha256": "165c6510bee5eef75b6501a871ab4ebdb70bdab93f58f2b12da843ca21ad4385",
+   "bytes": 30079,
+   "why": "producer of results/reference_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/reference_groups.py": {
+   "sha256": "ecc4948fcb055f16295c5bb31107b78cfaaf04d7ed7d4e22a41e71541329b178",
+   "bytes": 5563,
+   "why": "producer of results/reference_groups_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/review_checks.py": {
+   "sha256": "7b485323ff20364ad75c7313cb70a4c4183c2fbcbc10549330e36d2b35da11f7",
+   "bytes": 25466,
+   "why": "producer of results/review_checks_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/round5_checks.py": {
+   "sha256": "b2a0d15f2a09576e16e56a56a59f6498f2ebc8275b9c9e2536f2ce91281a83b5",
+   "bytes": 32805,
+   "why": "producer of results/e16_designators_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/round5_reading_compare.py": {
+   "sha256": "9838e7b03fa6165ca15d74e983c0647251340f81d802945bc42681e01b409dd1",
+   "bytes": 5210,
+   "why": "producer of results/e16_reading_comparison.json"
+  },
+  "papers/forged-edges/scripts/round5_reading_targets.py": {
+   "sha256": "234a570bb171ba72e5d1fff7d859dda1362054119edf46fee628f0c116ea0bd6",
+   "bytes": 5746,
+   "why": "producer of results/e16_reading_targets.json"
+  },
+  "papers/forged-edges/scripts/scratch_guard.py": {
+   "sha256": "33b18e9ab74030d8dbe03ef7f87a4c66428215ac767ab97fd9c577d5dcef7baf",
+   "bytes": 6281,
+   "why": "imported by papers/forged-edges/scripts/airdrop_multiparticipation.py"
+  },
+  "papers/forged-edges/scripts/self_authorization.py": {
+   "sha256": "39a4107f63d43caa8bd964923b181403809305d277a612b124cb138575a47e25",
+   "bytes": 51504,
+   "why": "producer of results/self_authorization_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/special_accounts.py": {
+   "sha256": "66ad8e48662f23d93afcffc4a2b57d2b6cf2d70fb1d38525122095cd42ac43a8",
+   "bytes": 13947,
+   "why": "producer of results/special_accounts_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/two_sided.py": {
+   "sha256": "d76b3f86581fe1e9b2c04894eee4d123016c58760bd24c8da3e70eb622eebb72",
+   "bytes": 20710,
+   "why": "producer of results/two_sided_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/undecided_pairs.py": {
+   "sha256": "e94603a94921f612dbff5d9c77e2642535bdcc1a2ce45454a4ecf18d15ee0bb8",
+   "bytes": 55703,
+   "why": "producer of results/undecided_pairs_arbitrum-one_w0-491701806.json"
+  },
+  "papers/forged-edges/scripts/upgrade_history.py": {
+   "sha256": "309b876e2a4b4f65f6fc08e507a292180f2f93e11f90f68e59d1b3ec3f0955c0",
+   "bytes": 21043,
+   "why": "producer of results/upgrade_history_targets.json"
+  },
+  "papers/forged-edges/scripts/usdt_trusted_list.py": {
+   "sha256": "0075d1f1291dd6c164dec5efe65c76e31f6e3ec46b993d63003f2b85e8a6f612",
+   "bytes": 9194,
+   "why": "producer of results/usdt_trusted_list.json"
+  },
+  "papers/forged-edges/verification/compare_review_checks.json": {
+   "sha256": "52afd299a8a4ade8417962f44ab98c8ca46b5ee19363ad72878cc003ba78d477",
+   "bytes": 219,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/compare_review_checks.py": {
+   "sha256": "c38931007fa9e6ff53277ac112f5ac2385086a0a7217f5dc94002a184aed209e",
+   "bytes": 4992,
+   "why": "producer of verification/compare_review_checks.json"
+  },
+  "papers/forged-edges/verification/compare_round5.py": {
+   "sha256": "83f7d1d3e75ac9011004ccfa2ed09a5614d12cae5f7794d179a9779220d8ff6e",
+   "bytes": 5097,
+   "why": "producer of verification/compare_round5_prefix.json"
+  },
+  "papers/forged-edges/verification/compare_round5_prefix.json": {
+   "sha256": "9389b5af3cb54f918da8730c7814fa1d5e9ea983e7b23867d5fd4de02e8a957f",
+   "bytes": 219,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/compare_round5_rows.json": {
+   "sha256": "70d8ed901f76f2346b030c740de088394ebc2411f76e20ded0d48e9ab35675b5",
+   "bytes": 151,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/compare_two_sided.json": {
+   "sha256": "724c72fe9e0706560cb0537a55c10531c3e9ad041c52781848703b978a5c5083",
+   "bytes": 219,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/compare_two_sided.py": {
+   "sha256": "7f07cc516ad884f7502f76f725b1aecc64b2b9936c983ab1fb2d248b8be310ca",
+   "bytes": 5629,
+   "why": "producer of verification/compare_two_sided.json"
+  },
+  "papers/forged-edges/verification/recount_from_pairs.py": {
+   "sha256": "5391dae8423803cb9b1da4160297d192b3d97fa3cb4505eef764305c0d1194b8",
+   "bytes": 51015,
+   "why": "recount from the pair lists"
+  },
+  "papers/forged-edges/verification/rederive_airdrop.py": {
+   "sha256": "a8c3ad1450b8ad413de7cd00fef7d7ae245a6168ad9dbaa03272c09bc86bed19",
+   "bytes": 78491,
+   "why": "producer of verification/rederive_airdrop_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_airdrop_arbitrum-one.json": {
+   "sha256": "cec747607b467e524559e315d3f2046c1249eafbdc2f92dcb3446bad70314172",
+   "bytes": 25821,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_airdrop_optimism.json": {
+   "sha256": "8f95f8d09d80ef5ec9af58aeff2139eb191b999fa5a3d52bc48482c2b42d6eeb",
+   "bytes": 25573,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_attribution.py": {
+   "sha256": "688a12eb34cf74685089548d5fe515cd08e27a67a02cbbfdc50ee9295fa86995",
+   "bytes": 25099,
+   "why": "producer of verification/rederive_attribution_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_attribution_arbitrum-one.json": {
+   "sha256": "aa450a72429aa7202c96284363959cd96e0fe20321fba26b3d24ec12e2067c99",
+   "bytes": 10093,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_attribution_base.json": {
+   "sha256": "c9dc8ba5c2a4b2da03d9e3fd178f01b045da6fef5fb9b784e4e71d120958fd1e",
+   "bytes": 10165,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_attribution_eth.json": {
+   "sha256": "147842bf9bafe227d94218c4721512b045821b752e0ebc0050e175f9673717c5",
+   "bytes": 10139,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_control_checks.py": {
+   "sha256": "5ff19ffbb2d35b8769fb3204fec304052770d091723ce8d165ec0f3afe5ce8b6",
+   "bytes": 5886,
+   "why": "recount from the pair lists"
+  },
+  "papers/forged-edges/verification/rederive_control_checks_arbitrum-one.json": {
+   "sha256": "37d18fa0d6a916901ac239319f881d3e6e6fd2bbe8ef84d7a8a94435ccb8c3e3",
+   "bytes": 141,
+   "why": "recount report read by verification/rederive_control_checks.py"
+  },
+  "papers/forged-edges/verification/rederive_control_checks_base.json": {
+   "sha256": "fa0abec326937a9fe6d7bf27bda6aab828511722b246b218fd5828489f7a4b80",
+   "bytes": 124,
+   "why": "recount report read by verification/rederive_control_checks.py"
+  },
+  "papers/forged-edges/verification/rederive_control_checks_optimism.json": {
+   "sha256": "ac38140cb6bd48dca7793da1aafb28f41ae19054ec0da046d7759fef4ccdce97",
+   "bytes": 133,
+   "why": "recount report read by verification/rederive_control_checks.py"
+  },
+  "papers/forged-edges/verification/rederive_injection.py": {
+   "sha256": "e1bb4f7c4f786954876b5422261d40c9df5a27fc36a68e8a9da238d234d59d41",
+   "bytes": 31227,
+   "why": "producer of verification/rederive_injection_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_injection_arbitrum-one.json": {
+   "sha256": "0f3646df8e676dabb65f8392ae7e972a53d0fc0f2ad5520f797ee988f4154935",
+   "bytes": 1261,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_injection_optimism.json": {
+   "sha256": "e91df77ea75a15f228d5221161e7a09b0daeab1c1e0d97fb8e2f82b4cff34891",
+   "bytes": 1252,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_limits.py": {
+   "sha256": "52e1a17e7ebc48c28a65601fd78a1109fe909df2f19711de7060c21b20534fac",
+   "bytes": 11993,
+   "why": "producer of verification/rederive_limits_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_limits_arbitrum-one.json": {
+   "sha256": "a4b2ea246f4c1384175f3f824c4eda1c1d3405eb7b134373d94771375759e70f",
+   "bytes": 19231,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_limits_base.json": {
+   "sha256": "9ce9cdf7dc6dbb301c51078df6f57d63e228ee9bc8cdd1a36e05f280f231b17a",
+   "bytes": 19365,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_limits_eth.json": {
+   "sha256": "40944baa7fd81f2976db2f5cabe46025fa06d521fa443d326d957e77f9cbff6a",
+   "bytes": 19432,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_limits_optimism.json": {
+   "sha256": "459cabe3c11317cb0ba9ba5f14e14c990af654d791a554c9ce266ca131c7d780",
+   "bytes": 19131,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_matched_controls.py": {
+   "sha256": "5ec2406b429600cb24012ce287223dc7ddffa093b5065e7cd7326f987bc08712",
+   "bytes": 9232,
+   "why": "recount from the pair lists"
+  },
+  "papers/forged-edges/verification/rederive_matched_controls_arbitrum-one.json": {
+   "sha256": "e943c1b946a480ad69570a2a9dab7df6e03929efb79ac27bca71ee7d00044290",
+   "bytes": 145,
+   "why": "recount report read by verification/rederive_matched_controls.py"
+  },
+  "papers/forged-edges/verification/rederive_matched_controls_base.json": {
+   "sha256": "508cd202dcd1e0511009a9772d4e7524c43a55832637f825a3d60a5bef3373d9",
+   "bytes": 126,
+   "why": "recount report read by verification/rederive_matched_controls.py"
+  },
+  "papers/forged-edges/verification/rederive_matched_controls_optimism.json": {
+   "sha256": "061ce2c807567d645be1b733f4fbd03222c703574f18968d8b63eb556c84d572",
+   "bytes": 137,
+   "why": "recount report read by verification/rederive_matched_controls.py"
+  },
+  "papers/forged-edges/verification/rederive_own_accounts.py": {
+   "sha256": "94ef15f7d098bb66cb81f30a0cdc10ee83f18eb5f51fcc497198af50019513f3",
+   "bytes": 8504,
+   "why": "producer of verification/rederive_own_accounts_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_own_accounts_arbitrum-one.json": {
+   "sha256": "e2b49aef48f96b7387c4ef7387df8b10ca376f44719860e796efada3f0e945a0",
+   "bytes": 217,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_own_accounts_optimism.json": {
+   "sha256": "96e259ddc5a0c88c6d8ecb6d676b86e51827e286d7471e5be15ef5a12cc4163e",
+   "bytes": 213,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_review_checks.py": {
+   "sha256": "2fd54ab626f0f47872886c4184bf05a3e4e324a79b630c8cde6bb965ab5a3b9a",
+   "bytes": 28113,
+   "why": "producer of verification/rederive_review_checks_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_review_checks_arbitrum-one.json": {
+   "sha256": "5df7da7cf97b8ed6e9151d801153af09a5c07afe8dff4f5b24394b91202b657e",
+   "bytes": 7551,
+   "why": "recount report read by verification/compare_review_checks.py"
+  },
+  "papers/forged-edges/verification/rederive_review_checks_base.json": {
+   "sha256": "8dd31ddc21da0b14aed3ee1628f4c7c0496a59df20e1886f7b3074ee393d34d2",
+   "bytes": 2771,
+   "why": "recount report read by verification/compare_review_checks.py"
+  },
+  "papers/forged-edges/verification/rederive_review_checks_optimism.json": {
+   "sha256": "ea930f8b3441315d4a9c4988011563901000dba9c1791e1cd49e1f882d109b11",
+   "bytes": 7520,
+   "why": "recount report read by verification/compare_review_checks.py"
+  },
+  "papers/forged-edges/verification/rederive_round5_rows.py": {
+   "sha256": "fc6aa7be7d6e11b1d0622454413aa44649c34c93fd6d4574a373ce87250f57ee",
+   "bytes": 16178,
+   "why": "producer of verification/rederive_round5_rows_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_round5_rows_arbitrum-one.json": {
+   "sha256": "91cc3a1c48107ba09f03f5585d251258a4118834c9d8cdc9e1041f50826f62f4",
+   "bytes": 5339,
+   "why": "recount report read by verification/compare_round5.py"
+  },
+  "papers/forged-edges/verification/rederive_round5_rows_optimism.json": {
+   "sha256": "dd4720a7e90dd463d1ec80a376942b9bb5f1e40833625b8dcf7b3fff8f15ad99",
+   "bytes": 5270,
+   "why": "recount report read by verification/compare_round5.py"
+  },
+  "papers/forged-edges/verification/rederive_two_sided.py": {
+   "sha256": "71d29896793786fbefb8befb27b0f4858800926c5bec2779766918801cdc5c51",
+   "bytes": 51356,
+   "why": "producer of verification/rederive_two_sided_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_two_sided_arbitrum-one.json": {
+   "sha256": "b255556ed2d583936d7987d9ec9a20665c1b6042994f478e4c70952d6b4da6c0",
+   "bytes": 4982,
+   "why": "recount report read by verification/compare_two_sided.py"
+  },
+  "papers/forged-edges/verification/rederive_two_sided_base.json": {
+   "sha256": "6f5c255c6ae77e56ff500bc074e37bd62440419591257ebdf24b17a4564b148b",
+   "bytes": 4362,
+   "why": "recount report read by verification/compare_two_sided.py"
+  },
+  "papers/forged-edges/verification/rederive_two_sided_optimism.json": {
+   "sha256": "329afe1f45539013af1b990399789a2145812988bf790356874afd6a9b49d56d",
+   "bytes": 4896,
+   "why": "recount report read by verification/compare_two_sided.py"
+  },
+  "papers/forged-edges/verification/rederive_two_sided_prefix_arbitrum-one.json": {
+   "sha256": "c60b317378253edbfaaf9507ecebfbf9a876db74e44dd5599d55498b68a96f91",
+   "bytes": 5975,
+   "why": "recount report read by verification/compare_round5.py"
+  },
+  "papers/forged-edges/verification/rederive_two_sided_prefix_base.json": {
+   "sha256": "e2d0466134ff35380346685e3c4be0a571c3819648c1fde4d3ad425d3d3287f1",
+   "bytes": 5304,
+   "why": "recount report read by verification/compare_round5.py"
+  },
+  "papers/forged-edges/verification/rederive_two_sided_prefix_optimism.json": {
+   "sha256": "c4ff5515eb7ccea2864cb0edf5add72b99f7623ada099f8d8275c48a4fe309f9",
+   "bytes": 5825,
+   "why": "recount report read by verification/compare_round5.py"
+  },
+  "papers/forged-edges/verification/rederive_undecided.py": {
+   "sha256": "20ab2ce55bf94575f6d83cc441ff2a284755f52840880e1eb5ffc1963ece33c0",
+   "bytes": 17820,
+   "why": "producer of verification/rederive_undecided_arbitrum-one.json"
+  },
+  "papers/forged-edges/verification/rederive_undecided_arbitrum-one.json": {
+   "sha256": "436971e2ea575b02b72ed5cf07e51eedad732e939b06ba4bec2e0eac34876977",
+   "bytes": 7390,
+   "why": "read by the paper"
+  },
+  "papers/forged-edges/verification/rederive_undecided_optimism.json": {
+   "sha256": "eb6ca614f6873d25472b77c86479bc39e7277109c32e93f37b6106ba22f15ff3",
+   "bytes": 7345,
+   "why": "read by the paper"
+  },
+  "README.md": {
+   "sha256": "339e7873baeebdf51e0c0263105cba00af93a793ff3e3c5c5431bef607a27e05",
+   "bytes": 8070,
+   "why": "release file"
+  },
+  "LICENSE": {
+   "sha256": "ffd89257aedbef9d5e6b91964adaae37f9650db44f1eb62db154264a6e6b00bc",
+   "bytes": 1121,
+   "why": "release file"
+  },
+  "LICENSE-DATA": {
+   "sha256": "25e2da362bd30024f6bd95d811255373664623f75446ed52e9ce9043a832a0c7",
+   "bytes": 460,
+   "why": "release file"
+  },
+  "CITATION.cff": {
+   "sha256": "49be53ea4af0005841eebcac3267ccb76113a58d09a05ec2dbaf077fc50ce284",
+   "bytes": 1518,
+   "why": "release file"
+  },
+  "requirements.txt": {
+   "sha256": "376f5e52fa6252b08689809cb5fb79b611231684c011116947e79e1b11834ed3",
+   "bytes": 203,
+   "why": "release file"
+  },
+  "Dockerfile": {
+   "sha256": "70f01054f84066f813da5b86b169ddbe707a5a692c4e9a5f21ef3ef121122fe4",
+   "bytes": 1514,
+   "why": "release file"
+  },
+  ".dockerignore": {
+   "sha256": "8003d4cd0a4b3cbf9d6a5c872bae3d4c931756be17385dcf7bd2225533ea0304",
+   "bytes": 37,
+   "why": "release file"
+  },
+  "papers/forged-edges/docs/DOCUMENT_DIGESTS.json": {
+   "sha256": "642567afba75cd854fd598848a78666777f3c391e18b8164c494a196a042e128",
+   "bytes": 7240,
+   "why": "digests of the original designs"
+  }
+ },
+ "edited": {
+  "analysis/src/heuristic.py": {
+   "original_sha256": "79c57933d11e4adc089b3d8b375a00b59145f1b672dacbb0409e031ab07a2ffd",
+   "shipped_sha256": "7b95fb942d84b772b2aaf6c0c84e53ab0b388c66bbbbad9752c83957e1109684",
+   "edits": 1
+  },
+  "papers/forged-edges/config/tokens_eth.SOURCE.json": {
+   "original_sha256": "b3cc84568aa7cc407e497535e0cc873f5dfe8b27eae72bd6ce5247434645c1fe",
+   "edits": 0,
+   "string_edits": [
+    "internal location of an earlier copy of the same file",
+    "internal location of an earlier copy of the same file",
+    "wording"
+   ],
+   "shipped_sha256": "342431fa4bb9c83023c6abe37420a3b04530f1b3edb6377bb71be77795b7c475"
+  },
+  "papers/forged-edges/docs/EXPERIMENT_BREADTH.md": {
+   "original_sha256": "a8fec126b8ec1dfa01c2931065d72449c63e570b7f9867cee831d7939dde3c18",
+   "shipped_sha256": "75b086a0ffb5383ca4b0a48fd1d03ab2ad8aa1fc11b20070b685513a186e9058",
+   "edits": 30
+  },
+  "papers/forged-edges/docs/EXPERIMENT_CONTROLS.md": {
+   "original_sha256": "dd5a38d80fac9d5a7ddb68ebdc3162a7fc425cb903a115cc049be26d765aaef5",
+   "shipped_sha256": "b5c165d96ee979d29b0bb34c504659bdc05e822e8c8c780b81207270c54087d6",
+   "edits": 4
+  },
+  "papers/forged-edges/docs/EXPERIMENT_ETHEREUM.md": {
+   "original_sha256": "ac070b1d194eca65169a6f643f472e92b22c7cc567514b54c9d0ee8fe86629a4",
+   "shipped_sha256": "84663cb0500d0e90dc2d4bcb245e6d88f395720fe23ed9ea29c82a5ed2af92fe",
+   "edits": 8
+  },
+  "papers/forged-edges/docs/EXPERIMENT_FOLLOWUP.md": {
+   "original_sha256": "75d30217768ffbfca8df1b86024575fd88fc19747a33f80d5d7c14a634c3b5f9",
+   "shipped_sha256": "ef2217453d14e62e4fdd4fe242eb830efb5fab78c88b3848d965bf6cf25f6eb0",
+   "edits": 2
+  },
+  "papers/forged-edges/docs/EXPERIMENT_INJECTION.md": {
+   "original_sha256": "617df0097d48822a7da179073b92276f089226f7937d00e4efc58e079621d944",
+   "shipped_sha256": "a19ec9ddc91546c75e56f631ebf454be247f81dcb0b2cde621638267531a3346",
+   "edits": 8
+  },
+  "papers/forged-edges/docs/EXPERIMENT_OWN_ACCOUNTS.md": {
+   "original_sha256": "af35546366e45cfc7496e27e09174008b683f1726f5070d26f8e35e3552c1d11",
+   "shipped_sha256": "e53c51b3483da7ee70c5846f2b1f17e0f20ade5244139b8122e5243242498f66",
+   "edits": 1
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REFERENCE.md": {
+   "original_sha256": "2da7989f29cf03d3d9fd178c6df1f95452c74f15be5807cebdc1fe13e2800e51",
+   "shipped_sha256": "9ee8c19b0d48cb0c04c9de5cc24ecd99e850c2dc64a4541f430e0c3887723f88",
+   "edits": 1
+  },
+  "papers/forged-edges/docs/EXPERIMENT_REVIEW_CHECKS.md": {
+   "original_sha256": "2c61353dc49a5538ae43dafc0040396c4ffe5ac95b6db66fd1ab01c676d855c1",
+   "shipped_sha256": "1487bc0bbcb3e487706d9b91ab3a02bb1b46b092d38ef57633b9afd1f5ccaf3f",
+   "edits": 2
+  },
+  "papers/forged-edges/docs/EXPERIMENT_ROUND5_CHECKS.md": {
+   "original_sha256": "b0379d3134a9dde8070c682e35a30d91fe100dce8b333badcc6c04e0f0774fdf",
+   "shipped_sha256": "55f0cd21c6c68f61503708153c44bdd2364a9fe9d0032740714ab1e03cf8e9ae",
+   "edits": 4
+  },
+  "papers/forged-edges/docs/EXPERIMENT_TWO_SIDED.md": {
+   "original_sha256": "6654ef6f7b541dc0fe1e6f1a477ce660f10ba4c6f5482b006c14657d1a8f52f2",
+   "shipped_sha256": "8ceb5713a13c50130e8e867620a9736d4ce190fe266ba8b99ed007a599d5abba",
+   "edits": 1
+  },
+  "papers/forged-edges/docs/EXPERIMENT_UNDECIDED.md": {
+   "original_sha256": "435c5ed02223f1f73b42f496da1516dc416efa02153aa621c306f33366ef5589",
+   "shipped_sha256": "2ecba3c796a07db410a8c4c09bfd8194337d479be06828d2d06678978471fc14",
+   "edits": 8
+  },
+  "papers/forged-edges/docs/formal_core.tex": {
+   "original_sha256": "f9c1a14a77177ff3cb7266e9eb103b87f5cbc8f3494e0732d4f74d15a9d71251",
+   "shipped_sha256": "1f3e0ee42221f972f776090e1151d2c4de3b2e6be11a5d2fc4564b02e0cb55ba",
+   "edits": 2
+  },
+  "papers/forged-edges/docs/formal_counts.tex": {
+   "original_sha256": "279caeb15749d8017aac90d3690ad40c500606c46a7308bfb7a9fbddd3cb4cac",
+   "shipped_sha256": "12a8f9f7f74db18f71f112862b3ef686fcf49024c2eb9bda50057db61051e0b8",
+   "edits": 2
+  },
+  "papers/forged-edges/results/forged_record_fees_arbitrum-one_w0-491701806.json": {
+   "original_sha256": "b23b828da1f92398e19fea16f7b61e2a36b041ae8e06f8069781825ebb6e8a94",
+   "edits": 0,
+   "string_edits": [
+    "provenance path of the price series, given as its location in the release layout"
+   ],
+   "shipped_sha256": "d17d7647629ab913ef44d5d89a406a9b23214b8af62ce22a6d8bc8fc5717c593"
+  },
+  "papers/forged-edges/results/forged_record_fees_optimism_w0-155265270.json": {
+   "original_sha256": "047f5687181ebd8512e3bbf20360831343ac1da9bfc720c3a05898c9a9949361",
+   "edits": 0,
+   "string_edits": [
+    "provenance path of the price series, given as its location in the release layout"
+   ],
+   "shipped_sha256": "efa2011fbf4b2bf7fdc437b722000a544c9ca46caa9cb649e6da7b817f0d8503"
+  },
+  "papers/forged-edges/results/upgrade_history_targets.json": {
+   "original_sha256": "4ddb07ed08ae69f6a3707b14dcc46f60ba39ba913632c28af602e126be35f8d6",
+   "edits": 0,
+   "string_edits": [
+    "wording of a description"
+   ],
+   "shipped_sha256": "799783106e59bfc394af83534471e21465ff39b39ee28c9fc538eb3871aa2c3f"
+  },
+  "papers/forged-edges/results/usdt_trusted_list.json": {
+   "original_sha256": "5784e129e14981152c8ba388e28aaa81155f5bba4c982860c2bca63d5f947213",
+   "edits": 0,
+   "string_edits": [
+    "wording of a description"
+   ],
+   "shipped_sha256": "9eb62a90e59efe6c7a35e5e401d4203ec995d917683d293f8f0c3a1cbd7edad3"
+  },
+  "papers/forged-edges/scripts/airdrop_multiparticipation.py": {
+   "original_sha256": "ec2b27a2f223ec9166eff2a2254bdb2c8b7b02bdcc2c8373dd2024dccfb3438b",
+   "shipped_sha256": "2da934c9037d1377018d18ad01a39a43f351d32e33699d9706f0ece22d14b6a5",
+   "edits": 3,
+   "string_edits": [
+    "wording of a help text"
+   ]
+  },
+  "papers/forged-edges/scripts/defence_baselines.py": {
+   "original_sha256": "367d4c0c6aced330ac17d8c82ff9b25368598b0cba07784473cb2ddeb2f55ee7",
+   "shipped_sha256": "a2530718b5ddcb37daadbc0e16de15c2ada139458cdba0320ec54a913f61c98e",
+   "edits": 1
+  },
+  "papers/forged-edges/scripts/deposit_reuse.py": {
+   "original_sha256": "b0f464a88c050342de87942e5266b77b00435d3deb83ccfb5a742d86edb789c0",
+   "shipped_sha256": "c19e4c525b6a90d6f2f2ea722d4190a1ec3e30970771b139bf0531146d666dc7",
+   "edits": 1
+  },
+  "papers/forged-edges/scripts/dust_sweep.py": {
+   "original_sha256": "9857ebf776c5be03f89256d7d421eb5f75b28f14d5a3d3043e4329fadee38f54",
+   "shipped_sha256": "f75f7fe91cb4755e263f460bbc1edfdda25df50990a39383c8536cbcf77ca632",
+   "edits": 2
+  },
+  "papers/forged-edges/scripts/edge_provenance.py": {
+   "original_sha256": "9c8a408757a14b9c6fc1cd7060c81990773336733092f709dfd0eefe26341de4",
+   "shipped_sha256": "9824cdedd817e7e7b44073b238289da65e930032a3c36fe9729abcd88ab4755e",
+   "edits": 2
+  },
+  "papers/forged-edges/scripts/evidence_kinds.py": {
+   "original_sha256": "ab38dd2edd4d997e444437b3228b9caa86b7d7ccc83af93b9a40130c002dd0c5",
+   "shipped_sha256": "b15b5d3a15d3bb84fb1b668651ba222aa1ce825946f771356d651557a505cc58",
+   "edits": 2
+  },
+  "papers/forged-edges/scripts/fetch_approvals_rpc.py": {
+   "original_sha256": "0508ed91e14932c7071c3dfa1d2dad9f53067568823d299cd94e6121de1cfff4",
+   "shipped_sha256": "30e1c84503e23525e56e944af3ef7a930680e108a45285ad838982fe368e91ab",
+   "edits": 1
+  },
+  "papers/forged-edges/scripts/forged_record_fees.py": {
+   "original_sha256": "a8daf08a7f7822e3986013a8705166e3ac4bc7348fbfaa7ef120cacc47275445",
+   "shipped_sha256": "fdf3f32d46f0ee3ed2aa681d70ad54a1b00a6e88821e8852e6c8cad8f3b65c2b",
+   "edits": 1,
+   "string_edits": [
+    "location of the price series in the release layout"
+   ]
+  },
+  "papers/forged-edges/scripts/injection.py": {
+   "original_sha256": "e6dfd0717deb35bcb9cff4ca44cda27baf26ee1d717cd1923991ac14ed8fb6ae",
+   "shipped_sha256": "78528473d7578936558fafc72c9548c6fb574bd300083ff23ab595b719db2521",
+   "edits": 2
+  },
+  "papers/forged-edges/scripts/limit_sensitivity.py": {
+   "original_sha256": "5f43f5d81191de1c833104a64e4a5162436589931288a4dbdef70e952999789b",
+   "shipped_sha256": "a3ea222fc5145aa63ab1980a17628a9ce6e267944328c8b0b7153105e090da7d",
+   "edits": 3
+  },
+  "papers/forged-edges/scripts/prefetch_airdrop_receipts.py": {
+   "original_sha256": "0c4d6ce538ebea2a1719af08b0c9ffc02e7a0b167997e76076dfffdf42d4842e",
+   "shipped_sha256": "90fecf392b22d05d906fec49cdd520a552f1c87ab0b4bd46239bbefca6c3da14",
+   "edits": 3
+  },
+  "papers/forged-edges/scripts/review_checks.py": {
+   "original_sha256": "8c5651d3446a7060c56175d287a69c06a2be751f6351ab857d448ae2cd49d612",
+   "shipped_sha256": "7b485323ff20364ad75c7313cb70a4c4183c2fbcbc10549330e36d2b35da11f7",
+   "edits": 1
+  },
+  "papers/forged-edges/scripts/round5_checks.py": {
+   "original_sha256": "76acb90ad4c0d6b04eedeef54ffdfa6c6e20dfadc08e28a15f41eff78cddd0fb",
+   "shipped_sha256": "b2a0d15f2a09576e16e56a56a59f6498f2ebc8275b9c9e2536f2ce91281a83b5",
+   "edits": 1
+  },
+  "papers/forged-edges/scripts/round5_reading_compare.py": {
+   "original_sha256": "2a4269690ea5281288bf3845c7cb266399a8de21139b229315ced58ac7dff301",
+   "shipped_sha256": "9838e7b03fa6165ca15d74e983c0647251340f81d802945bc42681e01b409dd1",
+   "edits": 1
+  },
+  "papers/forged-edges/scripts/special_accounts.py": {
+   "original_sha256": "914f186b8e779a54f42ae034d08bbc3d336d771e22fd3fb1c61bf945b6538890",
+   "shipped_sha256": "66ad8e48662f23d93afcffc4a2b57d2b6cf2d70fb1d38525122095cd42ac43a8",
+   "edits": 1
+  },
+  "papers/forged-edges/scripts/undecided_pairs.py": {
+   "original_sha256": "51a9caa4e972ee2465158627b8f6739491fd7983da721c559cd9f4cae731e97a",
+   "shipped_sha256": "e94603a94921f612dbff5d9c77e2642535bdcc1a2ce45454a4ecf18d15ee0bb8",
+   "edits": 3
+  },
+  "papers/forged-edges/scripts/upgrade_history.py": {
+   "original_sha256": "0ee9091e860fea44b1baf97e7bd83c523f7630248760eee33006f873a0d3d4b0",
+   "shipped_sha256": "309b876e2a4b4f65f6fc08e507a292180f2f93e11f90f68e59d1b3ec3f0955c0",
+   "edits": 1,
+   "string_edits": [
+    "wording of a description"
+   ]
+  },
+  "papers/forged-edges/scripts/usdt_trusted_list.py": {
+   "original_sha256": "f97b16d9c3b708f227e10a3650a0558db0a2ba1e80fce5285d6fb3c2aea92cc2",
+   "shipped_sha256": "0075d1f1291dd6c164dec5efe65c76e31f6e3ec46b993d63003f2b85e8a6f612",
+   "edits": 1,
+   "string_edits": [
+    "wording of a description"
+   ]
+  },
+  "papers/forged-edges/verification/rederive_airdrop.py": {
+   "original_sha256": "4001a5cd6184fa31200d3b0a0900e347407db474389de7f264f96851f79d55e9",
+   "shipped_sha256": "a8c3ad1450b8ad413de7cd00fef7d7ae245a6168ad9dbaa03272c09bc86bed19",
+   "edits": 6
+  },
+  "papers/forged-edges/verification/rederive_review_checks.py": {
+   "original_sha256": "34410dec730918bae180016e2e8ef58c0950ef059a83d1dfffa700bafc7b287f",
+   "shipped_sha256": "2fd54ab626f0f47872886c4184bf05a3e4e324a79b630c8cde6bb965ab5a3b9a",
+   "edits": 1
+  },
+  "papers/forged-edges/verification/rederive_round5_rows.py": {
+   "original_sha256": "5c4680bdccc9bfc4d1e8c83601aca8e66690ec476cf64e533f30359af969f852",
+   "shipped_sha256": "fc6aa7be7d6e11b1d0622454413aa44649c34c93fd6d4574a373ce87250f57ee",
+   "edits": 1
+  }
+ },
+ "data_record": {
+  "pairs_arbitrum-one.csv.gz": {
+   "sha256": "56376edb41d2dfd16e57b3b5e99832349b1396f53ef208431a654aaf347b920e",
+   "bytes": 6837863
+  },
+  "pairs_arbitrum-one_added.csv.gz": {
+   "sha256": "5a7299cb66af5a23d4168eb24f20ad906e7f51734179ae8b5a900a416990fea7",
+   "bytes": 6473958
+  },
+  "pairs_arbitrum-one_records.csv.gz": {
+   "sha256": "f94c143bfac5ac391dad7dd4d5f8d68a59d70b300b35c2783694f178707d90cb",
+   "bytes": 9742977
+  },
+  "pairs_base.csv.gz": {
+   "sha256": "7bd2cbbbd2e398a45c49c8fffd3f2e478920a6ad22b2d1ec8193b397bf47cb49",
+   "bytes": 27855846
+  },
+  "pairs_base_added.csv.gz": {
+   "sha256": "c8b83934483d411ced6fcc358b161e79124a94d4c4bcedd693df1ed49b785af1",
+   "bytes": 26671705
+  },
+  "pairs_base_records.csv.gz": {
+   "sha256": "21ad9d29947d111328b7443bb8dc9f8ee9a62f8863a23b4b68860e926ac6ef25",
+   "bytes": 34604146
+  },
+  "pairs_optimism.csv.gz": {
+   "sha256": "1708c2d07ba5a2da6b09c200f20dc2bff4d34f243fadd366bbf688aa81e442b3",
+   "bytes": 1951164
+  },
+  "pairs_optimism_added.csv.gz": {
+   "sha256": "ee55675caaa9125753124c904e37f90bffdce609ae49de268ec8f6a5c80893b3",
+   "bytes": 1858428
+  },
+  "pairs_optimism_records.csv.gz": {
+   "sha256": "f1bdecfa0056dfe0c2b78112e7bd0ac52de0cb13fc177d3dde08512ce631ea48",
+   "bytes": 2817953
+  },
+  "pairs_arbitrum-one.json": {
+   "sha256": "28b7c4a5b77fdd28818954655b68c4af28a8ae726492657666113587bd06792e",
+   "bytes": 13041
+  },
+  "pairs_arbitrum-one_added.json": {
+   "sha256": "2d6749d85beb47f84b8e24c60bf022f24bcf3a1813af3a23d05cd71e10e46862",
+   "bytes": 4276
+  },
+  "pairs_arbitrum-one_records.json": {
+   "sha256": "42cb730eef0f97bf5211ce8fc4f0d00a35c9d49f90837c6e501d60a2a7fa548c",
+   "bytes": 1521
+  },
+  "pairs_base.json": {
+   "sha256": "3ab169253e7dee1b93c3e74d1a85648ff99780e72d3231d361b460a2cd82d0ac",
+   "bytes": 6096
+  },
+  "pairs_base_added.json": {
+   "sha256": "0a5792e3f7ee52d1b35c9ec5ca87972f8c76304a6b82f775d42ddcb47926205f",
+   "bytes": 5666
+  },
+  "pairs_base_records.json": {
+   "sha256": "3e83a8a25a7be4ac51af2797ea09d74b743a8e3c8474f72ac03490ac382deff6",
+   "bytes": 1475
+  },
+  "pairs_optimism.json": {
+   "sha256": "afbf53bccc9fd563c64c982f890a61526272cfa21e3c688c8e519a7dba528b9c",
+   "bytes": 12986
+  },
+  "pairs_optimism_added.json": {
+   "sha256": "885d062d364d25e105002e13fbe2347182ad1b23dbf0a73edfef709b2760416f",
+   "bytes": 4254
+  },
+  "pairs_optimism_records.json": {
+   "sha256": "b67d991d289c5aadbca6918cba9942eedb745f31dda6e46baeaad5d6d3636166",
+   "bytes": 1508
+  }
+ },
+ "note": "SHA-256 and size of every file of this repository and of the data record; for an edited file, the SHA-256 of the original, which runs of record cite"
+}

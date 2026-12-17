@@ -1,0 +1,45 @@
+{
+ "what": "trusted-recipient list of the earlier Arbitrum One USDT implementation (post hoc)",
+ "chain": "arbitrum-one",
+ "token": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+ "implementation": "0xf31e1ae27e7cd057c1d6795a5a083e0453d39b50",
+ "in_force": [
+  228105,
+  300530395
+ ],
+ "window_last_block": 491701806,
+ "code_check": {
+  "block": 300530395,
+  "code_bytes": 14357,
+  "code_keccak": "0x74f37bb4614b477ec8867b998e0cc1b58829cb5d586ef4f4f7633947ce4532a9",
+  "topics": {
+   "NewPrivilegedContract(address)": "0x783cda63e44f9c07bbe4cf839a147c52931d0cd508a4930af9d1656a1201f036",
+   "RemovedPrivilegedContract(address)": "0xdda50bf0570e969140ea1a415f2cd2636674ab5a19402b052918462b58c4297e"
+  },
+  "holds_both_topics": true
+ },
+ "events": [],
+ "summary": {
+  "events": 0,
+  "added": 0,
+  "removed": 0,
+  "events_in_force": 0,
+  "addresses_named": 0,
+  "trusted_at_end_of_period": 0
+ },
+ "trusted_at_end_of_period": [],
+ "state_at_end_of_period": {},
+ "manifest": {
+  "code_sha256": {
+   "usdt_trusted_list.py": "f97b16d9c3b708f227e10a3650a0558db0a2ba1e80fce5285d6fb3c2aea92cc2",
+   "upgrade_history.py": "0ee9091e860fea44b1baf97e7bd83c523f7630248760eee33006f873a0d3d4b0",
+   "round5_checks.py": "76acb90ad4c0d6b04eedeef54ffdfa6c6e20dfadc08e28a15f41eff78cddd0fb"
+  },
+  "inputs_sha256": {
+   "upgrade_history_targets.json": "4ddb07ed08ae69f6a3707b14dcc46f60ba39ba913632c28af602e126be35f8d6",
+   "e16_registry_arbitrum-one_w0-491701806.json": "4f174dda545aa85639a1e356615b4aa439b01448419a91906c5226a818d2ea37"
+  },
+  "generated_utc": "2026-12-10T07:15:58Z"
+ },
+ "seconds": 3.3
+}

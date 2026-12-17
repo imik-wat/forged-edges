@@ -1,0 +1,860 @@
+{
+ "what": "implementations run by upgraded registry tokens before the code read in E16 (post hoc)",
+ "chains": {
+  "arbitrum-one": {
+   "window_last_block": 491701806,
+   "registry_file": "e16_registry_arbitrum-one_w0-491701806.json",
+   "events": {
+    "0x912ce59144191c1204e64559fe8253a0e49e6548": {
+     "Upgraded(address)": {
+      "count": 2,
+      "blocks": [
+       70398215,
+       447212499
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 1,
+      "blocks": [
+       70398215
+      ]
+     }
+    },
+    "0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
+     "Upgraded(address)": {
+      "count": 1,
+      "blocks": [
+       159778092
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 5,
+      "blocks": [
+       34266985,
+       34478121,
+       159777601,
+       159778092,
+       179115783
+      ]
+     }
+    },
+    "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": {
+     "Upgraded(address)": {
+      "count": 2,
+      "blocks": [
+       228105,
+       300530396
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 1,
+      "blocks": [
+       228105
+      ]
+     }
+    },
+    "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333": {
+     "Upgraded(address)": {
+      "count": 2,
+      "blocks": [
+       226787,
+       2455378
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 0,
+      "blocks": []
+     }
+    }
+   },
+   "contracts": {
+    "0x912ce59144191c1204e64559fe8253a0e49e6548": {
+     "kind": "token",
+     "via": "eip1967",
+     "tokens": [
+      "0x912ce59144191c1204e64559fe8253a0e49e6548"
+     ],
+     "events": [
+      {
+       "block": 70398215,
+       "log_index": 16,
+       "transaction": "0x9cdbb4672b549c26d97cac29f9cd73c1951656e0622ba4b9ed0abff2ee58698d",
+       "implementation": "0xc4ed0a9ea70d5bcc69f748547650d32cc219d882"
+      },
+      {
+       "block": 447212499,
+       "log_index": 1,
+       "transaction": "0xe7d8582f70ed8f2aea014c5de13cbbeabe7c128707e25fa01cae9db781846038",
+       "implementation": "0xd47d14a315394ddf063174f2286ab4eb7c507fa0"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0xc4ed0a9ea70d5bcc69f748547650d32cc219d882",
+       "from": 70398215,
+       "to": 447212498,
+       "named_by": "event at block 70398215"
+      },
+      {
+       "implementation": "0xd47d14a315394ddf063174f2286ab4eb7c507fa0",
+       "from": 447212499,
+       "to": 491701806,
+       "named_by": "event at block 447212499"
+      }
+     ],
+     "before_first_event": "no code (first event at deployment)",
+     "checks": [
+      {
+       "block": 70398215,
+       "slot": "equals the named implementation"
+      },
+      {
+       "block": 447212499,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": true
+    },
+    "0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
+     "kind": "token",
+     "via": "zos",
+     "tokens": [
+      "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+     ],
+     "events": [
+      {
+       "block": 159778092,
+       "log_index": 0,
+       "transaction": "0x3cc9b4d7d8270ac6593bb909fed64cc6f8382b029c3a8ef9e8257d2d8cd86c86",
+       "implementation": "0x86e721b43d4ecfa71119dd38c0f938a75fdb57b3"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0x0f4fb9474303d10905ab86aa8d5a65fe44b6e04a",
+       "from": null,
+       "to": 159778091,
+       "named_by": "slot before the first event (set without an event)"
+      },
+      {
+       "implementation": "0x86e721b43d4ecfa71119dd38c0f938a75fdb57b3",
+       "from": 159778092,
+       "to": 491701806,
+       "named_by": "event at block 159778092"
+      }
+     ],
+     "before_first_event": "code, implementation set without an event",
+     "checks": [
+      {
+       "block": 159778092,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": false
+    },
+    "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": {
+     "kind": "token",
+     "via": "eip1967",
+     "tokens": [
+      "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+     ],
+     "events": [
+      {
+       "block": 228105,
+       "log_index": 0,
+       "transaction": "0xf4f2c7b536c74d9fc9e752b1ad3c5763fdcd9a2b8a41863ba1297caad2dd4642",
+       "implementation": "0xf31e1ae27e7cd057c1d6795a5a083e0453d39b50"
+      },
+      {
+       "block": 300530396,
+       "log_index": 1,
+       "transaction": "0xf9f09cde4d3daf6b9cb61351ed9cc0a5cf987b5ce6ed4ee1d59e3e01eaf08cf1",
+       "implementation": "0x3263cd783823d04a6b9819517e0e6840d37ca3f4"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0xf31e1ae27e7cd057c1d6795a5a083e0453d39b50",
+       "from": 228105,
+       "to": 300530395,
+       "named_by": "event at block 228105"
+      },
+      {
+       "implementation": "0x3263cd783823d04a6b9819517e0e6840d37ca3f4",
+       "from": 300530396,
+       "to": 491701806,
+       "named_by": "event at block 300530396"
+      }
+     ],
+     "before_first_event": "no code (first event at deployment)",
+     "checks": [
+      {
+       "block": 228105,
+       "slot": "equals the named implementation"
+      },
+      {
+       "block": 300530396,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": true
+    },
+    "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333": {
+     "kind": "beacon",
+     "via": "beacon 0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+     "tokens": [
+      "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+      "0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+     ],
+     "events": [
+      {
+       "block": 226787,
+       "log_index": 0,
+       "transaction": "0x2c061d80893dab385252afce5771664706d8bbc7a050e063f6d9b5708867a649",
+       "implementation": "0xb4d1650bb950a7551a1500903181b77118d81826"
+      },
+      {
+       "block": 2455378,
+       "log_index": 0,
+       "transaction": "0xa9a86bba4c9c42c6ab96e8038bf2c0d50edc2e88fb90ec836443df75d391ea56",
+       "implementation": "0x3f770ac673856f105b586bb393d122721265ad46"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0x1b193bedb0b0a29c5759355d4193cb2838d2e170",
+       "from": null,
+       "to": 226786,
+       "named_by": "slot before the first event (set without an event)"
+      },
+      {
+       "implementation": "0xb4d1650bb950a7551a1500903181b77118d81826",
+       "from": 226787,
+       "to": 2455377,
+       "named_by": "event at block 226787"
+      },
+      {
+       "implementation": "0x3f770ac673856f105b586bb393d122721265ad46",
+       "from": 2455378,
+       "to": 491701806,
+       "named_by": "event at block 2455378"
+      }
+     ],
+     "before_first_event": "code, implementation set without an event",
+     "checks": [
+      {
+       "block": 226787,
+       "slot": "equals the named implementation"
+      },
+      {
+       "block": 2455378,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": false
+    }
+   },
+   "units": [
+    {
+     "chain": "arbitrum-one",
+     "address": "0x0f4fb9474303d10905ab86aa8d5a65fe44b6e04a",
+     "tokens": [
+      "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+     ],
+     "via": [
+      "zos"
+     ],
+     "in_force": [
+      {
+       "contract": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+       "from": null,
+       "to": 159778091,
+       "named_by": "slot before the first event (set without an event)"
+      }
+     ],
+     "blockscout": "https://arbitrum.blockscout.com",
+     "code_keccak": "0xb57358a252633d739d241a98ea0ae0ff0c40a4404f003e21dcd469e9f5226c48",
+     "code_bytes": 21483
+    },
+    {
+     "chain": "arbitrum-one",
+     "address": "0x1b193bedb0b0a29c5759355d4193cb2838d2e170",
+     "tokens": [
+      "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+      "0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+     ],
+     "via": [
+      "beacon 0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333"
+     ],
+     "in_force": [
+      {
+       "contract": "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+       "from": null,
+       "to": 226786,
+       "named_by": "slot before the first event (set without an event)"
+      }
+     ],
+     "blockscout": "https://arbitrum.blockscout.com",
+     "code_keccak": "0x7abc8dbf16d65f32cf6c0dc92f8c107b377803fd6ddf43630d7e8af8c09cb94f",
+     "code_bytes": 9365
+    },
+    {
+     "chain": "arbitrum-one",
+     "address": "0xb4d1650bb950a7551a1500903181b77118d81826",
+     "tokens": [
+      "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+      "0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+     ],
+     "via": [
+      "beacon 0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333"
+     ],
+     "in_force": [
+      {
+       "contract": "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+       "from": 226787,
+       "to": 2455377,
+       "named_by": "event at block 226787"
+      }
+     ],
+     "blockscout": "https://arbitrum.blockscout.com",
+     "code_keccak": "0xe60946abf7ff481fd80955cfe8a27c2d9224bfa15bbde36d913b82d854f46181",
+     "code_bytes": 9056
+    },
+    {
+     "chain": "arbitrum-one",
+     "address": "0xc4ed0a9ea70d5bcc69f748547650d32cc219d882",
+     "tokens": [
+      "0x912ce59144191c1204e64559fe8253a0e49e6548"
+     ],
+     "via": [
+      "eip1967"
+     ],
+     "in_force": [
+      {
+       "contract": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+       "from": 70398215,
+       "to": 447212498,
+       "named_by": "event at block 70398215"
+      }
+     ],
+     "blockscout": "https://arbitrum.blockscout.com",
+     "code_keccak": "0x8195ed2654560ea9c600b649e237f35bd1d7e7d5fafabb2e71a3e7536748152a",
+     "code_bytes": 13105
+    },
+    {
+     "chain": "arbitrum-one",
+     "address": "0xf31e1ae27e7cd057c1d6795a5a083e0453d39b50",
+     "tokens": [
+      "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+     ],
+     "via": [
+      "eip1967"
+     ],
+     "in_force": [
+      {
+       "contract": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+       "from": 228105,
+       "to": 300530395,
+       "named_by": "event at block 228105"
+      }
+     ],
+     "blockscout": "https://arbitrum.blockscout.com",
+     "code_keccak": "0x74f37bb4614b477ec8867b998e0cc1b58829cb5d586ef4f4f7633947ce4532a9",
+     "code_bytes": 14357
+    }
+   ]
+  },
+  "optimism": {
+   "window_last_block": 155265270,
+   "registry_file": "e16_registry_optimism_w0-155265270.json",
+   "events": {
+    "0x01bff41798a0bcf287b996046ca68b395dbc1071": {
+     "Upgraded(address)": {
+      "count": 1,
+      "blocks": [
+       133193269
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 1,
+      "blocks": [
+       133193269
+      ]
+     }
+    },
+    "0x0b2c639c533813f4aa9d7837caf62653d097ff85": {
+     "Upgraded(address)": {
+      "count": 1,
+      "blocks": [
+       113444778
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 6,
+      "blocks": [
+       38204625,
+       38217249,
+       38848341,
+       113444608,
+       113444778,
+       115558468
+      ]
+     }
+    }
+   },
+   "contracts": {
+    "0x01bff41798a0bcf287b996046ca68b395dbc1071": {
+     "kind": "token",
+     "via": "eip1967",
+     "tokens": [
+      "0x01bff41798a0bcf287b996046ca68b395dbc1071"
+     ],
+     "events": [
+      {
+       "block": 133193269,
+       "log_index": 49,
+       "transaction": "0xbfc013fdecb5ae997deabc5ade1db81179d1601ffdaeb64a77a8a5fdd1b3f496",
+       "implementation": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+       "from": 133193269,
+       "to": 155265270,
+       "named_by": "event at block 133193269"
+      }
+     ],
+     "before_first_event": "no code (first event at deployment)",
+     "checks": [
+      {
+       "block": 133193269,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": true
+    },
+    "0x0b2c639c533813f4aa9d7837caf62653d097ff85": {
+     "kind": "token",
+     "via": "zos",
+     "tokens": [
+      "0x0b2c639c533813f4aa9d7837caf62653d097ff85"
+     ],
+     "events": [
+      {
+       "block": 113444778,
+       "log_index": 3,
+       "transaction": "0x3e6a91c7a74cd9479b1805c3638acbe762b8d22a7c10cebc88cf093de9b5886e",
+       "implementation": "0xded3b9a8dbedc2f9cb725b55d0e686a81e6d06dc"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0xbd17deee53a58b48548117a11a2e7bbf2d0d6fa7",
+       "from": null,
+       "to": 113444777,
+       "named_by": "slot before the first event (set without an event)"
+      },
+      {
+       "implementation": "0xded3b9a8dbedc2f9cb725b55d0e686a81e6d06dc",
+       "from": 113444778,
+       "to": 155265270,
+       "named_by": "event at block 113444778"
+      }
+     ],
+     "before_first_event": "code, implementation set without an event",
+     "checks": [
+      {
+       "block": 113444778,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": false
+    }
+   },
+   "units": [
+    {
+     "chain": "optimism",
+     "address": "0xbd17deee53a58b48548117a11a2e7bbf2d0d6fa7",
+     "tokens": [
+      "0x0b2c639c533813f4aa9d7837caf62653d097ff85"
+     ],
+     "via": [
+      "zos"
+     ],
+     "in_force": [
+      {
+       "contract": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+       "from": null,
+       "to": 113444777,
+       "named_by": "slot before the first event (set without an event)"
+      }
+     ],
+     "blockscout": "https://optimism.blockscout.com",
+     "code_keccak": "0x36786ef992c2a2a2816e65a7ca422da9410ce4dcc1f6e664fbbfa130bfe271a6",
+     "code_bytes": 21483
+    }
+   ]
+  },
+  "base": {
+   "window_last_block": 49743280,
+   "registry_file": "e16_registry_base_w0-49743280.json",
+   "events": {
+    "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": {
+     "Upgraded(address)": {
+      "count": 1,
+      "blocks": [
+       7894750
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 5,
+      "blocks": [
+       2798054,
+       2921988,
+       7894680,
+       7894750,
+       9963223
+      ]
+     }
+    },
+    "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca": {
+     "Upgraded(address)": {
+      "count": 1,
+      "blocks": [
+       2062478
+      ]
+     },
+     "BeaconUpgraded(address)": {
+      "count": 0,
+      "blocks": []
+     },
+     "AdminChanged(address,address)": {
+      "count": 2,
+      "blocks": [
+       2062407,
+       2062484
+      ]
+     }
+    }
+   },
+   "contracts": {
+    "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": {
+     "kind": "token",
+     "via": "zos",
+     "tokens": [
+      "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+     ],
+     "events": [
+      {
+       "block": 7894750,
+       "log_index": 28,
+       "transaction": "0xc5ac23d495c9fa1d1293ded109525ec865e382527b5bfe62a6970fbbf0418ca7",
+       "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0x6d0c9a70d85e42ba8b76dc06620d4e988ec8d0c1",
+       "from": null,
+       "to": 7894749,
+       "named_by": "slot before the first event (set without an event)"
+      },
+      {
+       "implementation": "0x2ce6311ddae708829bc0784c967b7d77d19fd779",
+       "from": 7894750,
+       "to": 49743280,
+       "named_by": "event at block 7894750"
+      }
+     ],
+     "before_first_event": "code, implementation set without an event",
+     "checks": [
+      {
+       "block": 7894750,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": false
+    },
+    "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca": {
+     "kind": "token",
+     "via": "eip1967",
+     "tokens": [
+      "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca"
+     ],
+     "events": [
+      {
+       "block": 2062478,
+       "log_index": 18,
+       "transaction": "0x14c6f7d5a035e85bd9a1e35d6ccd9126f8826e0829b2e07320397348bbd3c9fc",
+       "implementation": "0x1833c6171e0a3389b156eaedb301cffbf328b463"
+      }
+     ],
+     "sequence": [
+      {
+       "implementation": "0x1833c6171e0a3389b156eaedb301cffbf328b463",
+       "from": 2062478,
+       "to": 49743280,
+       "named_by": "event at block 2062478"
+      }
+     ],
+     "before_first_event": "code, empty slot",
+     "checks": [
+      {
+       "block": 2062478,
+       "slot": "equals the named implementation"
+      }
+     ],
+     "first_event_with_first_admin_change": false
+    }
+   },
+   "units": [
+    {
+     "chain": "base",
+     "address": "0x6d0c9a70d85e42ba8b76dc06620d4e988ec8d0c1",
+     "tokens": [
+      "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+     ],
+     "via": [
+      "zos"
+     ],
+     "in_force": [
+      {
+       "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+       "from": null,
+       "to": 7894749,
+       "named_by": "slot before the first event (set without an event)"
+      }
+     ],
+     "blockscout": "https://base.blockscout.com",
+     "code_keccak": "0xc04070bd9e698069721e7b77090008cb2af356874eccf4bce042c34989b3de65",
+     "code_bytes": 21483
+    }
+   ]
+  }
+ },
+ "summary": {
+  "arbitrum-one": {
+   "upgraded_tokens": 3,
+   "beacons": 1,
+   "beacon_upgrade_events": 2,
+   "set_without_event": 2,
+   "before_first_event_not_served": 0,
+   "implementations": 9,
+   "units_to_read": 5
+  },
+  "optimism": {
+   "upgraded_tokens": 2,
+   "beacons": 0,
+   "beacon_upgrade_events": 0,
+   "set_without_event": 1,
+   "before_first_event_not_served": 0,
+   "implementations": 3,
+   "units_to_read": 1
+  },
+  "base": {
+   "upgraded_tokens": 2,
+   "beacons": 0,
+   "beacon_upgrade_events": 0,
+   "set_without_event": 1,
+   "before_first_event_not_served": 0,
+   "implementations": 3,
+   "units_to_read": 1
+  }
+ },
+ "units": [
+  {
+   "chain": "arbitrum-one",
+   "address": "0x0f4fb9474303d10905ab86aa8d5a65fe44b6e04a",
+   "tokens": [
+    "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+   ],
+   "via": [
+    "zos"
+   ],
+   "in_force": [
+    {
+     "contract": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+     "from": null,
+     "to": 159778091,
+     "named_by": "slot before the first event (set without an event)"
+    }
+   ],
+   "blockscout": "https://arbitrum.blockscout.com",
+   "code_keccak": "0xb57358a252633d739d241a98ea0ae0ff0c40a4404f003e21dcd469e9f5226c48",
+   "code_bytes": 21483
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0x1b193bedb0b0a29c5759355d4193cb2838d2e170",
+   "tokens": [
+    "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+    "0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+   ],
+   "via": [
+    "beacon 0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333"
+   ],
+   "in_force": [
+    {
+     "contract": "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+     "from": null,
+     "to": 226786,
+     "named_by": "slot before the first event (set without an event)"
+    }
+   ],
+   "blockscout": "https://arbitrum.blockscout.com",
+   "code_keccak": "0x7abc8dbf16d65f32cf6c0dc92f8c107b377803fd6ddf43630d7e8af8c09cb94f",
+   "code_bytes": 9365
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0xb4d1650bb950a7551a1500903181b77118d81826",
+   "tokens": [
+    "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+    "0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+   ],
+   "via": [
+    "beacon 0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333"
+   ],
+   "in_force": [
+    {
+     "contract": "0xe72ba9418b5f2ce0a6a40501fe77c6839aa37333",
+     "from": 226787,
+     "to": 2455377,
+     "named_by": "event at block 226787"
+    }
+   ],
+   "blockscout": "https://arbitrum.blockscout.com",
+   "code_keccak": "0xe60946abf7ff481fd80955cfe8a27c2d9224bfa15bbde36d913b82d854f46181",
+   "code_bytes": 9056
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0xc4ed0a9ea70d5bcc69f748547650d32cc219d882",
+   "tokens": [
+    "0x912ce59144191c1204e64559fe8253a0e49e6548"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "in_force": [
+    {
+     "contract": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+     "from": 70398215,
+     "to": 447212498,
+     "named_by": "event at block 70398215"
+    }
+   ],
+   "blockscout": "https://arbitrum.blockscout.com",
+   "code_keccak": "0x8195ed2654560ea9c600b649e237f35bd1d7e7d5fafabb2e71a3e7536748152a",
+   "code_bytes": 13105
+  },
+  {
+   "chain": "arbitrum-one",
+   "address": "0xf31e1ae27e7cd057c1d6795a5a083e0453d39b50",
+   "tokens": [
+    "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+   ],
+   "via": [
+    "eip1967"
+   ],
+   "in_force": [
+    {
+     "contract": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+     "from": 228105,
+     "to": 300530395,
+     "named_by": "event at block 228105"
+    }
+   ],
+   "blockscout": "https://arbitrum.blockscout.com",
+   "code_keccak": "0x74f37bb4614b477ec8867b998e0cc1b58829cb5d586ef4f4f7633947ce4532a9",
+   "code_bytes": 14357
+  },
+  {
+   "chain": "optimism",
+   "address": "0xbd17deee53a58b48548117a11a2e7bbf2d0d6fa7",
+   "tokens": [
+    "0x0b2c639c533813f4aa9d7837caf62653d097ff85"
+   ],
+   "via": [
+    "zos"
+   ],
+   "in_force": [
+    {
+     "contract": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+     "from": null,
+     "to": 113444777,
+     "named_by": "slot before the first event (set without an event)"
+    }
+   ],
+   "blockscout": "https://optimism.blockscout.com",
+   "code_keccak": "0x36786ef992c2a2a2816e65a7ca422da9410ce4dcc1f6e664fbbfa130bfe271a6",
+   "code_bytes": 21483
+  },
+  {
+   "chain": "base",
+   "address": "0x6d0c9a70d85e42ba8b76dc06620d4e988ec8d0c1",
+   "tokens": [
+    "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+   ],
+   "via": [
+    "zos"
+   ],
+   "in_force": [
+    {
+     "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "from": null,
+     "to": 7894749,
+     "named_by": "slot before the first event (set without an event)"
+    }
+   ],
+   "blockscout": "https://base.blockscout.com",
+   "code_keccak": "0xc04070bd9e698069721e7b77090008cb2af356874eccf4bce042c34989b3de65",
+   "code_bytes": 21483
+  }
+ ],
+ "count": 7,
+ "manifest": {
+  "code_sha256": {
+   "upgrade_history.py": "0ee9091e860fea44b1baf97e7bd83c523f7630248760eee33006f873a0d3d4b0",
+   "round5_checks.py": "76acb90ad4c0d6b04eedeef54ffdfa6c6e20dfadc08e28a15f41eff78cddd0fb",
+   "round5_reading_targets.py": "234a570bb171ba72e5d1fff7d859dda1362054119edf46fee628f0c116ea0bd6"
+  },
+  "inputs_sha256": {
+   "e16_registry_arbitrum-one_w0-491701806.json": "4f174dda545aa85639a1e356615b4aa439b01448419a91906c5226a818d2ea37",
+   "e16_registry_optimism_w0-155265270.json": "b137068334533b5241aeafcfe8c488a20a90249c8ba26a1477aa7acbc5272dc9",
+   "e16_registry_base_w0-49743280.json": "4bca7048b0176b50c9509a57946ee7386f315a931865068b24f67c9231e8749d",
+   "e16_reading_targets.json": "b35755068c95c6fba755f2eeb5362fbb6461eefbd1df653c67616ff4cfc3e5ee"
+  },
+  "generated_utc": "2026-12-10T07:04:44Z"
+ },
+ "seconds": 1159.7
+}

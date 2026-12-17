@@ -1,0 +1,309 @@
+{
+  "chain": "arbitrum-one",
+  "question": "who sent the forged approvals (a description)",
+  "classes": {
+    "pair": "poisoning if a record has a lookalike recipient (k = 4, addresses the owner paid earlier); else related if owner and sender exchanged a positive amount of a registry token directly; else other",
+    "sender": "poisoning if one of its pairs is; else related if one of its pairs is; else other",
+    "fixed": "2026-11-18, before the first run on real data",
+    "note": "a description without a reading; poisoning and related are lower bounds because native-currency transfers are not in the corpus"
+  },
+  "k": {
+    "main": 4,
+    "levels": [
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "window": [
+    0,
+    491701806
+  ],
+  "labels": "dune",
+  "forged": {
+    "candidate_pairs": 475619,
+    "forged_pairs": 4880,
+    "records": 6863,
+    "kept_in_raw": 349,
+    "distinct_spenders": 140,
+    "distinct_owners": 4831,
+    "records_sent_by_the_named_spender": 6863
+  },
+  "transfers": {
+    "rows_read": 3236121548,
+    "chunks": 99,
+    "selected": 22693925,
+    "registry_tokens": 8
+  },
+  "description": {
+    "all_forged_pairs": {
+      "records": 6863,
+      "pairs": 4880,
+      "senders": 140,
+      "owners": 4831,
+      "records_with_the_transfer_found_beside_them": 6863,
+      "records_with_both_neighbours_qualifying": 1,
+      "records_whose_recipient_is_the_sender": 535,
+      "records_with_a_lookalike_recipient_by_k": {
+        "3": 6210,
+        "4": 3863,
+        "5": 28,
+        "6": 0
+      },
+      "records_with_a_lookalike_of_an_address_that_paid_the_owner_by_k": {
+        "3": 2974,
+        "4": 2374,
+        "5": 53,
+        "6": 0
+      },
+      "records_with_either_by_k": {
+        "3": 6220,
+        "4": 3883,
+        "5": 68,
+        "6": 0
+      },
+      "address_comparisons": 9530225,
+      "matches_expected_by_chance_at_k4": 0.0022189284209161997,
+      "records_of_owners_with_no_earlier_payment_in_the_corpus": 245,
+      "gap_in_blocks_at_k4": {
+        "0.1": 9,
+        "0.25": 106,
+        "0.5": 84167,
+        "0.75": 709154,
+        "0.9": 2361518,
+        "n": 3863,
+        "min": 1,
+        "max": 138002842
+      },
+      "pairs_by_class": {
+        "poisoning": 2430,
+        "related": 2,
+        "other": 2448
+      },
+      "pairs_related": 4,
+      "senders_by_class": {
+        "poisoning": 52,
+        "related": 2,
+        "other": 86
+      },
+      "senders_by_number_of_owners": {
+        "1": 62,
+        "11-100": 9,
+        "2-10": 66,
+        "over 100": 3
+      },
+      "pairs_by_class_of_their_sender": {
+        "poisoning": 4661,
+        "related": 2,
+        "other": 217
+      }
+    },
+    "in_the_raw_output": {
+      "records": 478,
+      "pairs": 349,
+      "senders": 124,
+      "owners": 330,
+      "records_with_the_transfer_found_beside_them": 478,
+      "records_with_both_neighbours_qualifying": 0,
+      "records_whose_recipient_is_the_sender": 428,
+      "records_with_a_lookalike_recipient_by_k": {
+        "3": 159,
+        "4": 156,
+        "5": 0,
+        "6": 0
+      },
+      "records_with_a_lookalike_of_an_address_that_paid_the_owner_by_k": {
+        "3": 75,
+        "4": 74,
+        "5": 2,
+        "6": 0
+      },
+      "records_with_either_by_k": {
+        "3": 168,
+        "4": 165,
+        "5": 2,
+        "6": 0
+      },
+      "address_comparisons": 7264463,
+      "matches_expected_by_chance_at_k4": 0.0016913895960897207,
+      "records_of_owners_with_no_earlier_payment_in_the_corpus": 172,
+      "gap_in_blocks_at_k4": {
+        "0.1": 68,
+        "0.25": 283,
+        "0.5": 622162,
+        "0.75": 4183757,
+        "0.9": 25444559,
+        "n": 156,
+        "min": 38,
+        "max": 138002842
+      },
+      "pairs_by_class": {
+        "poisoning": 89,
+        "related": 2,
+        "other": 258
+      },
+      "pairs_related": 4,
+      "senders_by_class": {
+        "poisoning": 42,
+        "related": 2,
+        "other": 80
+      },
+      "senders_by_number_of_owners": {
+        "1": 60,
+        "2-10": 64
+      },
+      "pairs_by_class_of_their_sender": {
+        "poisoning": 165,
+        "related": 2,
+        "other": 182
+      }
+    },
+    "sender_within_the_limit": {
+      "records": 479,
+      "pairs": 350,
+      "senders": 125,
+      "owners": 331,
+      "records_with_the_transfer_found_beside_them": 479,
+      "records_with_both_neighbours_qualifying": 0,
+      "records_whose_recipient_is_the_sender": 428,
+      "records_with_a_lookalike_recipient_by_k": {
+        "3": 159,
+        "4": 156,
+        "5": 0,
+        "6": 0
+      },
+      "records_with_a_lookalike_of_an_address_that_paid_the_owner_by_k": {
+        "3": 75,
+        "4": 74,
+        "5": 2,
+        "6": 0
+      },
+      "records_with_either_by_k": {
+        "3": 168,
+        "4": 165,
+        "5": 2,
+        "6": 0
+      },
+      "address_comparisons": 7264468,
+      "matches_expected_by_chance_at_k4": 0.001691390760242939,
+      "records_of_owners_with_no_earlier_payment_in_the_corpus": 172,
+      "gap_in_blocks_at_k4": {
+        "0.1": 68,
+        "0.25": 283,
+        "0.5": 622162,
+        "0.75": 4183757,
+        "0.9": 25444559,
+        "n": 156,
+        "min": 38,
+        "max": 138002842
+      },
+      "pairs_by_class": {
+        "poisoning": 89,
+        "related": 2,
+        "other": 259
+      },
+      "pairs_related": 4,
+      "senders_by_class": {
+        "poisoning": 42,
+        "related": 2,
+        "other": 81
+      },
+      "senders_by_number_of_owners": {
+        "1": 61,
+        "2-10": 64
+      },
+      "pairs_by_class_of_their_sender": {
+        "poisoning": 165,
+        "related": 2,
+        "other": 183
+      }
+    },
+    "sender_over_the_limit": {
+      "records": 6384,
+      "pairs": 4530,
+      "senders": 15,
+      "owners": 4515,
+      "records_with_the_transfer_found_beside_them": 6384,
+      "records_with_both_neighbours_qualifying": 1,
+      "records_whose_recipient_is_the_sender": 107,
+      "records_with_a_lookalike_recipient_by_k": {
+        "3": 6051,
+        "4": 3707,
+        "5": 28,
+        "6": 0
+      },
+      "records_with_a_lookalike_of_an_address_that_paid_the_owner_by_k": {
+        "3": 2899,
+        "4": 2300,
+        "5": 51,
+        "6": 0
+      },
+      "records_with_either_by_k": {
+        "3": 6052,
+        "4": 3718,
+        "5": 66,
+        "6": 0
+      },
+      "address_comparisons": 2265757,
+      "matches_expected_by_chance_at_k4": 0.0005275376606732607,
+      "records_of_owners_with_no_earlier_payment_in_the_corpus": 73,
+      "gap_in_blocks_at_k4": {
+        "0.1": 9,
+        "0.25": 88,
+        "0.5": 80196,
+        "0.75": 698544,
+        "0.9": 2231515,
+        "n": 3707,
+        "min": 1,
+        "max": 95903409
+      },
+      "pairs_by_class": {
+        "poisoning": 2341,
+        "related": 0,
+        "other": 2189
+      },
+      "pairs_related": 0,
+      "senders_by_class": {
+        "poisoning": 10,
+        "related": 0,
+        "other": 5
+      },
+      "senders_by_number_of_owners": {
+        "1": 1,
+        "11-100": 9,
+        "2-10": 2,
+        "over 100": 3
+      },
+      "pairs_by_class_of_their_sender": {
+        "poisoning": 4496,
+        "related": 0,
+        "other": 34
+      }
+    }
+  },
+  "seconds": 889.3,
+  "validation": {
+    "ok": true,
+    "checks": {
+      "groups_add_up": true,
+      "classes_add_up": true,
+      "kept_pairs_match": true,
+      "same_forged_pairs_as_the_attribution_artefact": true
+    }
+  },
+  "manifest": {
+    "scripts_sha256": {
+      "forged_senders.py": "f3c02c794143029843ad079c7332772cd75e8c4d6942004e9a5a0dc71207c54f",
+      "approval_attribution.py": "13f27abec9a76ed1d40573ad27fb06a71ef3d630a18378220dcf597d561181d3",
+      "self_authorization.py": "c388c912ecd7b1abc717d08b775398d5131c0c0f19da92f5dfcf515547d31201",
+      "edge_provenance.py": "56399126c80ebdededa967612e04eab29a3fbb8e95a826bb835188a6aa848109",
+      "deposit_reuse.py": "b0f464a88c050342de87942e5266b77b00435d3deb83ccfb5a742d86edb789c0",
+      "account_status.py": "90b18518569375017e222274e70eda0f871b75f259c7512f49dc258fa6b6aead"
+    },
+    "heuristic_sha256": "79c57933d11e4adc089b3d8b375a00b59145f1b672dacbb0409e031ab07a2ffd",
+    "generated_utc": "2026-11-18T16:17:10Z",
+    "python": "3.11.13",
+    "numpy": "2.1.3"
+  }
+}

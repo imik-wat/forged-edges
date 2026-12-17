@@ -1,0 +1,158 @@
+{
+ "note": "SHA-256 of the original design documents, and for each OpenTimestamps proof beside them the SHA-256 it covers: the original, or an earlier version of that document where covers_the_original is false. The shipped copies differ from the originals only in sentences about the working process.",
+ "sha256_of_original": {
+  "docs/EXPERIMENT_BREADTH.md": "a8fec126b8ec1dfa01c2931065d72449c63e570b7f9867cee831d7939dde3c18",
+  "docs/EXPERIMENT_CONTROLS.md": "dd5a38d80fac9d5a7ddb68ebdc3162a7fc425cb903a115cc049be26d765aaef5",
+  "docs/EXPERIMENT_ETHEREUM.md": "ac070b1d194eca65169a6f643f472e92b22c7cc567514b54c9d0ee8fe86629a4",
+  "docs/EXPERIMENT_FOLLOWUP.md": "75d30217768ffbfca8df1b86024575fd88fc19747a33f80d5d7c14a634c3b5f9",
+  "docs/EXPERIMENT_INJECTION.md": "617df0097d48822a7da179073b92276f089226f7937d00e4efc58e079621d944",
+  "docs/EXPERIMENT_OWN_ACCOUNTS.md": "af35546366e45cfc7496e27e09174008b683f1726f5070d26f8e35e3552c1d11",
+  "docs/EXPERIMENT_REFERENCE.md": "2da7989f29cf03d3d9fd178c6df1f95452c74f15be5807cebdc1fe13e2800e51",
+  "docs/EXPERIMENT_REVIEW_CHECKS.md": "2c61353dc49a5538ae43dafc0040396c4ffe5ac95b6db66fd1ab01c676d855c1",
+  "docs/EXPERIMENT_ROUND5_CHECKS.md": "b0379d3134a9dde8070c682e35a30d91fe100dce8b333badcc6c04e0f0774fdf",
+  "docs/EXPERIMENT_TWO_SIDED.md": "6654ef6f7b541dc0fe1e6f1a477ce660f10ba4c6f5482b006c14657d1a8f52f2",
+  "docs/EXPERIMENT_UNDECIDED.md": "435c5ed02223f1f73b42f496da1516dc416efa02153aa621c306f33366ef5589",
+  "docs/formal_core.tex": "f9c1a14a77177ff3cb7266e9eb103b87f5cbc8f3494e0732d4f74d15a9d71251",
+  "docs/formal_counts.tex": "279caeb15749d8017aac90d3690ad40c500606c46a7308bfb7a9fbddd3cb4cac"
+ },
+ "proofs": {
+  "docs/EXPERIMENT_BREADTH.md.ots": {
+   "document": "docs/EXPERIMENT_BREADTH.md",
+   "covers_sha256": "a8fec126b8ec1dfa01c2931065d72449c63e570b7f9867cee831d7939dde3c18",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_BREADTH.md.v1.ots": {
+   "document": "docs/EXPERIMENT_BREADTH.md",
+   "covers_sha256": "88b3adce9f3bb363010c27a0a0729d17ebd12b538495ebe19a7ad002386454a2",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_BREADTH.md.v2.ots": {
+   "document": "docs/EXPERIMENT_BREADTH.md",
+   "covers_sha256": "c546e4bda8110cfe0a58dcb8dd9bb410858e6710b53ae9b3c90e0041c508634e",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_BREADTH.md.v3.ots": {
+   "document": "docs/EXPERIMENT_BREADTH.md",
+   "covers_sha256": "21c6f5ccc9567f7079207d56ea8eb576b953ec2ff52510309f4f711458f66a83",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_CONTROLS.md.ots": {
+   "document": "docs/EXPERIMENT_CONTROLS.md",
+   "covers_sha256": "dd5a38d80fac9d5a7ddb68ebdc3162a7fc425cb903a115cc049be26d765aaef5",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_CONTROLS.md.v1.ots": {
+   "document": "docs/EXPERIMENT_CONTROLS.md",
+   "covers_sha256": "5d3ca4b1c2afc47607303fabf73db964668698435ad861de78667f24f2724517",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_ETHEREUM.md.ots": {
+   "document": "docs/EXPERIMENT_ETHEREUM.md",
+   "covers_sha256": "ac070b1d194eca65169a6f643f472e92b22c7cc567514b54c9d0ee8fe86629a4",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_ETHEREUM.md.v1.ots": {
+   "document": "docs/EXPERIMENT_ETHEREUM.md",
+   "covers_sha256": "306b9570967d0bcd230621b9b9876220fbc9bdd5ae4da6d7d6474faeea9c6012",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_FOLLOWUP.md.ots": {
+   "document": "docs/EXPERIMENT_FOLLOWUP.md",
+   "covers_sha256": "75d30217768ffbfca8df1b86024575fd88fc19747a33f80d5d7c14a634c3b5f9",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_INJECTION.md.ots": {
+   "document": "docs/EXPERIMENT_INJECTION.md",
+   "covers_sha256": "617df0097d48822a7da179073b92276f089226f7937d00e4efc58e079621d944",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_INJECTION.md.v1.ots": {
+   "document": "docs/EXPERIMENT_INJECTION.md",
+   "covers_sha256": "201d809e8581697e7b37aa58bdb88286a654a8a6499f032c5c8b1f4836106cc8",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_INJECTION.md.v2.ots": {
+   "document": "docs/EXPERIMENT_INJECTION.md",
+   "covers_sha256": "8462b06b53b58fd1617164b7924eacde3dcc39b84426271571a67416e1ca0722",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_INJECTION.md.v3.ots": {
+   "document": "docs/EXPERIMENT_INJECTION.md",
+   "covers_sha256": "e8dc996fbc5cf8e6cf1f9815a176392502013bac04c6e13a9c08840aa2cd4f17",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_INJECTION.md.v4.ots": {
+   "document": "docs/EXPERIMENT_INJECTION.md",
+   "covers_sha256": "bb927e0899d9fdf13b5961815838fbbf6c93e6745b051766d3903e06205f67aa",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_INJECTION.md.v5.ots": {
+   "document": "docs/EXPERIMENT_INJECTION.md",
+   "covers_sha256": "4ae1dc42693e470b760f92c68712eb64777f62f88c9d4291d712cf9ba58ff54f",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_OWN_ACCOUNTS.md.ots": {
+   "document": "docs/EXPERIMENT_OWN_ACCOUNTS.md",
+   "covers_sha256": "af35546366e45cfc7496e27e09174008b683f1726f5070d26f8e35e3552c1d11",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_REFERENCE.md.ots": {
+   "document": "docs/EXPERIMENT_REFERENCE.md",
+   "covers_sha256": "2da7989f29cf03d3d9fd178c6df1f95452c74f15be5807cebdc1fe13e2800e51",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_REFERENCE.md.v1.ots": {
+   "document": "docs/EXPERIMENT_REFERENCE.md",
+   "covers_sha256": "d89a4c44612b398feaedcde2b8f89bf33d97df04b4081c430e7afa8e7551bc50",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_REVIEW_CHECKS.md.ots": {
+   "document": "docs/EXPERIMENT_REVIEW_CHECKS.md",
+   "covers_sha256": "2c61353dc49a5538ae43dafc0040396c4ffe5ac95b6db66fd1ab01c676d855c1",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_REVIEW_CHECKS.md.v1.ots": {
+   "document": "docs/EXPERIMENT_REVIEW_CHECKS.md",
+   "covers_sha256": "d5abcd554dfc155db64102222cb88afcc5456b66583aa177dc980576c1d64296",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_ROUND5_CHECKS.md.ots": {
+   "document": "docs/EXPERIMENT_ROUND5_CHECKS.md",
+   "covers_sha256": "fddf04a9d6d9dae3e1aed063a6bcd9966a6f3ac793ccbd205b3e995fb3190d28",
+   "bitcoin_attested": true,
+   "covers_the_original": false
+  },
+  "docs/EXPERIMENT_TWO_SIDED.md.ots": {
+   "document": "docs/EXPERIMENT_TWO_SIDED.md",
+   "covers_sha256": "6654ef6f7b541dc0fe1e6f1a477ce660f10ba4c6f5482b006c14657d1a8f52f2",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  },
+  "docs/EXPERIMENT_UNDECIDED.md.ots": {
+   "document": "docs/EXPERIMENT_UNDECIDED.md",
+   "covers_sha256": "435c5ed02223f1f73b42f496da1516dc416efa02153aa621c306f33366ef5589",
+   "bitcoin_attested": true,
+   "covers_the_original": true
+  }
+ }
+}

@@ -1,0 +1,690 @@
+{
+ "chain": "arbitrum-one",
+ "window": [
+  0,
+  491701806
+ ],
+ "what": "The matched removal of E13 and E17 in the order of the released pair lists (post hoc).",
+ "status": "post hoc; the numbers of record are those of the frame order",
+ "order": "rows of the released list (sorted by owner pseudonym, then spender pseudonym)",
+ "degree_limit": 10,
+ "no_forged_comparison": {
+  "pairs_only_in_first": 349,
+  "pairs_only_in_second": 13,
+  "pairs_in_both": 10344,
+  "pairs_differing_share": 0.03381281524378853,
+  "addresses_only_in_first": 434,
+  "addresses_only_in_second": 16,
+  "addresses_in_both": 14713,
+  "addresses_differing_share": 0.029677504451625668,
+  "entities_first": 4619,
+  "entities_second": 4530,
+  "entities_identical": 4511,
+  "entities_differing_share": 0.02738249245364381,
+  "common_addresses_changing_entity": 14,
+  "common_addresses_changing_entity_share": 0.0009515394549038266,
+  "first_entities_joining_several_second_entities": 1,
+  "second_entities_joining_several_first_entities": 0,
+  "reading": "moves"
+ },
+ "forged_removal": {
+  "brought_back": 13,
+  "output_pairs_removed": 349,
+  "entities_touched": 109
+ },
+ "schemes": {
+  "design": {
+   "edges": [
+    1,
+    10
+   ],
+   "classes": 3,
+   "forged_pairs_by_stratum": {
+    "0": 40,
+    "1": 246,
+    "2": 4268,
+    "3": 13,
+    "4": 50,
+    "5": 262,
+    "6": 1
+   },
+   "feasible": true,
+   "draws": 1000,
+   "seed": 20261204,
+   "null_readings": {
+    "moves": 1000
+   },
+   "by_share": {
+    "pairs": {
+     "observed": 0.03381281524378853,
+     "p": 0.8581418581418582,
+     "null_median": 0.03534458640305885,
+     "null_q95": 0.03803589695898819,
+     "null_max": 0.04151223128243143,
+     "reading": "does not exceed"
+    },
+    "addresses": {
+     "observed": 0.029677504451625668,
+     "p": 0.000999000999000999,
+     "null_median": 0.02234821016546905,
+     "null_q95": 0.024778586696102303,
+     "null_max": 0.027179621848739496,
+     "reading": "exceeds matched removal"
+    },
+    "entities": {
+     "observed": 0.02738249245364381,
+     "p": 1.0,
+     "null_median": 0.1096813725490196,
+     "null_q95": 0.11424004172935143,
+     "null_max": 0.1190233977619532,
+     "reading": "does not exceed"
+    }
+   },
+   "brought_back": {
+    "median": 30.0,
+    "min": 0,
+    "max": 99,
+    "draws_at_least_the_forged_removal": 858
+   },
+   "entities_touched": {
+    "median": 267.0,
+    "min": 244,
+    "max": 289
+   }
+  },
+  "exact": {
+   "edges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "classes": 11,
+   "forged_pairs_by_stratum": {
+    "0": 40,
+    "1": 23,
+    "2": 30,
+    "3": 27,
+    "4": 52,
+    "5": 37,
+    "6": 21,
+    "7": 25,
+    "8": 22,
+    "9": 9,
+    "10": 4268,
+    "11": 9,
+    "12": 5,
+    "13": 4,
+    "14": 5,
+    "15": 12,
+    "16": 6,
+    "18": 6,
+    "19": 4,
+    "20": 1,
+    "21": 217,
+    "22": 1,
+    "27": 1,
+    "30": 1,
+    "32": 28,
+    "33": 2,
+    "34": 1,
+    "36": 1,
+    "37": 1,
+    "43": 9,
+    "54": 5,
+    "65": 3,
+    "77": 1,
+    "78": 1,
+    "79": 1,
+    "110": 1
+   },
+   "feasible": true,
+   "draws": 1000,
+   "seed": 20261204,
+   "null_readings": {
+    "moves": 1000
+   },
+   "by_share": {
+    "pairs": {
+     "observed": 0.03381281524378853,
+     "p": 0.8821178821178821,
+     "null_median": 0.03534458640305885,
+     "null_q95": 0.03803589695898819,
+     "null_max": 0.04248819772285476,
+     "reading": "does not exceed"
+    },
+    "addresses": {
+     "observed": 0.029677504451625668,
+     "p": 0.000999000999000999,
+     "null_median": 0.02344804876575684,
+     "null_q95": 0.025762863548595166,
+     "null_max": 0.027757726884966204,
+     "reading": "exceeds matched removal"
+    },
+    "entities": {
+     "observed": 0.02738249245364381,
+     "p": 1.0,
+     "null_median": 0.10395330197547618,
+     "null_q95": 0.10777316595209167,
+     "null_max": 0.1109751121991024,
+     "reading": "does not exceed"
+    }
+   },
+   "brought_back": {
+    "median": 30.0,
+    "min": 0,
+    "max": 110,
+    "draws_at_least_the_forged_removal": 882
+   },
+   "entities_touched": {
+    "median": 252.0,
+    "min": 231,
+    "max": 274
+   }
+  },
+  "A": {
+   "edges": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    20,
+    50,
+    100
+   ],
+   "classes": 9,
+   "forged_pairs_by_stratum": {
+    "0": 40,
+    "1": 23,
+    "2": 30,
+    "3": 79,
+    "4": 114,
+    "5": 70,
+    "7": 140,
+    "8": 4058,
+    "9": 9,
+    "10": 5,
+    "11": 4,
+    "12": 17,
+    "13": 17,
+    "14": 16,
+    "16": 13,
+    "17": 188,
+    "18": 1,
+    "22": 2,
+    "23": 2,
+    "25": 6,
+    "26": 20,
+    "27": 2,
+    "28": 1,
+    "30": 2,
+    "32": 2,
+    "35": 12,
+    "36": 1,
+    "37": 1,
+    "38": 1,
+    "44": 3,
+    "63": 1
+   },
+   "feasible": true,
+   "draws": 1000,
+   "seed": 20261204,
+   "null_readings": {
+    "moves": 1000
+   },
+   "by_share": {
+    "pairs": {
+     "observed": 0.03381281524378853,
+     "p": 1.0,
+     "null_median": 0.04297543395143409,
+     "null_q95": 0.04672380425767211,
+     "null_max": 0.049526784893871176,
+     "reading": "does not exceed"
+    },
+    "addresses": {
+     "observed": 0.029677504451625668,
+     "p": 0.2857142857142857,
+     "null_median": 0.028562070094988536,
+     "null_q95": 0.031657737966535496,
+     "null_max": 0.03469640644361834,
+     "reading": "does not exceed"
+    },
+    "entities": {
+     "observed": 0.02738249245364381,
+     "p": 1.0,
+     "null_median": 0.1077158927959394,
+     "null_q95": 0.1118376834586748,
+     "null_max": 0.11606597434331094,
+     "reading": "does not exceed"
+    }
+   },
+   "brought_back": {
+    "median": 115.5,
+    "min": 30,
+    "max": 190,
+    "draws_at_least_the_forged_removal": 1000
+   },
+   "entities_touched": {
+    "median": 257.0,
+    "min": 231,
+    "max": 277
+   }
+  },
+  "B": {
+   "edges": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    16,
+    32,
+    64
+   ],
+   "classes": 9,
+   "forged_pairs_by_stratum": {
+    "0": 40,
+    "1": 23,
+    "2": 57,
+    "3": 135,
+    "4": 31,
+    "5": 45,
+    "6": 25,
+    "7": 1,
+    "8": 4197,
+    "9": 9,
+    "10": 5,
+    "11": 9,
+    "12": 24,
+    "13": 5,
+    "14": 7,
+    "15": 9,
+    "17": 201,
+    "18": 3,
+    "19": 1,
+    "20": 1,
+    "21": 2,
+    "22": 1,
+    "23": 3,
+    "24": 1,
+    "26": 33,
+    "27": 1,
+    "28": 1,
+    "29": 1,
+    "35": 8,
+    "63": 1
+   },
+   "feasible": true,
+   "draws": 1000,
+   "seed": 20261204,
+   "null_readings": {
+    "moves": 1000
+   },
+   "by_share": {
+    "pairs": {
+     "observed": 0.03381281524378853,
+     "p": 1.0,
+     "null_median": 0.04301970580072162,
+     "null_q95": 0.04602047403855022,
+     "null_max": 0.04943944127917662,
+     "reading": "does not exceed"
+    },
+    "addresses": {
+     "observed": 0.029677504451625668,
+     "p": 0.3016983016983017,
+     "null_median": 0.02888677901457757,
+     "null_q95": 0.03153673207086277,
+     "null_max": 0.033978999543468336,
+     "reading": "does not exceed"
+    },
+    "entities": {
+     "observed": 0.02738249245364381,
+     "p": 1.0,
+     "null_median": 0.10679214402618659,
+     "null_q95": 0.1107971085975154,
+     "null_max": 0.1148442272449603,
+     "reading": "does not exceed"
+    }
+   },
+   "brought_back": {
+    "median": 116.0,
+    "min": 40,
+    "max": 189,
+    "draws_at_least_the_forged_removal": 1000
+   },
+   "entities_touched": {
+    "median": 255.0,
+    "min": 229,
+    "max": 275
+   }
+  },
+  "C": {
+   "edges": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    30,
+    100,
+    1000
+   ],
+   "classes": 9,
+   "forged_pairs_by_stratum": {
+    "0": 40,
+    "1": 23,
+    "2": 30,
+    "3": 27,
+    "4": 166,
+    "5": 70,
+    "6": 140,
+    "7": 570,
+    "8": 3488,
+    "9": 9,
+    "10": 5,
+    "11": 4,
+    "12": 5,
+    "13": 29,
+    "14": 16,
+    "15": 13,
+    "16": 32,
+    "17": 156,
+    "18": 1,
+    "22": 2,
+    "23": 2,
+    "24": 6,
+    "25": 7,
+    "26": 13,
+    "27": 2,
+    "28": 1,
+    "30": 1,
+    "31": 1,
+    "32": 2,
+    "34": 5,
+    "35": 2,
+    "36": 1,
+    "37": 1,
+    "38": 1,
+    "43": 6,
+    "44": 2,
+    "54": 1
+   },
+   "feasible": true,
+   "draws": 1000,
+   "seed": 20261204,
+   "null_readings": {
+    "moves": 1000
+   },
+   "by_share": {
+    "pairs": {
+     "observed": 0.03381281524378853,
+     "p": 1.0,
+     "null_median": 0.03892966644987457,
+     "null_q95": 0.04248819772285476,
+     "null_max": 0.045051698670605614,
+     "reading": "does not exceed"
+    },
+    "addresses": {
+     "observed": 0.029677504451625668,
+     "p": 0.014985014985014986,
+     "null_median": 0.026084956826996894,
+     "null_q95": 0.028942423125250104,
+     "null_max": 0.0305528295714753,
+     "reading": "exceeds matched removal"
+    },
+    "entities": {
+     "observed": 0.02738249245364381,
+     "p": 1.0,
+     "null_median": 0.10498311784939719,
+     "null_q95": 0.10931864875228124,
+     "null_max": 0.11323828920570264,
+     "reading": "does not exceed"
+    }
+   },
+   "brought_back": {
+    "median": 70.0,
+    "min": 19,
+    "max": 139,
+    "draws_at_least_the_forged_removal": 1000
+   },
+   "entities_touched": {
+    "median": 254.0,
+    "min": 233,
+    "max": 275
+   }
+  },
+  "above": {
+   "edges": [
+    1,
+    10,
+    20,
+    50,
+    100,
+    1000
+   ],
+   "classes": 7,
+   "forged_pairs_by_stratum": {
+    "0": 40,
+    "1": 246,
+    "2": 70,
+    "4": 140,
+    "5": 570,
+    "6": 3488,
+    "7": 13,
+    "8": 50,
+    "9": 20,
+    "11": 19,
+    "12": 50,
+    "13": 173,
+    "28": 1
+   },
+   "feasible": true,
+   "draws": 1000,
+   "seed": 20261204,
+   "null_readings": {
+    "moves": 1000
+   },
+   "by_share": {
+    "pairs": {
+     "observed": 0.03381281524378853,
+     "p": 1.0,
+     "null_median": 0.04301970580072162,
+     "null_q95": 0.04672380425767211,
+     "null_max": 0.0502249563860068,
+     "reading": "does not exceed"
+    },
+    "addresses": {
+     "observed": 0.029677504451625668,
+     "p": 0.12287712287712288,
+     "null_median": 0.027657622230960806,
+     "null_q95": 0.030570352643052467,
+     "null_max": 0.03364851646560157,
+     "reading": "does not exceed"
+    },
+    "entities": {
+     "observed": 0.02738249245364381,
+     "p": 1.0,
+     "null_median": 0.11210579857578841,
+     "null_q95": 0.11679590727782659,
+     "null_max": 0.12030837898153783,
+     "reading": "does not exceed"
+    }
+   },
+   "brought_back": {
+    "median": 116.0,
+    "min": 40,
+    "max": 198,
+    "draws_at_least_the_forged_removal": 1000
+   },
+   "entities_touched": {
+    "median": 267.0,
+    "min": 242,
+    "max": 289
+   }
+  }
+ },
+ "e13_design_scheme": {
+  "p": {
+   "pairs": 0.8581418581418582,
+   "addresses": 0.000999000999000999,
+   "entities": 1.0
+  },
+  "p_of_record": {
+   "pairs": 0.8761238761238761,
+   "addresses": 0.000999000999000999,
+   "entities": 1.0
+  },
+  "stratification_of_record": "fine"
+ },
+ "against_the_frame_order": {
+  "by_scheme": {
+   "design": {
+    "pairs": {
+     "p_list_order": 0.8581418581418582,
+     "p_frame_order": 0.8761238761238761,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "addresses": {
+     "p_list_order": 0.000999000999000999,
+     "p_frame_order": 0.000999000999000999,
+     "reading_list_order": "exceeds matched removal",
+     "reading_frame_order": "exceeds matched removal"
+    },
+    "entities": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    }
+   },
+   "exact": {
+    "pairs": {
+     "p_list_order": 0.8821178821178821,
+     "p_frame_order": 0.8781218781218781,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "addresses": {
+     "p_list_order": 0.000999000999000999,
+     "p_frame_order": 0.000999000999000999,
+     "reading_list_order": "exceeds matched removal",
+     "reading_frame_order": "exceeds matched removal"
+    },
+    "entities": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    }
+   },
+   "A": {
+    "pairs": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "addresses": {
+     "p_list_order": 0.2857142857142857,
+     "p_frame_order": 0.26573426573426573,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "entities": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    }
+   },
+   "B": {
+    "pairs": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "addresses": {
+     "p_list_order": 0.3016983016983017,
+     "p_frame_order": 0.3256743256743257,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "entities": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    }
+   },
+   "C": {
+    "pairs": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "addresses": {
+     "p_list_order": 0.014985014985014986,
+     "p_frame_order": 0.01998001998001998,
+     "reading_list_order": "exceeds matched removal",
+     "reading_frame_order": "exceeds matched removal"
+    },
+    "entities": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    }
+   },
+   "above": {
+    "pairs": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "addresses": {
+     "p_list_order": 0.12287712287712288,
+     "p_frame_order": 0.12787212787212787,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    },
+    "entities": {
+     "p_list_order": 1.0,
+     "p_frame_order": 1.0,
+     "reading_list_order": "does not exceed",
+     "reading_frame_order": "does not exceed"
+    }
+   }
+  },
+  "readings_that_differ": []
+ },
+ "manifest": {
+  "pairs_list": {
+   "file": "pairs_arbitrum-one.csv.gz",
+   "sha256": "56376edb41d2dfd16e57b3b5e99832349b1396f53ef208431a654aaf347b920e"
+  },
+  "inputs": {
+   "approval_attribution_arbitrum-one_w0-491701806.json": "56c336541e009f0fa95b0bab9cf2c1d77af9cb9278324f4d84929e907dd0357d",
+   "reference_arbitrum-one_w0-491701806.json": "7d7250b40d1217dab805c4c335f03134353d8dbb6fb7efea9d1ae748485dbbad",
+   "followup_arbitrum-one_w0-491701806.json": "875d27c8d0c85236629ed1db8607e61270f798463216f63a70f666c5573dfea4"
+  },
+  "code_sha256": {
+   "deposit_order.py": "9a940a1edfa44949f4267943bb2c21f6d51934b7956f4212a3c21e7f6e945d09",
+   "followup_checks.py": "01007bcc704fada3b69bd511c5314c7669031a384513405e40f9bf90bbf92663",
+   "reference_checks.py": "239a45c5565f352fe4574130a649b943aa7bf5b97d150bcd08ffb761d032d5e3",
+   "self_authorization.py": "ddccf6c9ad30de6112d75d356a41b072c06f6c9ae9db7ee30fe98ff4cac2f879"
+  },
+  "generated_utc": "2026-12-09T22:00:14Z"
+ },
+ "seconds": 205.1
+}

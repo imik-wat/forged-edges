@@ -1,0 +1,13 @@
+{
+ "file": "config/tokens_eth.json",
+ "copied_from": {
+  "branch": "not public",
+  "commit": "7420bfe",
+  "path": "an earlier study of the authors",
+  "git_blob": "88e3a7eae0d1d8969ed19d22d24876b3bd5799fa"
+ },
+ "sha256": "0cedef908aa6a4604d038d1cd832b31526619adac90f987d29e0ff1c3ae3b032",
+ "copied_utc": "2026-12-10",
+ "use": "the Ethereum registry of E18 (docs/EXPERIMENT_ETHEREUM.md, section 4.4, choice E5), unchanged",
+ "selection": "the procedure and target symbols of the rollup registries: reverse lookup at CoinGecko (/coins/{platform}/contract/{address}) of the most active tokens in the group's Ethereum sample, verified 2026-08-05 (the file's _meta)"
+}
